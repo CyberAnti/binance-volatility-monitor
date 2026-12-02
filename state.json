@@ -30,19 +30,64 @@
       "change": 3.877005347593565
     },
     {
-      "symbol": "ANTBUSDT",
-      "change": 3.5054476551397373
-    },
-    {
       "symbol": "INTCBUSDT",
       "change": 3.350732446539828
     },
     {
       "symbol": "MARSCOINUSDT",
       "change": 3.3333333333333215
+    },
+    {
+      "symbol": "MUBUSDT",
+      "change": 3.063823697767609
     }
   ],
   "cooldown": {},
   "signals": [],
-  "daily": 20789
+  "daily": 20789,
+  "current": [
+    {
+      "symbol": "BERAUSDT",
+      "change": 5.183
+    },
+    {
+      "symbol": "SOXSBUSDT",
+      "change": 5.161
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "change": 3.521
+    },
+    {
+      "symbol": "EULUSDT",
+      "change": 3.339
+    },
+    {
+      "symbol": "VANAUSDT",
+      "change": 0.672
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.381
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 0.376
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": 0.28
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "change": 0.206
+    },
+    {
+      "symbol": "XUSDUSDT",
+      "change": 0.01
+    }
+  ],
+  "current_day": 20789,
+  "version": "1.1",
+  "report_version": "1.1"
 }
