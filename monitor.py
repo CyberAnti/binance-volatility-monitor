@@ -89,14 +89,23 @@ def scan():
 
     daily=[]
 
-    for i in range(0,len(eligible),100):
-        daily+=api(
-            SPOT,
-            '/api/v3/ticker/tradingDay',
-            symbols=json.dumps([
-                x['symbol'] for x in eligible[i:i+100]
-            ]),
-            timeZone='0'
+    for i in range(0,len(eligible),20):
+        try:
+            daily+=api(
+                SPOT,
+                '/api/v3/ticker/tradingDay',
+                symbols=json.dumps([
+                    x['symbol'] for x in eligible[i:i+20]
+                ],separators=(',',':')),
+                timeZone='0'
+            )
+        except Exception as e:
+            if hasattr(e,'read'):
+                print(e.read().decode('utf-8'))
+            raise
+
+        time.sleep(0.2)
+
         )
 
     current=rank([
