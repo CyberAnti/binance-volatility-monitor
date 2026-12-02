@@ -64,7 +64,7 @@ jobs:
       - name: Test dashboard rendering
         run: |
           python - <<'PY'
-          import dashboard_v13 as d
+          import dashboard_v14 as d
 
           sample = {
               'symbol': 'VANAUSDT',
