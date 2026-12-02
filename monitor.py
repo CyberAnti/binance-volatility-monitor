@@ -4,7 +4,7 @@ from urllib.request import urlopen, Request
 from urllib.parse import urlencode
 from pathlib import Path
 
-SPOT='https://api.binance.com'
+SPOT='https://data-api.binance.vision'
 FUT='https://fapi.binance.com'
 STATE=Path('state.json')
 MIN_VOLUME=5_000_000
