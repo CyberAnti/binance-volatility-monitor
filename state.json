@@ -66,14 +66,61 @@
         "고점 돌파"
       ],
       "bar": 1796183100000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 12.48454882571075,
+          "high": 16.0692212608158,
+          "low": -1.7305315203955507
+        }
+      },
       "alerted_at": 1796183302
     }
   ],
   "daily": 20789,
-  "current": [],
-  "current_day": null,
+  "current": [
+    {
+      "symbol": "VANAUSDT",
+      "change": 6.72
+    },
+    {
+      "symbol": "BERAUSDT",
+      "change": 5.942
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "change": 3.519
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 1.697
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 1.271
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 1.243
+    },
+    {
+      "symbol": "QNTUSDT",
+      "change": 1.205
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": 0.91
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "change": 0.721
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.693
+    }
+  ],
+  "current_day": 20789,
   "version": "1.1",
-  "report_version": null,
+  "report_version": "1.1",
   "upgrade_version": "1.3"
 }
