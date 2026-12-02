@@ -45,7 +45,8 @@
   "cooldown": {
     "VANAUSDT:UP": 1796183302,
     "RANK:ENAUSDT:NEW": 1796189749,
-    "RANK:PORTALUSDT:NEW": 1796190210
+    "RANK:PORTALUSDT:NEW": 1796190210,
+    "RANK:TRXUSDT:NEW": 1796190878
   },
   "signals": [
     {
@@ -86,39 +87,39 @@
     },
     {
       "symbol": "BERAUSDT",
-      "change": 5.815
+      "change": 4.551
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 4.399
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 1.385
+      "change": 4.106
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 1.311
+      "change": 1.141
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 0.9
     },
     {
       "symbol": "QNTUSDT",
-      "change": 1.261
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 1.065
+      "change": 0.808
     },
     {
       "symbol": "BCHUSDT",
-      "change": 0.941
+      "change": 0.753
     },
     {
       "symbol": "LTCUSDT",
-      "change": 0.887
+      "change": 0.63
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.52
     },
     {
       "symbol": "GRAMUSDT",
-      "change": 0.824
+      "change": 0.515
     }
   ],
   "current_day": 20789,
