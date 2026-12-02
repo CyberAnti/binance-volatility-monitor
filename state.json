@@ -46,7 +46,13 @@
     "VANAUSDT:UP": 1796183302,
     "RANK:ENAUSDT:NEW": 1796189749,
     "RANK:PORTALUSDT:NEW": 1796190210,
-    "RANK:TRXUSDT:NEW": 1796190878
+    "RANK:TRXUSDT:NEW": 1796190878,
+    "RANK:QNTUSDT:RANK_UP": 1796197553,
+    "RANK:TRXUSDT:RANK_UP": 1796197553,
+    "RANK:GRAMUSDT:RANK_UP": 1796197553,
+    "RANK:WLFIUSDT:NEW": 1796197553,
+    "RANK:ETHUSDT:NEW": 1796197553,
+    "RANK:BTCUSDT:NEW": 1796197553
   },
   "signals": [
     {
@@ -74,6 +80,11 @@
           "return": 12.48454882571075,
           "high": 16.0692212608158,
           "low": -1.7305315203955507
+        },
+        "4": {
+          "return": -7.045735475896175,
+          "high": 16.0692212608158,
+          "low": -7.540173053152044
         }
       },
       "alerted_at": 1796183302
@@ -82,44 +93,44 @@
   "daily": 20789,
   "current": [
     {
-      "symbol": "VANAUSDT",
-      "change": 6.317
+      "symbol": "QNTUSDT",
+      "change": 4.068
     },
     {
       "symbol": "BERAUSDT",
-      "change": 4.551
-    },
-    {
-      "symbol": "MARSCOINUSDT",
-      "change": 4.106
+      "change": 2.276
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 1.141
+      "change": 1.481
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 0.9
+      "symbol": "VANAUSDT",
+      "change": 1.478
     },
     {
-      "symbol": "QNTUSDT",
-      "change": 0.808
+      "symbol": "TRXUSDT",
+      "change": 0.832
     },
     {
       "symbol": "BCHUSDT",
       "change": 0.753
     },
     {
-      "symbol": "LTCUSDT",
-      "change": 0.63
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": 0.52
-    },
-    {
       "symbol": "GRAMUSDT",
-      "change": 0.515
+      "change": 0.721
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "change": 0.704
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 0.596
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.587
     }
   ],
   "current_day": 20789,
