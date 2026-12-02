@@ -1,10 +1,11 @@
+
 name: BINANCE Intelligence
 
 on:
   workflow_dispatch:
     inputs:
       force_report:
-        description: 'Send V1.3 dashboard for testing'
+        description: 'Send V1.5 dashboard for testing'
         required: false
         type: boolean
         default: false
@@ -54,17 +55,12 @@ jobs:
           PY
 
       - name: Check Python syntax
-        run: |
-          python -m py_compile monitor.py
-          python -m py_compile dashboard.py
-          python -m py_compile upgrade.py
-          python -m py_compile dashboard_v13.py
-          python -m py_compile upgrade_v13.py
+        run: python -m py_compile *.py
 
-      - name: Test dashboard rendering
+      - name: Test V1.5 dashboard
         run: |
           python - <<'PY'
-          import dashboard_v14 as d
+          import upgrade_v15 as v15
 
           sample = {
               'symbol': 'VANAUSDT',
@@ -91,10 +87,10 @@ jobs:
               'label': '시장 중립'
           }
 
-          image = d.alert_image(sample, btc)
+          image = v15.dash.alert_image(sample, btc)
           image.save('/tmp/alert-test.png')
 
-          image = d.daily_image(
+          image = v15.dash.daily_image(
               [{'symbol': 'VANAUSDT', 'change': 7.67}],
               [{'symbol': 'VANAUSDT', 'change': 7.26}],
               [sample],
@@ -105,15 +101,24 @@ jobs:
 
           image.save('/tmp/daily-test.png')
 
-          print('V1.3 dashboard rendering passed')
+          image = v15.ranking_image(
+              'BINANCE RANKING UPDATE\n'
+              'TOP 10 신규 진입\n'
+              'ENA | 10위\n'
+              '당일 상승률 +0.85%'
+          )
+
+          image.save('/tmp/ranking-test.png')
+
+          print('V1.5 dashboard rendering passed')
           PY
 
-      - name: Run BINANCE Intelligence V1.3
+      - name: Run BINANCE Intelligence V1.5
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FORCE_REPORT: ${{ inputs.force_report }}
-        run: python upgrade_v13.py
+        run: python upgrade_v15.py
 
       - name: Save state
         if: always()
