@@ -106,7 +106,7 @@ def scan():
 
         time.sleep(0.2)
 
-        )
+        
 
     current=rank([
         {
