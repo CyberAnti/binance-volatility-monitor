@@ -113,12 +113,13 @@ jobs:
           print('V1.5 dashboard rendering passed')
           PY
 
-      - name: Run BINANCE Intelligence V1.5
+      - name: Run BINANCE Intelligence V1.5 Multi Chat
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_GROUP_CHAT_ID: ${{ secrets.TELEGRAM_GROUP_CHAT_ID }}
           FORCE_REPORT: ${{ inputs.force_report }}
-        run: python upgrade_v15.py
+        run: python telegram_multi.py
 
       - name: Save state
         if: always()
