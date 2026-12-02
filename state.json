@@ -1,0 +1,48 @@
+{
+  "day": 20789,
+  "previous": [
+    {
+      "symbol": "TRUMPUSDT",
+      "change": 10.307898259705484
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "change": 8.3969465648855
+    },
+    {
+      "symbol": "VANAUSDT",
+      "change": 7.6700434153401
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "change": 7.665847665847658
+    },
+    {
+      "symbol": "BERAUSDT",
+      "change": 7.055630936227941
+    },
+    {
+      "symbol": "NBISBUSDT",
+      "change": 4.421312995980609
+    },
+    {
+      "symbol": "KORUBUSDT",
+      "change": 3.877005347593565
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "change": 3.5054476551397373
+    },
+    {
+      "symbol": "INTCBUSDT",
+      "change": 3.350732446539828
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "change": 3.3333333333333215
+    }
+  ],
+  "cooldown": {},
+  "signals": [],
+  "daily": 20789
+}
