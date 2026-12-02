@@ -44,7 +44,7 @@
   ],
   "cooldown": {
     "VANAUSDT:UP": 1796183302,
-    "RANK:ENAUSDT:NEW": 1796206374,
+    "RANK:ENAUSDT:NEW": 1796230848,
     "RANK:PORTALUSDT:NEW": 1796190210,
     "RANK:TRXUSDT:NEW": 1796190878,
     "RANK:QNTUSDT:RANK_UP": 1796197553,
@@ -63,7 +63,11 @@
     "RANK:RESOLVUSDT:NEW": 1796214496,
     "RANK:UNIUSDT:NEW": 1796214496,
     "RANK:ANIMEUSDT:NEW": 1796223264,
-    "RANK:FILUSDT:NEW": 1796223264
+    "RANK:FILUSDT:NEW": 1796223264,
+    "RANK:SAHARAUSDT:NEW": 1796230848,
+    "RANK:ATUSDT:NEW": 1796230848,
+    "RANK:SPCXBUSDT:NEW": 1796230848,
+    "MARSCOINUSDT:UP": 1796230848
   },
   "signals": [
     {
@@ -99,49 +103,74 @@
         }
       },
       "alerted_at": 1796183302
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "price": 0.0401,
+      "score": 96.5,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 7.5067024128686155,
+      "m60": 11.388888888888893,
+      "vr": 20.22824346487225,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5968965467932307,
+      "expansion": 1.9790624771267893,
+      "rsi": 75.91796679131613,
+      "atr": 2.0504008147988078,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장",
+        "RSI 과열 주의"
+      ],
+      "bar": 1796230800000,
+      "results": {},
+      "alerted_at": 1796230848
     }
   ],
   "daily": 20789,
   "current": [
     {
       "symbol": "MEMEUSDT",
-      "change": 144.33
+      "change": 102.749
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "change": 9.471
     },
     {
       "symbol": "RAREUSDT",
-      "change": 9.625
+      "change": 6.93
+    },
+    {
+      "symbol": "ATUSDT",
+      "change": 6.134
     },
     {
       "symbol": "MONUSDT",
-      "change": 7.501
-    },
-    {
-      "symbol": "ANIMEUSDT",
-      "change": 4.837
-    },
-    {
-      "symbol": "FILUSDT",
-      "change": 4.699
+      "change": 4.256
     },
     {
       "symbol": "QNTUSDT",
-      "change": 4.305
+      "change": 3.35
     },
     {
-      "symbol": "FETUSDT",
-      "change": 2.579
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 2.534
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 2.251
+      "symbol": "FILUSDT",
+      "change": 2.069
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.06
+      "change": 1.631
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": 1.363
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 1.235
     }
   ],
   "current_day": 20789,
