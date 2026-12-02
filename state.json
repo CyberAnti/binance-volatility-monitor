@@ -30,16 +30,16 @@
       "change": 2.441462021701879
     },
     {
-      "symbol": "SKHYBUSDT",
-      "change": 2.136982089322781
-    },
-    {
       "symbol": "BNBUSDT",
       "change": 2.019036631093152
     },
     {
-      "symbol": "SNXXBUSDT",
-      "change": 1.8779342723004744
+      "symbol": "AAVEUSDT",
+      "change": 1.4209591474245054
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 1.3461538461538414
     }
   ],
   "cooldown": {
@@ -71,50 +71,9 @@
     }
   ],
   "daily": 20789,
-  "current": [
-    {
-      "symbol": "VANAUSDT",
-      "change": 7.258
-    },
-    {
-      "symbol": "BERAUSDT",
-      "change": 4.93
-    },
-    {
-      "symbol": "WLFIUSDT",
-      "change": 4.225
-    },
-    {
-      "symbol": "BCHUSDT",
-      "change": 0.753
-    },
-    {
-      "symbol": "ACEUSDT",
-      "change": 0.673
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 0.583
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": 0.451
-    },
-    {
-      "symbol": "GRAMUSDT",
-      "change": 0.309
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change": 0.289
-    },
-    {
-      "symbol": "EULUSDT",
-      "change": 0.163
-    }
-  ],
-  "current_day": 20789,
+  "current": [],
+  "current_day": null,
   "version": "1.1",
-  "report_version": "1.1",
-  "upgrade_version": "1.2"
+  "report_version": null,
+  "upgrade_version": "1.3"
 }
