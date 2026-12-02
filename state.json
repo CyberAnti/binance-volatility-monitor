@@ -46,7 +46,7 @@
     "VANAUSDT:UP": 1796183302,
     "RANK:ENAUSDT:NEW": 1796230848,
     "RANK:PORTALUSDT:NEW": 1796190210,
-    "RANK:TRXUSDT:NEW": 1796190878,
+    "RANK:TRXUSDT:NEW": 1796237890,
     "RANK:QNTUSDT:RANK_UP": 1796197553,
     "RANK:TRXUSDT:RANK_UP": 1796197553,
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
@@ -54,7 +54,7 @@
     "RANK:ETHUSDT:NEW": 1796197553,
     "RANK:BTCUSDT:NEW": 1796197553,
     "RANK:RAREUSDT:NEW": 1796206374,
-    "RANK:MARSCOINUSDT:NEW": 1796206374,
+    "RANK:MARSCOINUSDT:NEW": 1796237890,
     "RANK:PUMPUSDT:NEW": 1796206374,
     "RANK:ARBUSDT:NEW": 1796206374,
     "RANK:FETUSDT:NEW": 1796223264,
@@ -67,7 +67,8 @@
     "RANK:SAHARAUSDT:NEW": 1796230848,
     "RANK:ATUSDT:NEW": 1796230848,
     "RANK:SPCXBUSDT:NEW": 1796230848,
-    "MARSCOINUSDT:UP": 1796230848
+    "MARSCOINUSDT:UP": 1796230848,
+    "RANK:BARDUSDT:NEW": 1796237890
   },
   "signals": [
     {
@@ -126,7 +127,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1796230800000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 5.236907730673335,
+          "high": 6.483790523690791,
+          "low": -3.740648379052358
+        }
+      },
       "alerted_at": 1796230848
     }
   ],
@@ -134,43 +141,43 @@
   "current": [
     {
       "symbol": "MEMEUSDT",
-      "change": 102.749
+      "change": 97.938
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "change": 32.258
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 9.471
-    },
-    {
-      "symbol": "RAREUSDT",
-      "change": 6.93
+      "change": 8.37
     },
     {
       "symbol": "ATUSDT",
-      "change": 6.134
+      "change": 7.249
+    },
+    {
+      "symbol": "RAREUSDT",
+      "change": 6.545
     },
     {
       "symbol": "MONUSDT",
-      "change": 4.256
+      "change": 5.385
     },
     {
-      "symbol": "QNTUSDT",
-      "change": 3.35
-    },
-    {
-      "symbol": "FILUSDT",
-      "change": 2.069
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 1.631
+      "symbol": "BARDUSDT",
+      "change": 2.579
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": 1.363
+      "change": 2.558
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 1.235
+      "symbol": "FILUSDT",
+      "change": 1.199
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 1.04
     }
   ],
   "current_day": 20789,
