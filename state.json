@@ -66,11 +66,14 @@
     "RANK:FILUSDT:NEW": 1796223264,
     "RANK:SAHARAUSDT:NEW": 1796230848,
     "RANK:ATUSDT:NEW": 1796230848,
-    "RANK:SPCXBUSDT:NEW": 1796230848,
+    "RANK:SPCXBUSDT:NEW": 1796268944,
     "MARSCOINUSDT:UP": 1796230848,
     "RANK:BARDUSDT:NEW": 1796237890,
-    "RANK:NEARUSDT:NEW": 1796245371,
-    "RANK:TAOUSDT:NEW": 1796245371
+    "RANK:NEARUSDT:NEW": 1796268944,
+    "RANK:TAOUSDT:NEW": 1796245371,
+    "RANK:MEMEUSDT:RANK_UP": 1796268944,
+    "RANK:AAVEUSDT:NEW": 1796268944,
+    "RANK:ZECUSDT:NEW": 1796268944
   },
   "signals": [
     {
@@ -164,7 +167,13 @@
         "변동성 확장"
       ],
       "bar": 1796259600000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 1.726618705035965,
+          "high": 5.035971223021596,
+          "low": -3.3093525179855976
+        }
+      },
       "alerted_at": 1796259703
     }
   ],
@@ -172,43 +181,43 @@
   "current": [
     {
       "symbol": "VANAUSDT",
-      "change": 4.511
-    },
-    {
-      "symbol": "APEUSDT",
-      "change": 2.618
-    },
-    {
-      "symbol": "MARSCOINUSDT",
-      "change": 2.137
+      "change": 5.263
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 1.957
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 1.621
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 1.52
+      "change": 2.153
     },
     {
       "symbol": "MEMEUSDT",
-      "change": 1.325
+      "change": 1.987
     },
     {
-      "symbol": "FILUSDT",
-      "change": 1.072
+      "symbol": "NEARUSDT",
+      "change": 1.971
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 1.716
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": 1.669
+    },
+    {
+      "symbol": "APEUSDT",
+      "change": 1.396
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 1.282
     },
     {
       "symbol": "WLDUSDT",
-      "change": 0.876
+      "change": 1.209
     },
     {
-      "symbol": "AVAXUSDT",
-      "change": 0.847
+      "symbol": "ZECUSDT",
+      "change": 1.182
     }
   ],
   "current_day": 20790,
