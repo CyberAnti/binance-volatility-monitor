@@ -46,7 +46,7 @@
     "VANAUSDT:UP": 1796259703,
     "RANK:ENAUSDT:NEW": 1796251945,
     "RANK:PORTALUSDT:NEW": 1796190210,
-    "RANK:TRXUSDT:NEW": 1796277617,
+    "RANK:TRXUSDT:NEW": 1796424816,
     "RANK:QNTUSDT:RANK_UP": 1796197553,
     "RANK:TRXUSDT:RANK_UP": 1796197553,
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
@@ -66,7 +66,7 @@
     "RANK:FILUSDT:NEW": 1796223264,
     "RANK:SAHARAUSDT:NEW": 1796230848,
     "RANK:ATUSDT:NEW": 1796230848,
-    "RANK:SPCXBUSDT:NEW": 1796268944,
+    "RANK:SPCXBUSDT:NEW": 1796424816,
     "MARSCOINUSDT:UP": 1796230848,
     "RANK:BARDUSDT:NEW": 1796237890,
     "RANK:NEARUSDT:NEW": 1796268944,
@@ -93,7 +93,9 @@
     "RANK:PARTIUSDT:NEW": 1796414032,
     "ACTUSDT:UP": 1796414032,
     "RANK:CKBUSDT:RANK_UP": 1796417582,
-    "RANK:ALGOUSDT:NEW": 1796421125
+    "RANK:ALGOUSDT:NEW": 1796421125,
+    "RANK:RWUSDUSDT:RANK_UP": 1796424816,
+    "RANK:BFUSDUSDT:RANK_UP": 1796424816
   },
   "signals": [
     {
@@ -249,36 +251,16 @@
   "daily": 20791,
   "current": [
     {
-      "symbol": "ACTUSDT",
-      "change": 27.106
+      "symbol": "BIGTIMEUSDT",
+      "change": 13.232
     },
     {
-      "symbol": "BIGTIMEUSDT",
-      "change": 20.611
+      "symbol": "ACTUSDT",
+      "change": 9.954
     },
     {
       "symbol": "CKBUSDT",
-      "change": 8.991
-    },
-    {
-      "symbol": "PARTIUSDT",
-      "change": 0.722
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 0.536
-    },
-    {
-      "symbol": "MMTUSDT",
-      "change": 0.379
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 0.106
-    },
-    {
-      "symbol": "UUSDT",
-      "change": 0.0
+      "change": 5.811
     },
     {
       "symbol": "RWUSDUSDT",
@@ -287,6 +269,26 @@
     {
       "symbol": "BFUSDUSDT",
       "change": -0.01
+    },
+    {
+      "symbol": "UUSDT",
+      "change": -0.02
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "change": -1.169
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": -1.655
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": -5.408
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": -5.555
     }
   ],
   "current_day": 20791,
