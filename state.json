@@ -75,7 +75,7 @@
     "RANK:AAVEUSDT:NEW": 1796268944,
     "RANK:ZECUSDT:NEW": 1796414032,
     "RANK:SPCXBUSDT:RANK_UP": 1796277617,
-    "RANK:UUSDT:NEW": 1796395560,
+    "RANK:UUSDT:NEW": 1796417582,
     "RANK:RWUSDUSDT:NEW": 1796395560,
     "RANK:TRUMPUSDT:NEW": 1796277617,
     "RANK:PEPEUSDT:NEW": 1796277617,
@@ -91,7 +91,8 @@
     "RANK:XPLUSDT:RANK_UP": 1796409798,
     "RANK:BIGTIMEUSDT:NEW": 1796414032,
     "RANK:PARTIUSDT:NEW": 1796414032,
-    "ACTUSDT:UP": 1796414032
+    "ACTUSDT:UP": 1796414032,
+    "RANK:CKBUSDT:RANK_UP": 1796417582
   },
   "signals": [
     {
@@ -234,7 +235,13 @@
         "변동성 확장"
       ],
       "bar": 1796413500000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 0.8631319358816336,
+          "high": 3.205918618988912,
+          "low": -3.329223181257701
+        }
+      },
       "alerted_at": 1796414032
     }
   ],
@@ -242,43 +249,43 @@
   "current": [
     {
       "symbol": "ACTUSDT",
-      "change": 21.44
+      "change": 24.349
     },
     {
       "symbol": "BIGTIMEUSDT",
       "change": 20.611
     },
     {
+      "symbol": "CKBUSDT",
+      "change": 6.798
+    },
+    {
       "symbol": "PARTIUSDT",
-      "change": 8.664
+      "change": 3.61
     },
     {
       "symbol": "MMTUSDT",
-      "change": 3.886
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 2.339
-    },
-    {
-      "symbol": "CKBUSDT",
-      "change": 2.193
+      "change": 2.844
     },
     {
       "symbol": "ZECUSDT",
-      "change": 0.61
+      "change": 1.872
+    },
+    {
+      "symbol": "ARBUSDT",
+      "change": 1.504
     },
     {
       "symbol": "XPLUSDT",
-      "change": 0.109
+      "change": 0.546
     },
     {
       "symbol": "BFUSDUSDT",
-      "change": 0.0
+      "change": -0.01
     },
     {
-      "symbol": "RWUSDUSDT",
-      "change": 0.0
+      "symbol": "UUSDT",
+      "change": -0.01
     }
   ],
   "current_day": 20791,
