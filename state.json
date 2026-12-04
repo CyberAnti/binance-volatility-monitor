@@ -73,7 +73,7 @@
     "RANK:TAOUSDT:NEW": 1796245371,
     "RANK:MEMEUSDT:RANK_UP": 1796268944,
     "RANK:AAVEUSDT:NEW": 1796268944,
-    "RANK:ZECUSDT:NEW": 1796268944,
+    "RANK:ZECUSDT:NEW": 1796414032,
     "RANK:SPCXBUSDT:RANK_UP": 1796277617,
     "RANK:UUSDT:NEW": 1796395560,
     "RANK:RWUSDUSDT:NEW": 1796395560,
@@ -88,7 +88,10 @@
     "RANK:ALGOUSDT:RANK_UP": 1796406252,
     "RANK:ACTUSDT:NEW": 1796409798,
     "RANK:PORTALUSDT:RANK_UP": 1796409798,
-    "RANK:XPLUSDT:RANK_UP": 1796409798
+    "RANK:XPLUSDT:RANK_UP": 1796409798,
+    "RANK:BIGTIMEUSDT:NEW": 1796414032,
+    "RANK:PARTIUSDT:NEW": 1796414032,
+    "ACTUSDT:UP": 1796414032
   },
   "signals": [
     {
@@ -210,49 +213,72 @@
         }
       },
       "alerted_at": 1796259703
+    },
+    {
+      "symbol": "ACTUSDT",
+      "price": 0.00811,
+      "score": 90.3,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 1.8844221105527525,
+      "m60": 7.559681697612719,
+      "vr": 2.913199111925674,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5175613245766794,
+      "expansion": 2.0998709638548663,
+      "rsi": 68.75460508620048,
+      "atr": 2.6060172550630982,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1796413500000,
+      "results": {},
+      "alerted_at": 1796414032
     }
   ],
   "daily": 20791,
   "current": [
     {
       "symbol": "ACTUSDT",
-      "change": 15.314
+      "change": 21.44
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "change": 20.611
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "change": 8.664
     },
     {
       "symbol": "MMTUSDT",
-      "change": 4.455
+      "change": 3.886
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.506
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 1.026
+      "change": 2.339
     },
     {
       "symbol": "CKBUSDT",
-      "change": 0.987
+      "change": 2.193
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": 0.61
     },
     {
       "symbol": "XPLUSDT",
-      "change": 0.917
+      "change": 0.109
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 0.85
-    },
-    {
-      "symbol": "ASTERUSDT",
-      "change": 0.099
+      "symbol": "BFUSDUSDT",
+      "change": 0.0
     },
     {
       "symbol": "RWUSDUSDT",
       "change": 0.0
-    },
-    {
-      "symbol": "BFUSDUSDT",
-      "change": -0.01
     }
   ],
   "current_day": 20791,
