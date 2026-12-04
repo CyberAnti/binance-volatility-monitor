@@ -84,7 +84,8 @@
     "RANK:ASTERUSDT:NEW": 1796395560,
     "RANK:MMTUSDT:NEW": 1796399185,
     "RANK:ARBUSDT:RANK_UP": 1796399185,
-    "RANK:XPLUSDT:NEW": 1796402653
+    "RANK:XPLUSDT:NEW": 1796402653,
+    "RANK:ALGOUSDT:RANK_UP": 1796406252
   },
   "signals": [
     {
@@ -212,27 +213,19 @@
   "current": [
     {
       "symbol": "MMTUSDT",
-      "change": 9.1
-    },
-    {
-      "symbol": "CKBUSDT",
-      "change": 1.754
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 1.754
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 0.84
+      "change": 3.507
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 0.744
+      "change": 1.382
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 0.262
+      "symbol": "ARBUSDT",
+      "change": 1.337
+    },
+    {
+      "symbol": "CKBUSDT",
+      "change": 1.316
     },
     {
       "symbol": "RWUSDUSDT",
@@ -247,8 +240,16 @@
       "change": -0.02
     },
     {
+      "symbol": "PORTALUSDT",
+      "change": -0.187
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": -0.218
+    },
+    {
       "symbol": "ASTERUSDT",
-      "change": -0.547
+      "change": -1.02
     }
   ],
   "current_day": 20791,
