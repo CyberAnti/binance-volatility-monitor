@@ -70,7 +70,7 @@
     "MARSCOINUSDT:UP": 1796230848,
     "RANK:BARDUSDT:NEW": 1796237890,
     "RANK:NEARUSDT:NEW": 1796268944,
-    "RANK:TAOUSDT:NEW": 1796553633,
+    "RANK:TAOUSDT:NEW": 1796588563,
     "RANK:MEMEUSDT:RANK_UP": 1796268944,
     "RANK:AAVEUSDT:NEW": 1796553633,
     "RANK:ZECUSDT:NEW": 1796414032,
@@ -354,43 +354,43 @@
   "current": [
     {
       "symbol": "XECUSDT",
-      "change": 23.614
+      "change": 22.892
     },
     {
       "symbol": "RAYUSDT",
-      "change": 17.355
+      "change": 17.806
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 16.944
-    },
-    {
-      "symbol": "APTUSDT",
-      "change": 11.908
+      "change": 16.279
     },
     {
       "symbol": "BCHUSDT",
-      "change": 11.709
+      "change": 14.051
     },
     {
-      "symbol": "DOGEUSDT",
-      "change": 10.096
-    },
-    {
-      "symbol": "INJUSDT",
-      "change": 9.592
+      "symbol": "APTUSDT",
+      "change": 12.769
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 9.435
+      "change": 11.332
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 10.366
     },
     {
       "symbol": "ARBUSDT",
-      "change": 9.27
+      "change": 10.256
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 8.672
+      "symbol": "INJUSDT",
+      "change": 10.105
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": 9.778
     }
   ],
   "current_day": 20793,
