@@ -102,7 +102,9 @@
     "RANK:AAVEUSDT:RANK_UP": 1796523506,
     "RANK:BCHUSDT:NEW": 1796523506,
     "RANK:HYPEUSDT:NEW": 1796526937,
-    "RANK:APTUSDT:NEW": 1796526937
+    "RANK:APTUSDT:NEW": 1796526937,
+    "RANK:CAKEUSDT:NEW": 1796530841,
+    "RANK:WBTCUSDT:NEW": 1796530841
   },
   "signals": [
     {
@@ -284,7 +286,13 @@
         "변동성 확장"
       ],
       "bar": 1796526900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 1.4056224899598346,
+          "high": 5.421686746987953,
+          "low": -0.5020080321285092
+        }
+      },
       "alerted_at": 1796526937
     }
   ],
@@ -292,43 +300,43 @@
   "current": [
     {
       "symbol": "EULUSDT",
-      "change": 11.01
-    },
-    {
-      "symbol": "VANAUSDT",
-      "change": 5.603
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change": 4.521
+      "change": 8.938
     },
     {
       "symbol": "WBETHUSDT",
-      "change": 4.389
+      "change": 4.91
     },
     {
       "symbol": "ETHUSDT",
-      "change": 4.252
+      "change": 4.874
     },
     {
-      "symbol": "BNBUSDT",
-      "change": 3.477
+      "symbol": "SOLUSDT",
+      "change": 4.451
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 3.466
+      "change": 4.111
+    },
+    {
+      "symbol": "VANAUSDT",
+      "change": 3.905
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 3.618
     },
     {
       "symbol": "BCHUSDT",
-      "change": 3.101
+      "change": 3.354
     },
     {
-      "symbol": "AAVEUSDT",
-      "change": 2.892
+      "symbol": "CAKEUSDT",
+      "change": 2.958
     },
     {
-      "symbol": "APTUSDT",
-      "change": 2.862
+      "symbol": "WBTCUSDT",
+      "change": 2.909
     }
   ],
   "current_day": 20793,
