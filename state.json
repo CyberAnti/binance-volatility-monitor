@@ -52,7 +52,7 @@
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
     "RANK:WLFIUSDT:NEW": 1796535106,
     "RANK:ETHUSDT:NEW": 1796523506,
-    "RANK:BTCUSDT:NEW": 1796197553,
+    "RANK:BTCUSDT:NEW": 1796565054,
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796237890,
     "RANK:PUMPUSDT:NEW": 1796206374,
@@ -110,7 +110,7 @@
     "RANK:DOGEUSDT:NEW": 1796560700,
     "RANK:ZROUSDT:NEW": 1796543342,
     "RANK:INJUSDT:NEW": 1796546331,
-    "RANK:STRKUSDT:NEW": 1796549872,
+    "RANK:STRKUSDT:NEW": 1796565054,
     "RANK:INJUSDT:RANK_UP": 1796549872,
     "RANK:APTUSDT:RANK_UP": 1796553633,
     "APTUSDT:UP": 1796553633,
@@ -346,43 +346,43 @@
   "current": [
     {
       "symbol": "PEPEUSDT",
-      "change": 14.618
+      "change": 15.282
     },
     {
       "symbol": "ARBUSDT",
-      "change": 14.201
+      "change": 13.609
     },
     {
       "symbol": "APTUSDT",
-      "change": 13.231
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 11.986
-    },
-    {
-      "symbol": "BCHUSDT",
-      "change": 10.823
+      "change": 11.754
     },
     {
       "symbol": "INJUSDT",
-      "change": 10.309
+      "change": 11.006
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 10.316
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 8.865
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 7.943
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 9.715
+      "change": 7.225
     },
     {
       "symbol": "SOLUSDT",
-      "change": 8.778
+      "change": 6.959
     },
     {
-      "symbol": "ETHUSDT",
-      "change": 8.476
-    },
-    {
-      "symbol": "WBTCUSDT",
-      "change": 8.309
+      "symbol": "BTCUSDT",
+      "change": 6.563
     }
   ],
   "current_day": 20793,
