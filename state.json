@@ -50,7 +50,7 @@
     "RANK:QNTUSDT:RANK_UP": 1796197553,
     "RANK:TRXUSDT:RANK_UP": 1796197553,
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
-    "RANK:WLFIUSDT:NEW": 1796277617,
+    "RANK:WLFIUSDT:NEW": 1796535106,
     "RANK:ETHUSDT:NEW": 1796523506,
     "RANK:BTCUSDT:NEW": 1796197553,
     "RANK:RAREUSDT:NEW": 1796206374,
@@ -78,7 +78,7 @@
     "RANK:UUSDT:NEW": 1796417582,
     "RANK:RWUSDUSDT:NEW": 1796421125,
     "RANK:TRUMPUSDT:NEW": 1796277617,
-    "RANK:PEPEUSDT:NEW": 1796277617,
+    "RANK:PEPEUSDT:NEW": 1796535106,
     "RANK:GRAMUSDT:NEW": 1796277617,
     "RANK:BFUSDUSDT:NEW": 1796395560,
     "RANK:ASTERUSDT:NEW": 1796395560,
@@ -104,7 +104,8 @@
     "RANK:HYPEUSDT:NEW": 1796526937,
     "RANK:APTUSDT:NEW": 1796526937,
     "RANK:CAKEUSDT:NEW": 1796530841,
-    "RANK:WBTCUSDT:NEW": 1796530841
+    "RANK:WBTCUSDT:NEW": 1796530841,
+    "RANK:BCHUSDT:RANK_UP": 1796535106
   },
   "signals": [
     {
@@ -300,43 +301,43 @@
   "current": [
     {
       "symbol": "EULUSDT",
-      "change": 8.938
+      "change": 6.995
     },
     {
       "symbol": "WBETHUSDT",
-      "change": 4.91
+      "change": 4.492
     },
     {
       "symbol": "ETHUSDT",
-      "change": 4.874
+      "change": 4.444
     },
     {
       "symbol": "SOLUSDT",
-      "change": 4.451
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": 4.111
-    },
-    {
-      "symbol": "VANAUSDT",
-      "change": 3.905
-    },
-    {
-      "symbol": "BNBUSDT",
-      "change": 3.618
+      "change": 4.133
     },
     {
       "symbol": "BCHUSDT",
       "change": 3.354
     },
     {
-      "symbol": "CAKEUSDT",
-      "change": 2.958
+      "symbol": "PEPEUSDT",
+      "change": 3.322
     },
     {
-      "symbol": "WBTCUSDT",
-      "change": 2.909
+      "symbol": "HYPEUSDT",
+      "change": 3.075
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 3.051
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "change": 2.817
+    },
+    {
+      "symbol": "CAKEUSDT",
+      "change": 2.718
     }
   ],
   "current_day": 20793,
