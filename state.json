@@ -58,7 +58,7 @@
     "RANK:PUMPUSDT:NEW": 1796206374,
     "RANK:ARBUSDT:NEW": 1796206374,
     "RANK:FETUSDT:NEW": 1796223264,
-    "RANK:MEMEUSDT:NEW": 1796214496,
+    "RANK:MEMEUSDT:NEW": 1796543342,
     "RANK:MONUSDT:NEW": 1796214496,
     "RANK:RESOLVUSDT:NEW": 1796214496,
     "RANK:UNIUSDT:NEW": 1796214496,
@@ -70,7 +70,7 @@
     "MARSCOINUSDT:UP": 1796230848,
     "RANK:BARDUSDT:NEW": 1796237890,
     "RANK:NEARUSDT:NEW": 1796268944,
-    "RANK:TAOUSDT:NEW": 1796523506,
+    "RANK:TAOUSDT:NEW": 1796543342,
     "RANK:MEMEUSDT:RANK_UP": 1796268944,
     "RANK:AAVEUSDT:NEW": 1796268944,
     "RANK:ZECUSDT:NEW": 1796414032,
@@ -107,7 +107,8 @@
     "RANK:WBTCUSDT:NEW": 1796530841,
     "RANK:BCHUSDT:RANK_UP": 1796535106,
     "RANK:VANAUSDT:NEW": 1796538488,
-    "RANK:DOGEUSDT:NEW": 1796538488
+    "RANK:DOGEUSDT:NEW": 1796538488,
+    "RANK:ZROUSDT:NEW": 1796543342
   },
   "signals": [
     {
@@ -294,6 +295,11 @@
           "return": 1.4056224899598346,
           "high": 5.421686746987953,
           "low": -0.5020080321285092
+        },
+        "4": {
+          "return": 1.5060240963855387,
+          "high": 5.421686746987953,
+          "low": -7.2289156626506035
         }
       },
       "alerted_at": 1796526937
@@ -302,44 +308,44 @@
   "daily": 20793,
   "current": [
     {
-      "symbol": "EULUSDT",
-      "change": 7.772
-    },
-    {
-      "symbol": "WBETHUSDT",
-      "change": 4.91
+      "symbol": "MEMEUSDT",
+      "change": 13.462
     },
     {
       "symbol": "ETHUSDT",
-      "change": 4.829
+      "change": 5.174
     },
     {
-      "symbol": "BCHUSDT",
-      "change": 3.987
+      "symbol": "WBETHUSDT",
+      "change": 5.142
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 3.886
+      "symbol": "EULUSDT",
+      "change": 4.922
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 3.654
+      "change": 4.651
     },
     {
-      "symbol": "BNBUSDT",
-      "change": 3.187
+      "symbol": "SOLUSDT",
+      "change": 4.362
     },
     {
-      "symbol": "VANAUSDT",
-      "change": 3.056
+      "symbol": "ZROUSDT",
+      "change": 3.824
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 3.797
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 2.648
+      "change": 3.365
     },
     {
-      "symbol": "APTUSDT",
-      "change": 2.338
+      "symbol": "TAOUSDT",
+      "change": 3.329
     }
   ],
   "current_day": 20793,
