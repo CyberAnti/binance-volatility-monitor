@@ -50,7 +50,7 @@
     "RANK:QNTUSDT:RANK_UP": 1796197553,
     "RANK:TRXUSDT:RANK_UP": 1796197553,
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
-    "RANK:WLFIUSDT:NEW": 1796535106,
+    "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796523506,
     "RANK:BTCUSDT:NEW": 1796565054,
     "RANK:RAREUSDT:NEW": 1796206374,
@@ -114,7 +114,9 @@
     "RANK:INJUSDT:RANK_UP": 1796549872,
     "RANK:APTUSDT:RANK_UP": 1796553633,
     "APTUSDT:UP": 1796553633,
-    "RANK:PEPEUSDT:RANK_UP": 1796560700
+    "RANK:PEPEUSDT:RANK_UP": 1796560700,
+    "RANK:XECUSDT:NEW": 1796568562,
+    "RANK:RAYUSDT:NEW": 1796568562
   },
   "signals": [
     {
@@ -337,6 +339,11 @@
           "return": 3.8799207023506144,
           "high": 4.078164825828368,
           "low": -0.5947323704333152
+        },
+        "4": {
+          "return": 2.40725007080147,
+          "high": 6.400453129425077,
+          "low": -0.5947323704333152
         }
       },
       "alerted_at": 1796553633
@@ -345,44 +352,44 @@
   "daily": 20793,
   "current": [
     {
+      "symbol": "XECUSDT",
+      "change": 32.048
+    },
+    {
       "symbol": "PEPEUSDT",
-      "change": 15.282
+      "change": 17.608
+    },
+    {
+      "symbol": "RAYUSDT",
+      "change": 16.95
     },
     {
       "symbol": "ARBUSDT",
-      "change": 13.609
+      "change": 14.694
     },
     {
       "symbol": "APTUSDT",
-      "change": 11.754
-    },
-    {
-      "symbol": "INJUSDT",
-      "change": 11.006
+      "change": 11.877
     },
     {
       "symbol": "BCHUSDT",
-      "change": 10.316
+      "change": 11.139
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 8.865
+      "symbol": "INJUSDT",
+      "change": 10.842
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 7.943
+      "change": 8.924
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 7.225
+      "change": 8.773
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 6.959
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 6.563
+      "symbol": "WLFIUSDT",
+      "change": 8.451
     }
   ],
   "current_day": 20793,
