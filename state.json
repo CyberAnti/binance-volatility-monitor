@@ -56,7 +56,7 @@
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796237890,
     "RANK:PUMPUSDT:NEW": 1796206374,
-    "RANK:ARBUSDT:NEW": 1796206374,
+    "RANK:ARBUSDT:NEW": 1796549872,
     "RANK:FETUSDT:NEW": 1796223264,
     "RANK:MEMEUSDT:NEW": 1796543342,
     "RANK:MONUSDT:NEW": 1796214496,
@@ -101,15 +101,17 @@
     "RANK:BNBUSDT:NEW": 1796546331,
     "RANK:AAVEUSDT:RANK_UP": 1796523506,
     "RANK:BCHUSDT:NEW": 1796523506,
-    "RANK:HYPEUSDT:NEW": 1796526937,
-    "RANK:APTUSDT:NEW": 1796538488,
+    "RANK:HYPEUSDT:NEW": 1796549872,
+    "RANK:APTUSDT:NEW": 1796549872,
     "RANK:CAKEUSDT:NEW": 1796530841,
     "RANK:WBTCUSDT:NEW": 1796530841,
     "RANK:BCHUSDT:RANK_UP": 1796546331,
     "RANK:VANAUSDT:NEW": 1796538488,
     "RANK:DOGEUSDT:NEW": 1796538488,
     "RANK:ZROUSDT:NEW": 1796543342,
-    "RANK:INJUSDT:NEW": 1796546331
+    "RANK:INJUSDT:NEW": 1796546331,
+    "RANK:STRKUSDT:NEW": 1796549872,
+    "RANK:INJUSDT:RANK_UP": 1796549872
   },
   "signals": [
     {
@@ -309,44 +311,44 @@
   "daily": 20793,
   "current": [
     {
+      "symbol": "STRKUSDT",
+      "change": 7.828
+    },
+    {
       "symbol": "BCHUSDT",
-      "change": 5.57
-    },
-    {
-      "symbol": "WBETHUSDT",
-      "change": 5.043
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 4.996
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change": 4.433
+      "change": 6.962
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 4.319
-    },
-    {
-      "symbol": "ZROUSDT",
-      "change": 4.265
+      "change": 6.645
     },
     {
       "symbol": "INJUSDT",
-      "change": 3.402
+      "change": 6.456
     },
     {
-      "symbol": "BNBUSDT",
-      "change": 3.218
+      "symbol": "APTUSDT",
+      "change": 5.508
     },
     {
-      "symbol": "EULUSDT",
-      "change": 3.109
+      "symbol": "ETHUSDT",
+      "change": 5.484
     },
     {
-      "symbol": "DOGEUSDT",
-      "change": 3.051
+      "symbol": "ZROUSDT",
+      "change": 4.706
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 4.627
+    },
+    {
+      "symbol": "ARBUSDT",
+      "change": 4.043
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change": 3.67
     }
   ],
   "current_day": 20793,
