@@ -117,7 +117,7 @@
     "RANK:PEPEUSDT:RANK_UP": 1796560700,
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
-    "RANK:SOLUSDT:NEW": 1796571977
+    "RANK:SOLUSDT:NEW": 1796592262
   },
   "signals": [
     {
@@ -354,43 +354,43 @@
   "current": [
     {
       "symbol": "XECUSDT",
-      "change": 22.892
-    },
-    {
-      "symbol": "RAYUSDT",
-      "change": 17.806
+      "change": 22.169
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 16.279
+      "change": 16.944
+    },
+    {
+      "symbol": "RAYUSDT",
+      "change": 16.809
     },
     {
       "symbol": "BCHUSDT",
-      "change": 14.051
+      "change": 15.443
     },
     {
       "symbol": "APTUSDT",
-      "change": 12.769
+      "change": 11.938
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 11.332
+      "change": 11.699
     },
     {
       "symbol": "DOGEUSDT",
       "change": 10.366
     },
     {
-      "symbol": "ARBUSDT",
-      "change": 10.256
-    },
-    {
-      "symbol": "INJUSDT",
-      "change": 10.105
-    },
-    {
       "symbol": "TAOUSDT",
-      "change": 9.778
+      "change": 9.223
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 9.166
+    },
+    {
+      "symbol": "ARBUSDT",
+      "change": 8.974
     }
   ],
   "current_day": 20793,
