@@ -55,7 +55,7 @@
     "RANK:BTCUSDT:NEW": 1796615322,
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796237890,
-    "RANK:PUMPUSDT:NEW": 1796607580,
+    "RANK:PUMPUSDT:NEW": 1796619482,
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:FETUSDT:NEW": 1796223264,
     "RANK:MEMEUSDT:NEW": 1796543342,
@@ -118,13 +118,15 @@
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
     "RANK:SOLUSDT:NEW": 1796592262,
-    "RANK:ERAUSDT:NEW": 1796595776,
+    "RANK:ERAUSDT:NEW": 1796619482,
     "RANK:ESPUSDT:NEW": 1796607580,
     "RANK:CKBUSDT:NEW": 1796607580,
     "RANK:WLDUSDT:NEW": 1796607580,
     "RANK:ETHUSDT:RANK_UP": 1796611558,
     "RANK:QNTUSDT:NEW": 1796615322,
-    "RANK:UNIUSDT:RANK_UP": 1796615322
+    "RANK:UNIUSDT:RANK_UP": 1796615322,
+    "RANK:MUBARAKUSDT:NEW": 1796619482,
+    "RANK:WBTCUSDT:RANK_UP": 1796619482
   },
   "signals": [
     {
@@ -365,44 +367,44 @@
   "daily": 20794,
   "current": [
     {
-      "symbol": "ESPUSDT",
-      "change": 12.11
+      "symbol": "CKBUSDT",
+      "change": 21.629
     },
     {
-      "symbol": "CKBUSDT",
-      "change": 8.076
+      "symbol": "ESPUSDT",
+      "change": 13.139
+    },
+    {
+      "symbol": "MUBARAKUSDT",
+      "change": 12.729
     },
     {
       "symbol": "XPLUSDT",
-      "change": 3.038
+      "change": 3.466
     },
     {
       "symbol": "ETHUSDT",
-      "change": 2.531
-    },
-    {
-      "symbol": "QNTUSDT",
-      "change": 2.025
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 1.971
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 1.959
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 1.584
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 1.53
+      "change": 3.33
     },
     {
       "symbol": "WBTCUSDT",
-      "change": 1.517
+      "change": 2.386
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 2.375
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": 2.045
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 1.943
+    },
+    {
+      "symbol": "ERAUSDT",
+      "change": 1.927
     }
   ],
   "current_day": 20794,
