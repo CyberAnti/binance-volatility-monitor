@@ -51,11 +51,11 @@
     "RANK:TRXUSDT:RANK_UP": 1796197553,
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
     "RANK:WLFIUSDT:NEW": 1796568562,
-    "RANK:ETHUSDT:NEW": 1796523506,
+    "RANK:ETHUSDT:NEW": 1796607580,
     "RANK:BTCUSDT:NEW": 1796565054,
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796237890,
-    "RANK:PUMPUSDT:NEW": 1796206374,
+    "RANK:PUMPUSDT:NEW": 1796607580,
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:FETUSDT:NEW": 1796223264,
     "RANK:MEMEUSDT:NEW": 1796543342,
@@ -63,7 +63,7 @@
     "RANK:RESOLVUSDT:NEW": 1796214496,
     "RANK:UNIUSDT:NEW": 1796214496,
     "RANK:ANIMEUSDT:NEW": 1796277617,
-    "RANK:FILUSDT:NEW": 1796223264,
+    "RANK:FILUSDT:NEW": 1796607580,
     "RANK:SAHARAUSDT:NEW": 1796230848,
     "RANK:ATUSDT:NEW": 1796230848,
     "RANK:SPCXBUSDT:NEW": 1796424816,
@@ -72,7 +72,7 @@
     "RANK:NEARUSDT:NEW": 1796268944,
     "RANK:TAOUSDT:NEW": 1796588563,
     "RANK:MEMEUSDT:RANK_UP": 1796268944,
-    "RANK:AAVEUSDT:NEW": 1796553633,
+    "RANK:AAVEUSDT:NEW": 1796607580,
     "RANK:ZECUSDT:NEW": 1796414032,
     "RANK:SPCXBUSDT:RANK_UP": 1796277617,
     "RANK:UUSDT:NEW": 1796417582,
@@ -118,7 +118,10 @@
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
     "RANK:SOLUSDT:NEW": 1796592262,
-    "RANK:ERAUSDT:NEW": 1796595776
+    "RANK:ERAUSDT:NEW": 1796595776,
+    "RANK:ESPUSDT:NEW": 1796607580,
+    "RANK:CKBUSDT:NEW": 1796607580,
+    "RANK:WLDUSDT:NEW": 1796607580
   },
   "signals": [
     {
@@ -354,44 +357,44 @@
   "daily": 20794,
   "current": [
     {
-      "symbol": "PEPEUSDT",
-      "change": 0.57
+      "symbol": "ESPUSDT",
+      "change": 4.97
     },
     {
-      "symbol": "LTCUSDT",
-      "change": 0.403
+      "symbol": "CKBUSDT",
+      "change": 4.775
     },
     {
       "symbol": "XPLUSDT",
-      "change": 0.385
+      "change": 1.84
     },
     {
-      "symbol": "QNTUSDT",
-      "change": 0.367
+      "symbol": "PEPEUSDT",
+      "change": 0.855
     },
     {
-      "symbol": "XLMUSDT",
-      "change": 0.334
+      "symbol": "LTCUSDT",
+      "change": 0.605
     },
     {
-      "symbol": "BCHUSDT",
-      "change": 0.277
+      "symbol": "WLDUSDT",
+      "change": 0.583
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 0.218
+      "symbol": "FILUSDT",
+      "change": 0.579
     },
     {
-      "symbol": "MONUSDT",
-      "change": 0.215
+      "symbol": "PUMPUSDT",
+      "change": 0.296
     },
     {
-      "symbol": "DOGEUSDT",
-      "change": 0.204
+      "symbol": "AAVEUSDT",
+      "change": 0.293
     },
     {
-      "symbol": "WBTCUSDT",
-      "change": 0.196
+      "symbol": "ETHUSDT",
+      "change": 0.23
     }
   ],
   "current_day": 20794,
