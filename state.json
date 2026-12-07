@@ -52,7 +52,7 @@
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796607580,
-    "RANK:BTCUSDT:NEW": 1796565054,
+    "RANK:BTCUSDT:NEW": 1796615322,
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796237890,
     "RANK:PUMPUSDT:NEW": 1796607580,
@@ -88,7 +88,7 @@
     "RANK:ALGOUSDT:RANK_UP": 1796406252,
     "RANK:ACTUSDT:NEW": 1796409798,
     "RANK:PORTALUSDT:RANK_UP": 1796409798,
-    "RANK:XPLUSDT:RANK_UP": 1796409798,
+    "RANK:XPLUSDT:RANK_UP": 1796615322,
     "RANK:BIGTIMEUSDT:NEW": 1796414032,
     "RANK:PARTIUSDT:NEW": 1796414032,
     "ACTUSDT:UP": 1796526937,
@@ -122,7 +122,9 @@
     "RANK:ESPUSDT:NEW": 1796607580,
     "RANK:CKBUSDT:NEW": 1796607580,
     "RANK:WLDUSDT:NEW": 1796607580,
-    "RANK:ETHUSDT:RANK_UP": 1796611558
+    "RANK:ETHUSDT:RANK_UP": 1796611558,
+    "RANK:QNTUSDT:NEW": 1796615322,
+    "RANK:UNIUSDT:RANK_UP": 1796615322
   },
   "signals": [
     {
@@ -314,6 +316,11 @@
           "return": 1.5060240963855387,
           "high": 5.421686746987953,
           "low": -7.2289156626506035
+        },
+        "24": {
+          "return": -5.12048192771084,
+          "high": 10.441767068273089,
+          "low": -7.2289156626506035
         }
       },
       "alerted_at": 1796526937
@@ -358,44 +365,44 @@
   "daily": 20794,
   "current": [
     {
-      "symbol": "CKBUSDT",
-      "change": 17.697
-    },
-    {
       "symbol": "ESPUSDT",
-      "change": 7.007
+      "change": 12.11
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 2.021
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 1.812
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 1.783
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 1.671
+      "symbol": "CKBUSDT",
+      "change": 8.076
     },
     {
       "symbol": "XPLUSDT",
-      "change": 1.626
+      "change": 3.038
     },
     {
-      "symbol": "WBTCUSDT",
-      "change": 1.263
+      "symbol": "ETHUSDT",
+      "change": 2.531
+    },
+    {
+      "symbol": "QNTUSDT",
+      "change": 2.025
     },
     {
       "symbol": "UNIUSDT",
-      "change": 1.248
+      "change": 1.971
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 1.215
+      "symbol": "AAVEUSDT",
+      "change": 1.959
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": 1.584
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 1.53
+    },
+    {
+      "symbol": "WBTCUSDT",
+      "change": 1.517
     }
   ],
   "current_day": 20794,
