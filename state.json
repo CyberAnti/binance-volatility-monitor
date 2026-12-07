@@ -78,7 +78,7 @@
     "RANK:UUSDT:NEW": 1796417582,
     "RANK:RWUSDUSDT:NEW": 1796421125,
     "RANK:TRUMPUSDT:NEW": 1796277617,
-    "RANK:PEPEUSDT:NEW": 1796535106,
+    "RANK:PEPEUSDT:NEW": 1796623960,
     "RANK:GRAMUSDT:NEW": 1796277617,
     "RANK:BFUSDUSDT:NEW": 1796395560,
     "RANK:ASTERUSDT:NEW": 1796395560,
@@ -100,7 +100,7 @@
     "RANK:WBETHUSDT:NEW": 1796523506,
     "RANK:BNBUSDT:NEW": 1796546331,
     "RANK:AAVEUSDT:RANK_UP": 1796611558,
-    "RANK:BCHUSDT:NEW": 1796523506,
+    "RANK:BCHUSDT:NEW": 1796623960,
     "RANK:HYPEUSDT:NEW": 1796557030,
     "RANK:APTUSDT:NEW": 1796549872,
     "RANK:CAKEUSDT:NEW": 1796530841,
@@ -110,7 +110,7 @@
     "RANK:DOGEUSDT:NEW": 1796560700,
     "RANK:ZROUSDT:NEW": 1796543342,
     "RANK:INJUSDT:NEW": 1796595776,
-    "RANK:STRKUSDT:NEW": 1796565054,
+    "RANK:STRKUSDT:NEW": 1796623960,
     "RANK:INJUSDT:RANK_UP": 1796549872,
     "RANK:APTUSDT:RANK_UP": 1796553633,
     "APTUSDT:UP": 1796553633,
@@ -126,7 +126,8 @@
     "RANK:QNTUSDT:NEW": 1796615322,
     "RANK:UNIUSDT:RANK_UP": 1796615322,
     "RANK:MUBARAKUSDT:NEW": 1796619482,
-    "RANK:WBTCUSDT:RANK_UP": 1796619482
+    "RANK:WBTCUSDT:RANK_UP": 1796619482,
+    "RANK:XRPUSDT:NEW": 1796623960
   },
   "signals": [
     {
@@ -368,43 +369,43 @@
   "current": [
     {
       "symbol": "CKBUSDT",
-      "change": 21.629
+      "change": 34.27
     },
     {
       "symbol": "ESPUSDT",
-      "change": 13.139
+      "change": 15.372
     },
     {
       "symbol": "MUBARAKUSDT",
-      "change": 12.729
-    },
-    {
-      "symbol": "XPLUSDT",
-      "change": 3.466
+      "change": 11.73
     },
     {
       "symbol": "ETHUSDT",
-      "change": 3.33
+      "change": 3.935
     },
     {
       "symbol": "WBTCUSDT",
-      "change": 2.386
+      "change": 3.584
     },
     {
       "symbol": "BTCUSDT",
-      "change": 2.375
+      "change": 3.45
     },
     {
-      "symbol": "LTCUSDT",
-      "change": 2.045
+      "symbol": "PEPEUSDT",
+      "change": 3.419
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 1.943
+      "symbol": "BCHUSDT",
+      "change": 2.55
     },
     {
-      "symbol": "ERAUSDT",
-      "change": 1.927
+      "symbol": "XRPUSDT",
+      "change": 2.247
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 2.037
     }
   ],
   "current_day": 20794,
