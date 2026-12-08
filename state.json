@@ -551,43 +551,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 119.034
+      "change": 120.889
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 43.243
+      "change": 42.895
     },
     {
       "symbol": "ENAUSDT",
-      "change": 25.624
-    },
-    {
-      "symbol": "WINUSDT",
-      "change": 17.638
+      "change": 25.17
     },
     {
       "symbol": "INITUSDT",
-      "change": 17.219
+      "change": 19.127
+    },
+    {
+      "symbol": "WINUSDT",
+      "change": 17.143
     },
     {
       "symbol": "NMRUSDT",
-      "change": 16.96
+      "change": 15.2
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 10.671
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 6.398
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "change": 5.785
+      "change": 12.195
     },
     {
       "symbol": "SOMIUSDT",
-      "change": 4.954
+      "change": 6.016
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 5.963
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": 5.012
     }
   ],
   "current_day": 20795,
