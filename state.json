@@ -66,7 +66,7 @@
     "RANK:FILUSDT:NEW": 1796607580,
     "RANK:SAHARAUSDT:NEW": 1796230848,
     "RANK:ATUSDT:NEW": 1796230848,
-    "RANK:SPCXBUSDT:NEW": 1796742125,
+    "RANK:SPCXBUSDT:NEW": 1796762195,
     "MARSCOINUSDT:UP": 1796230848,
     "RANK:BARDUSDT:NEW": 1796237890,
     "RANK:NEARUSDT:NEW": 1796268944,
@@ -551,43 +551,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 111.741
+      "change": 119.034
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 43.418
+      "change": 43.243
     },
     {
       "symbol": "ENAUSDT",
-      "change": 25.397
-    },
-    {
-      "symbol": "NMRUSDT",
-      "change": 17.92
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 17.871
+      "change": 25.624
     },
     {
       "symbol": "WINUSDT",
-      "change": 13.315
+      "change": 17.638
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 17.219
+    },
+    {
+      "symbol": "NMRUSDT",
+      "change": 16.96
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 11.89
+      "change": 10.671
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 6.94
+      "change": 6.398
     },
     {
-      "symbol": "HEIUSDT",
-      "change": 6.066
+      "symbol": "SPCXBUSDT",
+      "change": 5.785
     },
     {
       "symbol": "SOMIUSDT",
-      "change": 5.52
+      "change": 4.954
     }
   ],
   "current_day": 20795,
