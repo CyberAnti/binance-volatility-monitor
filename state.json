@@ -508,7 +508,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1796753700000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 3.801169590643272,
+          "high": 4.775828460038989,
+          "low": -0.09746588693957392
+        }
+      },
       "alerted_at": 1796754084
     },
     {
@@ -531,7 +537,13 @@
         "변동성 확장"
       ],
       "bar": 1796753700000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -3.0336257309941494,
+          "high": 0.7858187134502925,
+          "low": -3.983918128654962
+        }
+      },
       "alerted_at": 1796754084
     }
   ],
@@ -539,43 +551,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 118.958
+      "change": 111.741
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 47.777
-    },
-    {
-      "symbol": "NMRUSDT",
-      "change": 20.16
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 18.281
+      "change": 43.418
     },
     {
       "symbol": "ENAUSDT",
-      "change": 17.914
+      "change": 25.397
+    },
+    {
+      "symbol": "NMRUSDT",
+      "change": 17.92
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 17.871
     },
     {
       "symbol": "WINUSDT",
-      "change": 15.143
+      "change": 13.315
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 13.11
-    },
-    {
-      "symbol": "SOMIUSDT",
-      "change": 8.209
+      "change": 11.89
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 7.528
+      "change": 6.94
     },
     {
       "symbol": "HEIUSDT",
-      "change": 5.902
+      "change": 6.066
+    },
+    {
+      "symbol": "SOMIUSDT",
+      "change": 5.52
     }
   ],
   "current_day": 20795,
