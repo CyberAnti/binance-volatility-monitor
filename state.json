@@ -513,6 +513,11 @@
           "return": 3.801169590643272,
           "high": 4.775828460038989,
           "low": -0.09746588693957392
+        },
+        "4": {
+          "return": 7.992202729044839,
+          "high": 10.038986354775826,
+          "low": -0.09746588693957392
         }
       },
       "alerted_at": 1796754084
@@ -542,6 +547,11 @@
           "return": -3.0336257309941494,
           "high": 0.7858187134502925,
           "low": -3.983918128654962
+        },
+        "4": {
+          "return": -0.47514619883041176,
+          "high": 5.062134502923987,
+          "low": -4.239766081871343
         }
       },
       "alerted_at": 1796754084
@@ -551,43 +561,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 120.889
+      "change": 111.944
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 42.895
+      "change": 45.597
     },
     {
       "symbol": "ENAUSDT",
-      "change": 25.17
+      "change": 25.964
     },
     {
       "symbol": "INITUSDT",
-      "change": 19.127
-    },
-    {
-      "symbol": "WINUSDT",
-      "change": 17.143
+      "change": 18.156
     },
     {
       "symbol": "NMRUSDT",
-      "change": 15.2
+      "change": 16.64
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 12.195
+      "change": 12.5
+    },
+    {
+      "symbol": "WINUSDT",
+      "change": 10.733
     },
     {
       "symbol": "SOMIUSDT",
-      "change": 6.016
+      "change": 6.511
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 5.963
+      "change": 5.305
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": 5.012
+      "change": 4.864
     }
   ],
   "current_day": 20795,
