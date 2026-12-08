@@ -55,7 +55,7 @@
     "RANK:BTCUSDT:NEW": 1796615322,
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796724930,
-    "RANK:PUMPUSDT:NEW": 1796619482,
+    "RANK:PUMPUSDT:NEW": 1796728784,
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:FETUSDT:NEW": 1796223264,
     "RANK:MEMEUSDT:NEW": 1796543342,
@@ -129,9 +129,10 @@
     "RANK:WBTCUSDT:RANK_UP": 1796619482,
     "RANK:XRPUSDT:NEW": 1796623960,
     "RANK:APEUSDT:NEW": 1796720641,
-    "RANK:WINUSDT:NEW": 1796720641,
+    "RANK:WINUSDT:NEW": 1796728784,
     "PEPEUSDT:UP": 1796720641,
-    "PORTALUSDT:UP": 1796724930
+    "PORTALUSDT:UP": 1796724930,
+    "RANK:NMRUSDT:NEW": 1796728784
   },
   "signals": [
     {
@@ -426,7 +427,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1796724900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -7.5457317073170715,
+          "high": 0.9146341463414753,
+          "low": -7.85060975609756
+        }
+      },
       "alerted_at": 1796724930
     }
   ],
@@ -434,43 +441,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 59.644
+      "change": 71.461
+    },
+    {
+      "symbol": "NMRUSDT",
+      "change": 31.04
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 17.378
+      "change": 14.329
     },
     {
       "symbol": "APEUSDT",
-      "change": 14.359
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 13.949
+      "change": 13.333
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 5.81
+      "change": 7.998
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "change": 6.713
     },
     {
       "symbol": "ZKUSDT",
-      "change": 4.252
+      "change": 5.669
+    },
+    {
+      "symbol": "WINUSDT",
+      "change": 5.528
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 5.286
     },
     {
       "symbol": "AVAXUSDT",
-      "change": 3.679
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 3.566
-    },
-    {
-      "symbol": "BCHUSDT",
-      "change": 3.341
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": 3.303
+      "change": 4.379
     }
   ],
   "current_day": 20795,
