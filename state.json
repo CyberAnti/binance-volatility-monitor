@@ -44,7 +44,7 @@
   ],
   "cooldown": {
     "VANAUSDT:UP": 1796259703,
-    "RANK:ENAUSDT:NEW": 1796251945,
+    "RANK:ENAUSDT:NEW": 1796738368,
     "RANK:PORTALUSDT:NEW": 1796724930,
     "RANK:TRXUSDT:NEW": 1796424816,
     "RANK:QNTUSDT:RANK_UP": 1796197553,
@@ -133,7 +133,9 @@
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796724930,
     "RANK:NMRUSDT:NEW": 1796728784,
-    "RANK:INITUSDT:NEW": 1796733334
+    "RANK:INITUSDT:NEW": 1796733334,
+    "RANK:SOMIUSDT:NEW": 1796738368,
+    "EDENUSDT:UP": 1796738368
   },
   "signals": [
     {
@@ -402,6 +404,11 @@
           "return": -0.5390835579514919,
           "high": 1.0781671159029615,
           "low": -0.5390835579514919
+        },
+        "4": {
+          "return": -0.26954177897573484,
+          "high": 1.0781671159029615,
+          "low": -1.3477088948787075
         }
       },
       "alerted_at": 1796720641
@@ -436,49 +443,71 @@
         }
       },
       "alerted_at": 1796724930
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price": 0.07521,
+      "score": 81.5,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 8.10694264769296,
+      "m60": 10.978308986277119,
+      "vr": 2.64546868584355,
+      "oi": null,
+      "funding": null,
+      "buy": 0.6217436749502864,
+      "expansion": 1.172817333050299,
+      "rsi": 65.43886434214943,
+      "atr": 5.67979936819079,
+      "tags": [
+        "고점 돌파"
+      ],
+      "bar": 1796737500000,
+      "results": {},
+      "alerted_at": 1796738368
     }
   ],
   "daily": 20795,
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 70.978
-    },
-    {
-      "symbol": "NMRUSDT",
-      "change": 25.92
+      "change": 103.1
     },
     {
       "symbol": "INITUSDT",
-      "change": 25.669
+      "change": 38.211
+    },
+    {
+      "symbol": "NMRUSDT",
+      "change": 21.28
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 16.159
+      "change": 14.939
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 14.996
-    },
-    {
-      "symbol": "APEUSDT",
-      "change": 12.564
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 9.645
+      "change": 14.56
     },
     {
       "symbol": "WINUSDT",
-      "change": 7.012
+      "change": 12.626
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 6.317
+      "symbol": "AAVEUSDT",
+      "change": 8.833
     },
     {
-      "symbol": "ZKUSDT",
-      "change": 5.984
+      "symbol": "SOMIUSDT",
+      "change": 8.068
+    },
+    {
+      "symbol": "APEUSDT",
+      "change": 7.692
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 6.576
     }
   ],
   "current_day": 20795,
