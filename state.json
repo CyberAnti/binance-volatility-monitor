@@ -132,7 +132,8 @@
     "RANK:WINUSDT:NEW": 1796728784,
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796724930,
-    "RANK:NMRUSDT:NEW": 1796728784
+    "RANK:NMRUSDT:NEW": 1796728784,
+    "RANK:INITUSDT:NEW": 1796733334
   },
   "signals": [
     {
@@ -441,43 +442,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 71.461
+      "change": 70.978
     },
     {
       "symbol": "NMRUSDT",
-      "change": 31.04
+      "change": 25.92
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 25.669
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 14.329
-    },
-    {
-      "symbol": "APEUSDT",
-      "change": 13.333
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 7.998
+      "change": 16.159
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 6.713
+      "change": 14.996
     },
     {
-      "symbol": "ZKUSDT",
-      "change": 5.669
+      "symbol": "APEUSDT",
+      "change": 12.564
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 9.645
     },
     {
       "symbol": "WINUSDT",
-      "change": 5.528
+      "change": 7.012
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 5.286
+      "change": 6.317
     },
     {
-      "symbol": "AVAXUSDT",
-      "change": 4.379
+      "symbol": "ZKUSDT",
+      "change": 5.984
     }
   ],
   "current_day": 20795,
