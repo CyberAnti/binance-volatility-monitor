@@ -72,13 +72,13 @@
     "RANK:NEARUSDT:NEW": 1796268944,
     "RANK:TAOUSDT:NEW": 1796588563,
     "RANK:MEMEUSDT:RANK_UP": 1796268944,
-    "RANK:AAVEUSDT:NEW": 1796607580,
+    "RANK:AAVEUSDT:NEW": 1796720641,
     "RANK:ZECUSDT:NEW": 1796414032,
     "RANK:SPCXBUSDT:RANK_UP": 1796277617,
     "RANK:UUSDT:NEW": 1796417582,
     "RANK:RWUSDUSDT:NEW": 1796421125,
     "RANK:TRUMPUSDT:NEW": 1796277617,
-    "RANK:PEPEUSDT:NEW": 1796623960,
+    "RANK:PEPEUSDT:NEW": 1796720641,
     "RANK:GRAMUSDT:NEW": 1796277617,
     "RANK:BFUSDUSDT:NEW": 1796395560,
     "RANK:ASTERUSDT:NEW": 1796395560,
@@ -127,7 +127,10 @@
     "RANK:UNIUSDT:RANK_UP": 1796615322,
     "RANK:MUBARAKUSDT:NEW": 1796619482,
     "RANK:WBTCUSDT:RANK_UP": 1796619482,
-    "RANK:XRPUSDT:NEW": 1796623960
+    "RANK:XRPUSDT:NEW": 1796623960,
+    "RANK:APEUSDT:NEW": 1796720641,
+    "RANK:WINUSDT:NEW": 1796720641,
+    "PEPEUSDT:UP": 1796720641
   },
   "signals": [
     {
@@ -368,49 +371,74 @@
         }
       },
       "alerted_at": 1796553633
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "price": 3.71e-06,
+      "score": 80.4,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 0.5420054200542035,
+      "m60": 1.089918256130784,
+      "vr": 3.4324375711956128,
+      "oi": null,
+      "funding": null,
+      "buy": 0.7166703760614932,
+      "expansion": 1.6866707012453042,
+      "rsi": 75.32972001586435,
+      "atr": 0.888854759272584,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장",
+        "RSI 과열 주의"
+      ],
+      "bar": 1796720400000,
+      "results": {},
+      "alerted_at": 1796720641
     }
   ],
   "daily": 20795,
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 59.288
+      "change": 73.571
+    },
+    {
+      "symbol": "APEUSDT",
+      "change": 17.692
     },
     {
       "symbol": "ZKUSDT",
-      "change": 7.244
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 4.884
+      "change": 5.039
     },
     {
       "symbol": "FFUSDT",
-      "change": 3.495
+      "change": 4.091
     },
     {
-      "symbol": "ZECUSDT",
-      "change": 3.262
+      "symbol": "PEPEUSDT",
+      "change": 3.889
     },
     {
-      "symbol": "ESPUSDT",
-      "change": 2.951
+      "symbol": "STRKUSDT",
+      "change": 3.761
     },
     {
-      "symbol": "MONUSDT",
-      "change": 2.688
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": 2.093
+      "symbol": "WINUSDT",
+      "change": 3.162
     },
     {
       "symbol": "AVAXUSDT",
-      "change": 2.01
+      "change": 3.105
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 1.927
+      "symbol": "ZECUSDT",
+      "change": 2.996
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 2.952
     }
   ],
   "current_day": 20795,
