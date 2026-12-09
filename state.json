@@ -48,12 +48,11 @@
     "RANK:PORTALUSDT:NEW": 1796787501,
     "RANK:TRXUSDT:NEW": 1796424816,
     "RANK:WLFIUSDT:NEW": 1796568562,
-    "RANK:ETHUSDT:NEW": 1796607580,
+    "RANK:ETHUSDT:NEW": 1796833437,
     "RANK:BTCUSDT:NEW": 1796793080,
     "RANK:MARSCOINUSDT:NEW": 1796724930,
     "RANK:PUMPUSDT:NEW": 1796728784,
     "RANK:ARBUSDT:NEW": 1796599125,
-    "RANK:FETUSDT:NEW": 1796223264,
     "RANK:MEMEUSDT:NEW": 1796543342,
     "RANK:MONUSDT:NEW": 1796782058,
     "RANK:UNIUSDT:NEW": 1796611558,
@@ -149,7 +148,8 @@
     "RANK:IOTXUSDT:NEW": 1796819958,
     "RANK:KATUSDT:NEW": 1796819958,
     "RANK:INITUSDT:RANK_UP": 1796826993,
-    "ZROUSDT:UP": 1796826993
+    "ZROUSDT:UP": 1796826993,
+    "RANK:ALLOUSDT:NEW": 1796833437
   },
   "signals": [
     {
@@ -675,6 +675,11 @@
           "return": 6.3286004056795075,
           "high": 19.488843813387426,
           "low": -1.3306288032454372
+        },
+        "4": {
+          "return": -8.738336713995942,
+          "high": 19.488843813387426,
+          "low": -16.129817444219064
         }
       },
       "alerted_at": 1796814147
@@ -700,7 +705,13 @@
         "변동성 확장"
       ],
       "bar": 1796826600000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 1.2838801711840153,
+          "high": 2.9957203994293913,
+          "low": -0.9985734664764601
+        }
+      },
       "alerted_at": 1796826993
     }
   ],
@@ -708,43 +719,43 @@
   "current": [
     {
       "symbol": "IOTXUSDT",
-      "change": 173.431
+      "change": 137.918
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "change": 38.306
     },
     {
       "symbol": "EDENUSDT",
-      "change": 36.518
+      "change": 36.88
     },
     {
       "symbol": "KATUSDT",
-      "change": 12.054
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 11.528
+      "change": 14.286
     },
     {
       "symbol": "ZROUSDT",
-      "change": 9.404
+      "change": 10.188
     },
     {
-      "symbol": "FFUSDT",
-      "change": 6.688
+      "symbol": "INITUSDT",
+      "change": 8.298
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 6.506
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 5.282
+      "change": 7.517
     },
     {
       "symbol": "BTCUSDT",
-      "change": 5.067
+      "change": 7.473
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": 4.889
+      "symbol": "ETHUSDT",
+      "change": 6.433
+    },
+    {
+      "symbol": "FFUSDT",
+      "change": 6.352
     }
   ],
   "current_day": 20796,
