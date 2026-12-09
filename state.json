@@ -47,7 +47,6 @@
     "RANK:ENAUSDT:NEW": 1796750716,
     "RANK:PORTALUSDT:NEW": 1796787501,
     "RANK:TRXUSDT:NEW": 1796424816,
-    "RANK:GRAMUSDT:RANK_UP": 1796214496,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796607580,
     "RANK:BTCUSDT:NEW": 1796793080,
@@ -57,7 +56,6 @@
     "RANK:FETUSDT:NEW": 1796223264,
     "RANK:MEMEUSDT:NEW": 1796543342,
     "RANK:MONUSDT:NEW": 1796782058,
-    "RANK:RESOLVUSDT:NEW": 1796214496,
     "RANK:UNIUSDT:NEW": 1796611558,
     "RANK:ANIMEUSDT:NEW": 1796277617,
     "RANK:FILUSDT:NEW": 1796607580,
@@ -130,7 +128,7 @@
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796724930,
     "RANK:NMRUSDT:NEW": 1796728784,
-    "RANK:INITUSDT:NEW": 1796787501,
+    "RANK:INITUSDT:NEW": 1796819958,
     "RANK:SOMIUSDT:NEW": 1796814147,
     "EDENUSDT:UP": 1796814147,
     "RANK:ZKUSDT:NEW": 1796745990,
@@ -147,7 +145,9 @@
     "RANK:XLMUSDT:NEW": 1796793080,
     "RANK:ZROUSDT:RANK_UP": 1796807116,
     "RANK:ONDOUSDT:NEW": 1796807116,
-    "RANK:HYPEUSDT:RANK_UP": 1796814147
+    "RANK:HYPEUSDT:RANK_UP": 1796814147,
+    "RANK:IOTXUSDT:NEW": 1796819958,
+    "RANK:KATUSDT:NEW": 1796819958
   },
   "signals": [
     {
@@ -663,51 +663,57 @@
         "RSI 과열 주의"
       ],
       "bar": 1796814000000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 6.3286004056795075,
+          "high": 19.488843813387426,
+          "low": -1.3306288032454372
+        }
+      },
       "alerted_at": 1796814147
     }
   ],
   "daily": 20796,
   "current": [
     {
+      "symbol": "IOTXUSDT",
+      "change": 167.835
+    },
+    {
       "symbol": "EDENUSDT",
-      "change": 44.434
+      "change": 61.588
+    },
+    {
+      "symbol": "KATUSDT",
+      "change": 25.0
     },
     {
       "symbol": "FFUSDT",
-      "change": 27.717
+      "change": 14.5
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 3.556
+      "change": 5.849
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 3.462
-    },
-    {
-      "symbol": "ZROUSDT",
-      "change": 3.292
+      "change": 5.458
     },
     {
       "symbol": "BTCUSDT",
-      "change": 2.799
+      "change": 4.396
     },
     {
-      "symbol": "SOMIUSDT",
-      "change": 2.47
+      "symbol": "INITUSDT",
+      "change": 4.24
+    },
+    {
+      "symbol": "ZROUSDT",
+      "change": 3.918
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 2.4
-    },
-    {
-      "symbol": "XRPUSDT",
-      "change": 1.521
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change": 1.507
+      "change": 3.867
     }
   ],
   "current_day": 20796,
