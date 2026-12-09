@@ -123,7 +123,7 @@
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796852060,
     "RANK:NMRUSDT:NEW": 1796728784,
-    "RANK:INITUSDT:NEW": 1796819958,
+    "RANK:INITUSDT:NEW": 1796856073,
     "RANK:SOMIUSDT:NEW": 1796814147,
     "EDENUSDT:UP": 1796814147,
     "RANK:ZKUSDT:NEW": 1796745990,
@@ -746,7 +746,13 @@
         "거래량 급증"
       ],
       "bar": 1796851800000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -5.360934182590238,
+          "high": 0.5307855626326852,
+          "low": -6.050955414012737
+        }
+      },
       "alerted_at": 1796852060
     }
   ],
@@ -754,43 +760,43 @@
   "current": [
     {
       "symbol": "IOTXUSDT",
-      "change": 138.232
+      "change": 133.682
     },
     {
       "symbol": "ALLOUSDT",
-      "change": 48.895
-    },
-    {
-      "symbol": "EDENUSDT",
-      "change": 25.07
+      "change": 51.105
     },
     {
       "symbol": "KATUSDT",
-      "change": 19.643
+      "change": 30.357
+    },
+    {
+      "symbol": "EDENUSDT",
+      "change": 23.655
     },
     {
       "symbol": "APEUSDT",
-      "change": 14.392
+      "change": 20.844
     },
     {
       "symbol": "NILUSDT",
-      "change": 11.93
+      "change": 8.92
     },
     {
-      "symbol": "PORTALUSDT",
-      "change": 9.507
+      "symbol": "INITUSDT",
+      "change": 8.052
     },
     {
       "symbol": "BMTUSDT",
-      "change": 7.77
+      "change": 7.848
     },
     {
       "symbol": "ZROUSDT",
-      "change": 7.053
+      "change": 7.837
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 6.219
+      "change": 7.787
     }
   ],
   "current_day": 20796,
