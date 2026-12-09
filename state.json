@@ -45,7 +45,7 @@
   "cooldown": {
     "VANAUSDT:UP": 1796259703,
     "RANK:ENAUSDT:NEW": 1796750716,
-    "RANK:PORTALUSDT:NEW": 1796724930,
+    "RANK:PORTALUSDT:NEW": 1796787501,
     "RANK:TRXUSDT:NEW": 1796424816,
     "RANK:QNTUSDT:RANK_UP": 1796197553,
     "RANK:TRXUSDT:RANK_UP": 1796197553,
@@ -75,8 +75,8 @@
     "RANK:AAVEUSDT:NEW": 1796720641,
     "RANK:ZECUSDT:NEW": 1796773463,
     "RANK:SPCXBUSDT:RANK_UP": 1796277617,
-    "RANK:UUSDT:NEW": 1796417582,
-    "RANK:RWUSDUSDT:NEW": 1796421125,
+    "RANK:UUSDT:NEW": 1796787501,
+    "RANK:RWUSDUSDT:NEW": 1796787501,
     "RANK:TRUMPUSDT:NEW": 1796277617,
     "RANK:PEPEUSDT:NEW": 1796782058,
     "RANK:GRAMUSDT:NEW": 1796277617,
@@ -133,9 +133,9 @@
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796724930,
     "RANK:NMRUSDT:NEW": 1796728784,
-    "RANK:INITUSDT:NEW": 1796733334,
+    "RANK:INITUSDT:NEW": 1796787501,
     "RANK:SOMIUSDT:NEW": 1796750716,
-    "EDENUSDT:UP": 1796738368,
+    "EDENUSDT:UP": 1796787501,
     "RANK:ZKUSDT:NEW": 1796745990,
     "RANK:ENAUSDT:RANK_UP": 1796754084,
     "RANK:HEIUSDT:NEW": 1796754084,
@@ -144,7 +144,8 @@
     "RANK:FFUSDT:NEW": 1796773463,
     "RANK:FFUSDT:RANK_UP": 1796782058,
     "RANK:EDENUSDT:NEW": 1796782058,
-    "FFUSDT:UP": 1796782058
+    "FFUSDT:UP": 1796782058,
+    "RANK:MOVRUSDT:NEW": 1796787501
   },
   "signals": [
     {
@@ -581,51 +582,79 @@
         "RSI 과열 주의"
       ],
       "bar": 1796781600000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 0.8377896613190883,
+          "high": 2.976827094474155,
+          "low": -1.3903743315507922
+        }
+      },
       "alerted_at": 1796782058
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price": 0.09756,
+      "score": 92.2,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 5.561566760441461,
+      "m60": 9.00558659217876,
+      "vr": 2.7784973872569596,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5675213754371838,
+      "expansion": 1.4970782277921313,
+      "rsi": 68.09946956715761,
+      "atr": 5.09300651035268,
+      "tags": [
+        "고점 돌파"
+      ],
+      "bar": 1796787000000,
+      "results": {},
+      "alerted_at": 1796787501
     }
   ],
   "daily": 20796,
   "current": [
     {
-      "symbol": "NMRUSDT",
-      "change": 13.008
-    },
-    {
       "symbol": "FFUSDT",
-      "change": 12.152
-    },
-    {
-      "symbol": "ESPUSDT",
-      "change": 5.015
+      "change": 12.369
     },
     {
       "symbol": "EDENUSDT",
-      "change": 3.742
+      "change": 8.419
+    },
+    {
+      "symbol": "NMRUSDT",
+      "change": 8.401
+    },
+    {
+      "symbol": "ESPUSDT",
+      "change": 6.244
+    },
+    {
+      "symbol": "MOVRUSDT",
+      "change": 5.47
     },
     {
       "symbol": "APEUSDT",
-      "change": 3.722
+      "change": 4.963
     },
     {
-      "symbol": "BTCUSDT",
-      "change": 0.835
+      "symbol": "PORTALUSDT",
+      "change": 3.052
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 0.811
+      "symbol": "INITUSDT",
+      "change": 0.392
     },
     {
-      "symbol": "INJUSDT",
-      "change": 0.651
+      "symbol": "UUSDT",
+      "change": 0.01
     },
     {
-      "symbol": "SPCXBUSDT",
-      "change": 0.644
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 0.543
+      "symbol": "RWUSDUSDT",
+      "change": 0.0
     }
   ],
   "current_day": 20796,
