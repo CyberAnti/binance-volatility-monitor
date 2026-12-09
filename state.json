@@ -760,43 +760,43 @@
   "current": [
     {
       "symbol": "IOTXUSDT",
-      "change": 133.682
+      "change": 134.885
     },
     {
       "symbol": "ALLOUSDT",
-      "change": 51.105
-    },
-    {
-      "symbol": "KATUSDT",
-      "change": 30.357
+      "change": 47.79
     },
     {
       "symbol": "EDENUSDT",
-      "change": 23.655
+      "change": 25.351
+    },
+    {
+      "symbol": "KATUSDT",
+      "change": 23.214
     },
     {
       "symbol": "APEUSDT",
-      "change": 20.844
+      "change": 18.61
     },
     {
       "symbol": "NILUSDT",
-      "change": 8.92
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 8.052
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 7.848
+      "change": 11.074
     },
     {
       "symbol": "ZROUSDT",
-      "change": 7.837
+      "change": 10.031
+    },
+    {
+      "symbol": "BMTUSDT",
+      "change": 9.246
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 7.787
+      "change": 9.102
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 8.879
     }
   ],
   "current_day": 20796,
