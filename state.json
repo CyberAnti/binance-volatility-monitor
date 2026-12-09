@@ -52,7 +52,7 @@
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796607580,
-    "RANK:BTCUSDT:NEW": 1796782058,
+    "RANK:BTCUSDT:NEW": 1796793080,
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796724930,
     "RANK:PUMPUSDT:NEW": 1796728784,
@@ -87,7 +87,7 @@
     "RANK:XPLUSDT:NEW": 1796402653,
     "RANK:ALGOUSDT:RANK_UP": 1796406252,
     "RANK:ACTUSDT:NEW": 1796409798,
-    "RANK:PORTALUSDT:RANK_UP": 1796409798,
+    "RANK:PORTALUSDT:RANK_UP": 1796793080,
     "RANK:XPLUSDT:RANK_UP": 1796615322,
     "RANK:BIGTIMEUSDT:NEW": 1796414032,
     "RANK:PARTIUSDT:NEW": 1796414032,
@@ -145,7 +145,9 @@
     "RANK:FFUSDT:RANK_UP": 1796782058,
     "RANK:EDENUSDT:NEW": 1796782058,
     "FFUSDT:UP": 1796782058,
-    "RANK:MOVRUSDT:NEW": 1796787501
+    "RANK:MOVRUSDT:NEW": 1796787501,
+    "RANK:APEUSDT:RANK_UP": 1796793080,
+    "RANK:XLMUSDT:NEW": 1796793080
   },
   "signals": [
     {
@@ -610,51 +612,57 @@
         "고점 돌파"
       ],
       "bar": 1796787000000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -5.914309143091434,
+          "high": 1.7220172201722006,
+          "low": -11.972119721197206
+        }
+      },
       "alerted_at": 1796787501
     }
   ],
   "daily": 20796,
   "current": [
     {
-      "symbol": "FFUSDT",
-      "change": 12.369
-    },
-    {
       "symbol": "EDENUSDT",
-      "change": 8.419
+      "change": 12.395
     },
     {
-      "symbol": "NMRUSDT",
-      "change": 8.401
-    },
-    {
-      "symbol": "ESPUSDT",
-      "change": 6.244
-    },
-    {
-      "symbol": "MOVRUSDT",
-      "change": 5.47
+      "symbol": "FFUSDT",
+      "change": 10.337
     },
     {
       "symbol": "APEUSDT",
-      "change": 4.963
+      "change": 8.437
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 3.052
+      "change": 5.164
     },
     {
-      "symbol": "INITUSDT",
-      "change": 0.392
+      "symbol": "ESPUSDT",
+      "change": 4.098
+    },
+    {
+      "symbol": "NMRUSDT",
+      "change": 2.575
+    },
+    {
+      "symbol": "MOVRUSDT",
+      "change": 0.438
+    },
+    {
+      "symbol": "XLMUSDT",
+      "change": 0.412
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.29
     },
     {
       "symbol": "UUSDT",
-      "change": 0.01
-    },
-    {
-      "symbol": "RWUSDUSDT",
-      "change": 0.0
+      "change": 0.02
     }
   ],
   "current_day": 20796,
