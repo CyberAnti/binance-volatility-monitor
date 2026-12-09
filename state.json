@@ -47,8 +47,6 @@
     "RANK:ENAUSDT:NEW": 1796750716,
     "RANK:PORTALUSDT:NEW": 1796787501,
     "RANK:TRXUSDT:NEW": 1796424816,
-    "RANK:QNTUSDT:RANK_UP": 1796197553,
-    "RANK:TRXUSDT:RANK_UP": 1796197553,
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796607580,
@@ -101,7 +99,7 @@
     "RANK:BNBUSDT:NEW": 1796546331,
     "RANK:AAVEUSDT:RANK_UP": 1796724930,
     "RANK:BCHUSDT:NEW": 1796724930,
-    "RANK:HYPEUSDT:NEW": 1796724930,
+    "RANK:HYPEUSDT:NEW": 1796807116,
     "RANK:APTUSDT:NEW": 1796549872,
     "RANK:CAKEUSDT:NEW": 1796530841,
     "RANK:WBTCUSDT:NEW": 1796611558,
@@ -117,9 +115,9 @@
     "RANK:PEPEUSDT:RANK_UP": 1796560700,
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
-    "RANK:SOLUSDT:NEW": 1796592262,
+    "RANK:SOLUSDT:NEW": 1796807116,
     "RANK:ERAUSDT:NEW": 1796619482,
-    "RANK:ESPUSDT:NEW": 1796607580,
+    "RANK:ESPUSDT:NEW": 1796807116,
     "RANK:CKBUSDT:NEW": 1796607580,
     "RANK:WLDUSDT:NEW": 1796607580,
     "RANK:ETHUSDT:RANK_UP": 1796611558,
@@ -147,7 +145,9 @@
     "FFUSDT:UP": 1796782058,
     "RANK:MOVRUSDT:NEW": 1796787501,
     "RANK:APEUSDT:RANK_UP": 1796793080,
-    "RANK:XLMUSDT:NEW": 1796793080
+    "RANK:XLMUSDT:NEW": 1796793080,
+    "RANK:ZROUSDT:RANK_UP": 1796807116,
+    "RANK:ONDOUSDT:NEW": 1796807116
   },
   "signals": [
     {
@@ -421,6 +421,11 @@
           "return": -0.26954177897573484,
           "high": 1.0781671159029615,
           "low": -1.3477088948787075
+        },
+        "24": {
+          "return": -0.8086253369272267,
+          "high": 2.156334231805923,
+          "low": -1.8867924528301883
         }
       },
       "alerted_at": 1796720641
@@ -622,6 +627,11 @@
           "return": -5.914309143091434,
           "high": 1.7220172201722006,
           "low": -11.972119721197206
+        },
+        "4": {
+          "return": -3.157031570315705,
+          "high": 8.200082000820007,
+          "low": -11.972119721197206
         }
       },
       "alerted_at": 1796787501
@@ -631,43 +641,43 @@
   "current": [
     {
       "symbol": "FFUSDT",
-      "change": 16.887
+      "change": 19.807
     },
     {
       "symbol": "EDENUSDT",
-      "change": 13.903
-    },
-    {
-      "symbol": "APEUSDT",
-      "change": 5.211
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 5.047
-    },
-    {
-      "symbol": "NMRUSDT",
-      "change": 2.71
-    },
-    {
-      "symbol": "HEIUSDT",
-      "change": 1.786
-    },
-    {
-      "symbol": "MOVRUSDT",
-      "change": 1.532
+      "change": 12.956
     },
     {
       "symbol": "ZROUSDT",
-      "change": 0.94
+      "change": 5.486
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "change": 3.228
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "change": 2.844
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change": 2.697
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.606
+      "change": 2.394
     },
     {
-      "symbol": "UUSDT",
-      "change": 0.01
+      "symbol": "ESPUSDT",
+      "change": 1.65
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 1.541
+    },
+    {
+      "symbol": "NMRUSDT",
+      "change": 1.491
     }
   ],
   "current_day": 20796,
