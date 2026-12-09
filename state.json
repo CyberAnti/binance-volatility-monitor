@@ -108,7 +108,7 @@
     "RANK:BCHUSDT:RANK_UP": 1796546331,
     "RANK:VANAUSDT:NEW": 1796538488,
     "RANK:DOGEUSDT:NEW": 1796560700,
-    "RANK:ZROUSDT:NEW": 1796543342,
+    "RANK:ZROUSDT:NEW": 1796799471,
     "RANK:INJUSDT:NEW": 1796782058,
     "RANK:STRKUSDT:NEW": 1796623960,
     "RANK:INJUSDT:RANK_UP": 1796549872,
@@ -138,7 +138,7 @@
     "EDENUSDT:UP": 1796787501,
     "RANK:ZKUSDT:NEW": 1796745990,
     "RANK:ENAUSDT:RANK_UP": 1796754084,
-    "RANK:HEIUSDT:NEW": 1796754084,
+    "RANK:HEIUSDT:NEW": 1796799471,
     "ENAUSDT:UP": 1796754084,
     "WINUSDT:UP": 1796754084,
     "RANK:FFUSDT:NEW": 1796773463,
@@ -589,6 +589,11 @@
           "return": 0.8377896613190883,
           "high": 2.976827094474155,
           "low": -1.3903743315507922
+        },
+        "4": {
+          "return": 1.5151515151515138,
+          "high": 4.135472370766502,
+          "low": -7.165775401069507
         }
       },
       "alerted_at": 1796782058
@@ -625,44 +630,44 @@
   "daily": 20796,
   "current": [
     {
-      "symbol": "EDENUSDT",
-      "change": 12.395
+      "symbol": "FFUSDT",
+      "change": 16.887
     },
     {
-      "symbol": "FFUSDT",
-      "change": 10.337
+      "symbol": "EDENUSDT",
+      "change": 13.903
     },
     {
       "symbol": "APEUSDT",
-      "change": 8.437
+      "change": 5.211
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 5.164
-    },
-    {
-      "symbol": "ESPUSDT",
-      "change": 4.098
+      "change": 5.047
     },
     {
       "symbol": "NMRUSDT",
-      "change": 2.575
+      "change": 2.71
+    },
+    {
+      "symbol": "HEIUSDT",
+      "change": 1.786
     },
     {
       "symbol": "MOVRUSDT",
-      "change": 0.438
+      "change": 1.532
     },
     {
-      "symbol": "XLMUSDT",
-      "change": 0.412
+      "symbol": "ZROUSDT",
+      "change": 0.94
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.29
+      "change": 0.606
     },
     {
       "symbol": "UUSDT",
-      "change": 0.02
+      "change": 0.01
     }
   ],
   "current_day": 20796,
