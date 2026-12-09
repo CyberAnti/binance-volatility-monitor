@@ -52,21 +52,21 @@
     "RANK:GRAMUSDT:RANK_UP": 1796214496,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796607580,
-    "RANK:BTCUSDT:NEW": 1796615322,
+    "RANK:BTCUSDT:NEW": 1796782058,
     "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796724930,
     "RANK:PUMPUSDT:NEW": 1796728784,
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:FETUSDT:NEW": 1796223264,
     "RANK:MEMEUSDT:NEW": 1796543342,
-    "RANK:MONUSDT:NEW": 1796214496,
+    "RANK:MONUSDT:NEW": 1796782058,
     "RANK:RESOLVUSDT:NEW": 1796214496,
     "RANK:UNIUSDT:NEW": 1796611558,
     "RANK:ANIMEUSDT:NEW": 1796277617,
     "RANK:FILUSDT:NEW": 1796607580,
     "RANK:SAHARAUSDT:NEW": 1796230848,
     "RANK:ATUSDT:NEW": 1796230848,
-    "RANK:SPCXBUSDT:NEW": 1796762195,
+    "RANK:SPCXBUSDT:NEW": 1796782058,
     "MARSCOINUSDT:UP": 1796230848,
     "RANK:BARDUSDT:NEW": 1796237890,
     "RANK:NEARUSDT:NEW": 1796268944,
@@ -78,7 +78,7 @@
     "RANK:UUSDT:NEW": 1796417582,
     "RANK:RWUSDUSDT:NEW": 1796421125,
     "RANK:TRUMPUSDT:NEW": 1796277617,
-    "RANK:PEPEUSDT:NEW": 1796745990,
+    "RANK:PEPEUSDT:NEW": 1796782058,
     "RANK:GRAMUSDT:NEW": 1796277617,
     "RANK:BFUSDUSDT:NEW": 1796395560,
     "RANK:ASTERUSDT:NEW": 1796395560,
@@ -109,7 +109,7 @@
     "RANK:VANAUSDT:NEW": 1796538488,
     "RANK:DOGEUSDT:NEW": 1796560700,
     "RANK:ZROUSDT:NEW": 1796543342,
-    "RANK:INJUSDT:NEW": 1796595776,
+    "RANK:INJUSDT:NEW": 1796782058,
     "RANK:STRKUSDT:NEW": 1796623960,
     "RANK:INJUSDT:RANK_UP": 1796549872,
     "RANK:APTUSDT:RANK_UP": 1796553633,
@@ -141,7 +141,10 @@
     "RANK:HEIUSDT:NEW": 1796754084,
     "ENAUSDT:UP": 1796754084,
     "WINUSDT:UP": 1796754084,
-    "RANK:FFUSDT:NEW": 1796773463
+    "RANK:FFUSDT:NEW": 1796773463,
+    "RANK:FFUSDT:RANK_UP": 1796782058,
+    "RANK:EDENUSDT:NEW": 1796782058,
+    "FFUSDT:UP": 1796782058
   },
   "signals": [
     {
@@ -556,49 +559,73 @@
         }
       },
       "alerted_at": 1796754084
+    },
+    {
+      "symbol": "FFUSDT",
+      "price": 0.0561,
+      "score": 85.0,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 4.3720930232558075,
+      "m60": 9.016712009327632,
+      "vr": 6.564499233108359,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5337825614030492,
+      "expansion": 1.319792058274662,
+      "rsi": 78.82194937128295,
+      "atr": 2.430911926820259,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "RSI 과열 주의"
+      ],
+      "bar": 1796781600000,
+      "results": {},
+      "alerted_at": 1796782058
     }
   ],
   "daily": 20796,
   "current": [
     {
       "symbol": "NMRUSDT",
-      "change": 12.873
-    },
-    {
-      "symbol": "WINUSDT",
-      "change": 5.139
-    },
-    {
-      "symbol": "ESPUSDT",
-      "change": 4.238
-    },
-    {
-      "symbol": "APEUSDT",
-      "change": 2.233
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 2.095
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 1.901
+      "change": 13.008
     },
     {
       "symbol": "FFUSDT",
-      "change": 1.657
+      "change": 12.152
     },
     {
-      "symbol": "MOVRUSDT",
-      "change": 1.532
+      "symbol": "ESPUSDT",
+      "change": 5.015
     },
     {
-      "symbol": "ZKUSDT",
-      "change": 1.294
+      "symbol": "EDENUSDT",
+      "change": 3.742
     },
     {
-      "symbol": "INITUSDT",
-      "change": 1.002
+      "symbol": "APEUSDT",
+      "change": 3.722
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.835
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 0.811
+    },
+    {
+      "symbol": "INJUSDT",
+      "change": 0.651
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": 0.644
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 0.543
     }
   ],
   "current_day": 20796,
