@@ -45,7 +45,7 @@
   "cooldown": {
     "VANAUSDT:UP": 1796259703,
     "RANK:ENAUSDT:NEW": 1796750716,
-    "RANK:PORTALUSDT:NEW": 1796787501,
+    "RANK:PORTALUSDT:NEW": 1796852060,
     "RANK:TRXUSDT:NEW": 1796424816,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796833437,
@@ -98,7 +98,7 @@
     "RANK:BCHUSDT:RANK_UP": 1796546331,
     "RANK:VANAUSDT:NEW": 1796538488,
     "RANK:DOGEUSDT:NEW": 1796560700,
-    "RANK:ZROUSDT:NEW": 1796799471,
+    "RANK:ZROUSDT:NEW": 1796852060,
     "RANK:INJUSDT:NEW": 1796782058,
     "RANK:STRKUSDT:NEW": 1796623960,
     "RANK:INJUSDT:RANK_UP": 1796549872,
@@ -118,10 +118,10 @@
     "RANK:MUBARAKUSDT:NEW": 1796619482,
     "RANK:WBTCUSDT:RANK_UP": 1796619482,
     "RANK:XRPUSDT:NEW": 1796814147,
-    "RANK:APEUSDT:NEW": 1796720641,
+    "RANK:APEUSDT:NEW": 1796852060,
     "RANK:WINUSDT:NEW": 1796728784,
     "PEPEUSDT:UP": 1796720641,
-    "PORTALUSDT:UP": 1796724930,
+    "PORTALUSDT:UP": 1796852060,
     "RANK:NMRUSDT:NEW": 1796728784,
     "RANK:INITUSDT:NEW": 1796819958,
     "RANK:SOMIUSDT:NEW": 1796814147,
@@ -146,7 +146,8 @@
     "RANK:INITUSDT:RANK_UP": 1796826993,
     "ZROUSDT:UP": 1796826993,
     "RANK:ALLOUSDT:NEW": 1796833437,
-    "RANK:NILUSDT:NEW": 1796847432
+    "RANK:NILUSDT:NEW": 1796847432,
+    "RANK:BMTUSDT:NEW": 1796852060
   },
   "signals": [
     {
@@ -725,49 +726,71 @@
         }
       },
       "alerted_at": 1796826993
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "price": 0.01884,
+      "score": 80.7,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 5.428091773922761,
+      "m60": 7.5342465753424515,
+      "vr": 14.75318087805006,
+      "oi": null,
+      "funding": null,
+      "buy": 0.8226608374630926,
+      "expansion": 1.3921370231402461,
+      "rsi": 71.10972939948633,
+      "atr": 2.376991268757796,
+      "tags": [
+        "거래량 급증"
+      ],
+      "bar": 1796851800000,
+      "results": {},
+      "alerted_at": 1796852060
     }
   ],
   "daily": 20796,
   "current": [
     {
       "symbol": "IOTXUSDT",
-      "change": 133.577
+      "change": 138.232
     },
     {
       "symbol": "ALLOUSDT",
-      "change": 61.786
+      "change": 48.895
     },
     {
       "symbol": "EDENUSDT",
-      "change": 28.356
+      "change": 25.07
     },
     {
       "symbol": "KATUSDT",
-      "change": 14.286
+      "change": 19.643
+    },
+    {
+      "symbol": "APEUSDT",
+      "change": 14.392
     },
     {
       "symbol": "NILUSDT",
-      "change": 12.013
+      "change": 11.93
     },
     {
-      "symbol": "INITUSDT",
-      "change": 11.241
+      "symbol": "PORTALUSDT",
+      "change": 9.507
     },
     {
-      "symbol": "BTCUSDT",
-      "change": 5.081
+      "symbol": "BMTUSDT",
+      "change": 7.77
+    },
+    {
+      "symbol": "ZROUSDT",
+      "change": 7.053
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 4.837
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 4.017
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "change": 3.204
+      "change": 6.219
     }
   ],
   "current_day": 20796,
