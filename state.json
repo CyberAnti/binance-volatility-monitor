@@ -59,7 +59,6 @@
     "RANK:ANIMEUSDT:NEW": 1796277617,
     "RANK:FILUSDT:NEW": 1796607580,
     "RANK:SPCXBUSDT:NEW": 1796782058,
-    "RANK:BARDUSDT:NEW": 1796237890,
     "RANK:NEARUSDT:NEW": 1796268944,
     "RANK:TAOUSDT:NEW": 1796588563,
     "RANK:MEMEUSDT:RANK_UP": 1796268944,
@@ -108,7 +107,7 @@
     "RANK:PEPEUSDT:RANK_UP": 1796560700,
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
-    "RANK:SOLUSDT:NEW": 1796807116,
+    "RANK:SOLUSDT:NEW": 1796842717,
     "RANK:ERAUSDT:NEW": 1796619482,
     "RANK:ESPUSDT:NEW": 1796807116,
     "RANK:CKBUSDT:NEW": 1796607580,
@@ -539,6 +538,11 @@
           "return": 7.992202729044839,
           "high": 10.038986354775826,
           "low": -0.09746588693957392
+        },
+        "24": {
+          "return": -1.0721247563352687,
+          "high": 10.038986354775826,
+          "low": -1.949317738791423
         }
       },
       "alerted_at": 1796754084
@@ -573,6 +577,11 @@
           "return": -0.47514619883041176,
           "high": 5.062134502923987,
           "low": -4.239766081871343
+        },
+        "24": {
+          "return": -6.37792397660818,
+          "high": 5.062134502923987,
+          "low": -11.184210526315786
         }
       },
       "alerted_at": 1796754084
@@ -707,6 +716,11 @@
           "return": 1.2838801711840153,
           "high": 2.9957203994293913,
           "low": -0.9985734664764601
+        },
+        "4": {
+          "return": -1.997146932952909,
+          "high": 2.9957203994293913,
+          "low": -5.848787446504977
         }
       },
       "alerted_at": 1796826993
@@ -716,27 +730,27 @@
   "current": [
     {
       "symbol": "IOTXUSDT",
-      "change": 129.184
+      "change": 138.232
     },
     {
       "symbol": "ALLOUSDT",
-      "change": 67.68
+      "change": 74.586
     },
     {
       "symbol": "EDENUSDT",
-      "change": 27.409
+      "change": 29.876
     },
     {
       "symbol": "KATUSDT",
-      "change": 13.393
+      "change": 14.286
     },
     {
       "symbol": "INITUSDT",
-      "change": 11.36
+      "change": 12.412
     },
     {
       "symbol": "BTCUSDT",
-      "change": 7.418
+      "change": 7.551
     },
     {
       "symbol": "HYPEUSDT",
@@ -744,15 +758,15 @@
     },
     {
       "symbol": "ETHUSDT",
-      "change": 5.369
-    },
-    {
-      "symbol": "FFUSDT",
-      "change": 4.597
+      "change": 5.845
     },
     {
       "symbol": "ZROUSDT",
-      "change": 4.545
+      "change": 5.643
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 4.589
     }
   ],
   "current_day": 20796,
