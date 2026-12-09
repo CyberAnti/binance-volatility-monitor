@@ -58,10 +58,7 @@
     "RANK:UNIUSDT:NEW": 1796611558,
     "RANK:ANIMEUSDT:NEW": 1796277617,
     "RANK:FILUSDT:NEW": 1796607580,
-    "RANK:SAHARAUSDT:NEW": 1796230848,
-    "RANK:ATUSDT:NEW": 1796230848,
     "RANK:SPCXBUSDT:NEW": 1796782058,
-    "MARSCOINUSDT:UP": 1796230848,
     "RANK:BARDUSDT:NEW": 1796237890,
     "RANK:NEARUSDT:NEW": 1796268944,
     "RANK:TAOUSDT:NEW": 1796588563,
@@ -719,43 +716,43 @@
   "current": [
     {
       "symbol": "IOTXUSDT",
-      "change": 137.918
+      "change": 129.184
     },
     {
       "symbol": "ALLOUSDT",
-      "change": 38.306
+      "change": 67.68
     },
     {
       "symbol": "EDENUSDT",
-      "change": 36.88
+      "change": 27.409
     },
     {
       "symbol": "KATUSDT",
-      "change": 14.286
-    },
-    {
-      "symbol": "ZROUSDT",
-      "change": 10.188
+      "change": 13.393
     },
     {
       "symbol": "INITUSDT",
-      "change": 8.298
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": 7.517
+      "change": 11.36
     },
     {
       "symbol": "BTCUSDT",
-      "change": 7.473
+      "change": 7.418
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change": 6.776
     },
     {
       "symbol": "ETHUSDT",
-      "change": 6.433
+      "change": 5.369
     },
     {
       "symbol": "FFUSDT",
-      "change": 6.352
+      "change": 4.597
+    },
+    {
+      "symbol": "ZROUSDT",
+      "change": 4.545
     }
   ],
   "current_day": 20796,
