@@ -51,7 +51,6 @@
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796607580,
     "RANK:BTCUSDT:NEW": 1796793080,
-    "RANK:RAREUSDT:NEW": 1796206374,
     "RANK:MARSCOINUSDT:NEW": 1796724930,
     "RANK:PUMPUSDT:NEW": 1796728784,
     "RANK:ARBUSDT:NEW": 1796599125,
@@ -125,15 +124,15 @@
     "RANK:UNIUSDT:RANK_UP": 1796615322,
     "RANK:MUBARAKUSDT:NEW": 1796619482,
     "RANK:WBTCUSDT:RANK_UP": 1796619482,
-    "RANK:XRPUSDT:NEW": 1796623960,
+    "RANK:XRPUSDT:NEW": 1796814147,
     "RANK:APEUSDT:NEW": 1796720641,
     "RANK:WINUSDT:NEW": 1796728784,
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796724930,
     "RANK:NMRUSDT:NEW": 1796728784,
     "RANK:INITUSDT:NEW": 1796787501,
-    "RANK:SOMIUSDT:NEW": 1796750716,
-    "EDENUSDT:UP": 1796787501,
+    "RANK:SOMIUSDT:NEW": 1796814147,
+    "EDENUSDT:UP": 1796814147,
     "RANK:ZKUSDT:NEW": 1796745990,
     "RANK:ENAUSDT:RANK_UP": 1796754084,
     "RANK:HEIUSDT:NEW": 1796799471,
@@ -147,7 +146,8 @@
     "RANK:APEUSDT:RANK_UP": 1796793080,
     "RANK:XLMUSDT:NEW": 1796793080,
     "RANK:ZROUSDT:RANK_UP": 1796807116,
-    "RANK:ONDOUSDT:NEW": 1796807116
+    "RANK:ONDOUSDT:NEW": 1796807116,
+    "RANK:HYPEUSDT:RANK_UP": 1796814147
   },
   "signals": [
     {
@@ -462,6 +462,11 @@
           "return": -2.057926829268286,
           "high": 1.8292682926829285,
           "low": -8.003048780487799
+        },
+        "24": {
+          "return": 36.43292682926828,
+          "high": 40.92987804878048,
+          "low": -8.003048780487799
         }
       },
       "alerted_at": 1796724930
@@ -635,49 +640,74 @@
         }
       },
       "alerted_at": 1796787501
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price": 0.12325,
+      "score": 90.6,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 13.28125,
+      "m60": 18.96718146718146,
+      "vr": 7.081377564098218,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5084646718235115,
+      "expansion": 1.8247664764849472,
+      "rsi": 76.30082987153452,
+      "atr": 5.287614340298728,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장",
+        "RSI 과열 주의"
+      ],
+      "bar": 1796814000000,
+      "results": {},
+      "alerted_at": 1796814147
     }
   ],
   "daily": 20796,
   "current": [
     {
-      "symbol": "FFUSDT",
-      "change": 19.807
-    },
-    {
       "symbol": "EDENUSDT",
-      "change": 12.956
+      "change": 44.434
     },
     {
-      "symbol": "ZROUSDT",
-      "change": 5.486
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 3.228
-    },
-    {
-      "symbol": "ONDOUSDT",
-      "change": 2.844
+      "symbol": "FFUSDT",
+      "change": 27.717
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 2.697
+      "change": 3.556
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "change": 3.462
+    },
+    {
+      "symbol": "ZROUSDT",
+      "change": 3.292
     },
     {
       "symbol": "BTCUSDT",
-      "change": 2.394
+      "change": 2.799
     },
     {
-      "symbol": "ESPUSDT",
-      "change": 1.65
+      "symbol": "SOMIUSDT",
+      "change": 2.47
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "change": 2.4
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": 1.521
     },
     {
       "symbol": "SOLUSDT",
-      "change": 1.541
-    },
-    {
-      "symbol": "NMRUSDT",
-      "change": 1.491
+      "change": 1.507
     }
   ],
   "current_day": 20796,
