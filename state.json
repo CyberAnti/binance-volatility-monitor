@@ -53,20 +53,17 @@
     "RANK:PUMPUSDT:NEW": 1796728784,
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:MEMEUSDT:NEW": 1796543342,
-    "RANK:MONUSDT:NEW": 1796782058,
+    "RANK:MONUSDT:NEW": 1796884505,
     "RANK:UNIUSDT:NEW": 1796611558,
-    "RANK:ANIMEUSDT:NEW": 1796277617,
     "RANK:FILUSDT:NEW": 1796607580,
     "RANK:SPCXBUSDT:NEW": 1796847432,
     "RANK:TAOUSDT:NEW": 1796871273,
     "RANK:AAVEUSDT:NEW": 1796720641,
     "RANK:ZECUSDT:NEW": 1796773463,
-    "RANK:SPCXBUSDT:RANK_UP": 1796277617,
     "RANK:UUSDT:NEW": 1796787501,
     "RANK:RWUSDUSDT:NEW": 1796787501,
     "RANK:TRUMPUSDT:NEW": 1796878092,
     "RANK:PEPEUSDT:NEW": 1796782058,
-    "RANK:GRAMUSDT:NEW": 1796277617,
     "RANK:BFUSDUSDT:NEW": 1796395560,
     "RANK:ASTERUSDT:NEW": 1796395560,
     "RANK:MMTUSDT:NEW": 1796399185,
@@ -143,10 +140,11 @@
     "RANK:INITUSDT:RANK_UP": 1796826993,
     "ZROUSDT:UP": 1796826993,
     "RANK:ALLOUSDT:NEW": 1796833437,
-    "RANK:NILUSDT:NEW": 1796847432,
+    "RANK:NILUSDT:NEW": 1796884505,
     "RANK:BMTUSDT:NEW": 1796852060,
     "RANK:FETUSDT:NEW": 1796871273,
-    "RANK:FETUSDT:RANK_UP": 1796878092
+    "RANK:FETUSDT:RANK_UP": 1796878092,
+    "PORTALUSDT:DOWN": 1796884505
   },
   "signals": [
     {
@@ -768,49 +766,72 @@
         }
       },
       "alerted_at": 1796852060
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "price": 0.01741,
+      "score": 89.6,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -2.6286353467561585,
+      "m60": -3.812154696132608,
+      "vr": 4.019290568200993,
+      "oi": null,
+      "funding": null,
+      "buy": 0.4045728603751826,
+      "expansion": 1.409046193218551,
+      "rsi": 40.06495011417983,
+      "atr": 2.021108406955439,
+      "tags": [
+        "거래량 급증",
+        "저점 이탈"
+      ],
+      "bar": 1796884200000,
+      "results": {},
+      "alerted_at": 1796884505
     }
   ],
   "daily": 20797,
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 29.481
+      "change": 31.127
     },
     {
       "symbol": "CKBUSDT",
-      "change": 10.185
+      "change": 13.272
     },
     {
-      "symbol": "FETUSDT",
-      "change": 2.186
-    },
-    {
-      "symbol": "HEIUSDT",
-      "change": 1.982
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 1.804
+      "symbol": "MONUSDT",
+      "change": 2.303
     },
     {
       "symbol": "INITUSDT",
-      "change": 1.741
+      "change": 1.898
+    },
+    {
+      "symbol": "NILUSDT",
+      "change": 1.818
     },
     {
       "symbol": "TAOUSDT",
-      "change": 1.399
-    },
-    {
-      "symbol": "IOTXUSDT",
-      "change": 1.215
+      "change": 1.532
     },
     {
       "symbol": "XPLUSDT",
-      "change": 1.18
+      "change": 1.343
     },
     {
-      "symbol": "TRUMPUSDT",
-      "change": 0.391
+      "symbol": "PORTALUSDT",
+      "change": 0.902
+    },
+    {
+      "symbol": "HEIUSDT",
+      "change": 0.881
+    },
+    {
+      "symbol": "FETUSDT",
+      "change": 0.69
     }
   ],
   "current_day": 20797,
