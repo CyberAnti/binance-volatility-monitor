@@ -124,7 +124,7 @@
     "RANK:HEIUSDT:NEW": 1796799471,
     "ENAUSDT:UP": 1796754084,
     "WINUSDT:UP": 1796754084,
-    "RANK:FFUSDT:NEW": 1796995966,
+    "RANK:FFUSDT:NEW": 1797013425,
     "RANK:FFUSDT:RANK_UP": 1796782058,
     "RANK:EDENUSDT:NEW": 1796871273,
     "FFUSDT:UP": 1796782058,
@@ -159,7 +159,8 @@
     "RANK:BABYUSDT:NEW": 1796977897,
     "RANK:PREDICTUSDT:NEW": 1796984154,
     "RANK:BARDUSDT:NEW": 1796984154,
-    "RANK:ZKCUSDT:NEW": 1797007811
+    "RANK:ZKCUSDT:NEW": 1797007811,
+    "APEUSDT:UP": 1797013425
   },
   "signals": [
     {
@@ -905,49 +906,71 @@
         }
       },
       "alerted_at": 1796970191
+    },
+    {
+      "symbol": "APEUSDT",
+      "price": 0.0548,
+      "score": 80.0,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 3.7878787878787845,
+      "m60": 3.5916824196597252,
+      "vr": 1.5992882483101751,
+      "oi": null,
+      "funding": null,
+      "buy": 0.561413407259127,
+      "expansion": 1.498540314473726,
+      "rsi": 74.0286738665314,
+      "atr": 1.719464383764898,
+      "tags": [
+        "고점 돌파"
+      ],
+      "bar": 1797012900000,
+      "results": {},
+      "alerted_at": 1797013425
     }
   ],
   "daily": 20798,
   "current": [
     {
       "symbol": "ATUSDT",
-      "change": 262.74
+      "change": 260.337
     },
     {
       "symbol": "PREDICTUSDT",
-      "change": 177.724
+      "change": 206.483
     },
     {
       "symbol": "BARDUSDT",
-      "change": 38.71
-    },
-    {
-      "symbol": "BABYUSDT",
-      "change": 23.941
+      "change": 35.125
     },
     {
       "symbol": "ZKCUSDT",
       "change": 20.0
     },
     {
-      "symbol": "PORTALUSDT",
-      "change": 17.673
+      "symbol": "BABYUSDT",
+      "change": 19.703
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 15.449
+      "change": 15.169
     },
     {
-      "symbol": "MMTUSDT",
-      "change": 7.238
+      "symbol": "PORTALUSDT",
+      "change": 14.356
     },
     {
       "symbol": "LTCUSDT",
-      "change": 6.917
+      "change": 11.472
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 5.705
+      "symbol": "MMTUSDT",
+      "change": 8.286
+    },
+    {
+      "symbol": "FFUSDT",
+      "change": 7.1
     }
   ],
   "current_day": 20798,
