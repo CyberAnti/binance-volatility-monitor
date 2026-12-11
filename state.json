@@ -56,7 +56,7 @@
     "RANK:MONUSDT:NEW": 1796884505,
     "RANK:UNIUSDT:NEW": 1796611558,
     "RANK:FILUSDT:NEW": 1796607580,
-    "RANK:SPCXBUSDT:NEW": 1796989970,
+    "RANK:SPCXBUSDT:NEW": 1797023167,
     "RANK:TAOUSDT:NEW": 1796905322,
     "RANK:AAVEUSDT:NEW": 1796899541,
     "RANK:ZECUSDT:NEW": 1796773463,
@@ -72,7 +72,6 @@
     "RANK:PORTALUSDT:RANK_UP": 1796893144,
     "RANK:XPLUSDT:RANK_UP": 1796615322,
     "ACTUSDT:UP": 1796526937,
-    "RANK:CKBUSDT:RANK_UP": 1796417582,
     "RANK:ALGOUSDT:NEW": 1797001944,
     "RANK:RWUSDUSDT:RANK_UP": 1796424816,
     "RANK:BFUSDUSDT:RANK_UP": 1796424816,
@@ -158,7 +157,8 @@
     "RANK:BARDUSDT:NEW": 1796984154,
     "RANK:ZKCUSDT:NEW": 1797007811,
     "APEUSDT:UP": 1797013425,
-    "RANK:GIGGLEUSDT:NEW": 1797019151
+    "RANK:GIGGLEUSDT:NEW": 1797019151,
+    "SPCXBUSDT:UP": 1797023167
   },
   "signals": [
     {
@@ -932,49 +932,72 @@
         }
       },
       "alerted_at": 1797013425
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "price": 144.83,
+      "score": 85.3,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 2.957275893936173,
+      "m60": 2.701744433413711,
+      "vr": 15.801219086381828,
+      "oi": null,
+      "funding": null,
+      "buy": 0.6590190968952241,
+      "expansion": 1.1417430303311655,
+      "rsi": 72.83947406576698,
+      "atr": 0.7386759520515895,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파"
+      ],
+      "bar": 1797022800000,
+      "results": {},
+      "alerted_at": 1797023167
     }
   ],
   "daily": 20798,
   "current": [
     {
       "symbol": "ATUSDT",
-      "change": 258.894
+      "change": 260.817
     },
     {
       "symbol": "PREDICTUSDT",
-      "change": 210.345
+      "change": 207.621
     },
     {
       "symbol": "BARDUSDT",
-      "change": 39.247
-    },
-    {
-      "symbol": "GIGGLEUSDT",
-      "change": 22.075
+      "change": 41.219
     },
     {
       "symbol": "ZKCUSDT",
-      "change": 21.714
+      "change": 17.143
     },
     {
       "symbol": "BABYUSDT",
-      "change": 20.339
+      "change": 16.949
+    },
+    {
+      "symbol": "GIGGLEUSDT",
+      "change": 15.623
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 14.888
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 9.306
+      "change": 15.449
     },
     {
       "symbol": "MMTUSDT",
-      "change": 9.048
+      "change": 8.095
     },
     {
-      "symbol": "FFUSDT",
-      "change": 5.905
+      "symbol": "LTCUSDT",
+      "change": 7.722
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": 5.646
     }
   ],
   "current_day": 20798,
