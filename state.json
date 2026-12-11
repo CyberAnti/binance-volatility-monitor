@@ -49,7 +49,7 @@
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796833437,
     "RANK:BTCUSDT:NEW": 1796793080,
-    "RANK:MARSCOINUSDT:NEW": 1796724930,
+    "RANK:MARSCOINUSDT:NEW": 1796995966,
     "RANK:PUMPUSDT:NEW": 1796905322,
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:MEMEUSDT:NEW": 1796543342,
@@ -125,7 +125,7 @@
     "RANK:HEIUSDT:NEW": 1796799471,
     "ENAUSDT:UP": 1796754084,
     "WINUSDT:UP": 1796754084,
-    "RANK:FFUSDT:NEW": 1796957473,
+    "RANK:FFUSDT:NEW": 1796995966,
     "RANK:FFUSDT:RANK_UP": 1796782058,
     "RANK:EDENUSDT:NEW": 1796871273,
     "FFUSDT:UP": 1796782058,
@@ -149,7 +149,7 @@
     "RANK:API3USDT:NEW": 1796905322,
     "RANK:SHELLUSDT:NEW": 1796919107,
     "RANK:SYNUSDT:NEW": 1796919107,
-    "RANK:LTCUSDT:NEW": 1796957473,
+    "RANK:LTCUSDT:NEW": 1796995966,
     "EDENUSDT:DOWN": 1796950179,
     "RANK:SAPIENUSDT:NEW": 1796957473,
     "RANK:WOOUSDT:NEW": 1796989970,
@@ -911,43 +911,43 @@
   "current": [
     {
       "symbol": "ATUSDT",
-      "change": 254.087
+      "change": 261.298
     },
     {
       "symbol": "PREDICTUSDT",
-      "change": 201.345
+      "change": 172.276
     },
     {
       "symbol": "BARDUSDT",
-      "change": 47.491
+      "change": 44.265
     },
     {
       "symbol": "PORTALUSDT",
-      "change": 27.624
+      "change": 27.896
     },
     {
       "symbol": "BABYUSDT",
-      "change": 24.788
+      "change": 26.059
     },
     {
-      "symbol": "WOOUSDT",
-      "change": 6.469
+      "symbol": "MARSCOINUSDT",
+      "change": 12.921
     },
     {
       "symbol": "MMTUSDT",
-      "change": 6.19
+      "change": 9.048
+    },
+    {
+      "symbol": "FFUSDT",
+      "change": 5.928
     },
     {
       "symbol": "ENAUSDT",
-      "change": 3.222
+      "change": 3.759
     },
     {
-      "symbol": "XLMUSDT",
-      "change": 2.896
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "change": 1.919
+      "symbol": "LTCUSDT",
+      "change": 3.417
     }
   ],
   "current_day": 20798,
