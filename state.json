@@ -45,7 +45,7 @@
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1796913039,
     "RANK:PORTALUSDT:NEW": 1796970191,
-    "RANK:TRXUSDT:NEW": 1796899541,
+    "RANK:TRXUSDT:NEW": 1796977897,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796833437,
     "RANK:BTCUSDT:NEW": 1796793080,
@@ -155,7 +155,9 @@
     "RANK:WOOUSDT:NEW": 1796964083,
     "RANK:LTCUSDT:RANK_UP": 1796970191,
     "RANK:ADAUSDT:NEW": 1796970191,
-    "XLMUSDT:UP": 1796970191
+    "XLMUSDT:UP": 1796970191,
+    "RANK:ATUSDT:NEW": 1796977897,
+    "RANK:BABYUSDT:NEW": 1796977897
   },
   "signals": [
     {
@@ -823,6 +825,11 @@
           "return": 2.297530155083294,
           "high": 6.77771395749569,
           "low": -1.3210798391728784
+        },
+        "24": {
+          "return": 29.006318207926498,
+          "high": 38.3113153360138,
+          "low": -1.3210798391728784
         }
       },
       "alerted_at": 1796884505
@@ -883,51 +890,57 @@
         "RSI 과열 주의"
       ],
       "bar": 1796969700000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -0.7223113964687,
+          "high": 1.5248796147672605,
+          "low": -1.0433386837881198
+        }
+      },
       "alerted_at": 1796970191
     }
   ],
   "daily": 20798,
   "current": [
     {
+      "symbol": "ATUSDT",
+      "change": 227.163
+    },
+    {
+      "symbol": "BABYUSDT",
+      "change": 47.246
+    },
+    {
       "symbol": "PORTALUSDT",
-      "change": 20.555
+      "change": 22.947
     },
     {
       "symbol": "WOOUSDT",
-      "change": 10.426
-    },
-    {
-      "symbol": "SAPIENUSDT",
-      "change": 7.695
-    },
-    {
-      "symbol": "XLMUSDT",
-      "change": 6.559
+      "change": 5.327
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 3.32
+      "change": 3.216
     },
     {
-      "symbol": "LTCUSDT",
-      "change": 1.444
+      "symbol": "SAPIENUSDT",
+      "change": 3.151
     },
     {
-      "symbol": "FETUSDT",
-      "change": 1.389
-    },
-    {
-      "symbol": "ADAUSDT",
-      "change": 0.402
+      "symbol": "XLMUSDT",
+      "change": 2.641
     },
     {
       "symbol": "FFUSDT",
-      "change": 0.391
+      "change": 1.838
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 0.333
+      "symbol": "LTCUSDT",
+      "change": 1.472
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.708
     }
   ],
   "current_day": 20798,
