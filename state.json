@@ -69,11 +69,8 @@
     "RANK:ARBUSDT:RANK_UP": 1796553633,
     "RANK:XPLUSDT:NEW": 1796930524,
     "RANK:ALGOUSDT:RANK_UP": 1796964083,
-    "RANK:ACTUSDT:NEW": 1796409798,
     "RANK:PORTALUSDT:RANK_UP": 1796893144,
     "RANK:XPLUSDT:RANK_UP": 1796615322,
-    "RANK:BIGTIMEUSDT:NEW": 1796414032,
-    "RANK:PARTIUSDT:NEW": 1796414032,
     "ACTUSDT:UP": 1796526937,
     "RANK:CKBUSDT:RANK_UP": 1796417582,
     "RANK:ALGOUSDT:NEW": 1797001944,
@@ -160,7 +157,8 @@
     "RANK:PREDICTUSDT:NEW": 1796984154,
     "RANK:BARDUSDT:NEW": 1796984154,
     "RANK:ZKCUSDT:NEW": 1797007811,
-    "APEUSDT:UP": 1797013425
+    "APEUSDT:UP": 1797013425,
+    "RANK:GIGGLEUSDT:NEW": 1797019151
   },
   "signals": [
     {
@@ -926,7 +924,13 @@
         "고점 돌파"
       ],
       "bar": 1797012900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -4.197080291970812,
+          "high": 2.007299270072993,
+          "low": -4.379562043795615
+        }
+      },
       "alerted_at": 1797013425
     }
   ],
@@ -934,43 +938,43 @@
   "current": [
     {
       "symbol": "ATUSDT",
-      "change": 260.337
+      "change": 258.894
     },
     {
       "symbol": "PREDICTUSDT",
-      "change": 206.483
+      "change": 210.345
     },
     {
       "symbol": "BARDUSDT",
-      "change": 35.125
+      "change": 39.247
+    },
+    {
+      "symbol": "GIGGLEUSDT",
+      "change": 22.075
     },
     {
       "symbol": "ZKCUSDT",
-      "change": 20.0
+      "change": 21.714
     },
     {
       "symbol": "BABYUSDT",
-      "change": 19.703
+      "change": 20.339
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 15.169
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "change": 14.356
+      "change": 14.888
     },
     {
       "symbol": "LTCUSDT",
-      "change": 11.472
+      "change": 9.306
     },
     {
       "symbol": "MMTUSDT",
-      "change": 8.286
+      "change": 9.048
     },
     {
       "symbol": "FFUSDT",
-      "change": 7.1
+      "change": 5.905
     }
   ],
   "current_day": 20798,
