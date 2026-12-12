@@ -1167,6 +1167,11 @@
           "return": -2.531803442254932,
           "high": 0.5737091544026018,
           "low": -2.9807932152656536
+        },
+        "4": {
+          "return": -7.576702419555992,
+          "high": 0.5737091544026018,
+          "low": -8.599401346969316
         }
       },
       "alerted_at": 1797100883
@@ -1176,43 +1181,43 @@
   "current": [
     {
       "symbol": "PORTOUSDT",
-      "change": 58.14
+      "change": 55.426
     },
     {
       "symbol": "CITYUSDT",
-      "change": 16.292
+      "change": 15.169
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 13.476
-    },
-    {
-      "symbol": "DYMUSDT",
-      "change": 12.077
+      "change": 13.756
     },
     {
       "symbol": "MONUSDT",
-      "change": 10.787
+      "change": 11.97
     },
     {
-      "symbol": "QNTUSDT",
-      "change": 8.803
+      "symbol": "DYMUSDT",
+      "change": 10.384
     },
     {
       "symbol": "HEIUSDT",
-      "change": 8.0
+      "change": 9.882
+    },
+    {
+      "symbol": "QNTUSDT",
+      "change": 8.172
     },
     {
       "symbol": "INITUSDT",
-      "change": 6.336
+      "change": 7.36
     },
     {
       "symbol": "EDENUSDT",
-      "change": 5.768
+      "change": 5.945
     },
     {
       "symbol": "BARDUSDT",
-      "change": 5.374
+      "change": 2.883
     }
   ],
   "current_day": 20799,
