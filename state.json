@@ -132,7 +132,7 @@
     "RANK:KATUSDT:NEW": 1796819958,
     "RANK:INITUSDT:RANK_UP": 1796826993,
     "ZROUSDT:UP": 1796826993,
-    "RANK:ALLOUSDT:NEW": 1796957473,
+    "RANK:ALLOUSDT:NEW": 1797089054,
     "RANK:NILUSDT:NEW": 1796884505,
     "RANK:BMTUSDT:NEW": 1796852060,
     "RANK:FETUSDT:NEW": 1796957473,
@@ -152,7 +152,7 @@
     "RANK:ATUSDT:NEW": 1797084522,
     "RANK:BABYUSDT:NEW": 1796977897,
     "RANK:PREDICTUSDT:NEW": 1797043051,
-    "RANK:BARDUSDT:NEW": 1797066071,
+    "RANK:BARDUSDT:NEW": 1797089054,
     "RANK:ZKCUSDT:NEW": 1797066071,
     "APEUSDT:UP": 1797013425,
     "RANK:GIGGLEUSDT:NEW": 1797019151,
@@ -1097,43 +1097,43 @@
   "current": [
     {
       "symbol": "PORTOUSDT",
-      "change": 51.163
-    },
-    {
-      "symbol": "SHELLUSDT",
-      "change": 17.481
-    },
-    {
-      "symbol": "EDENUSDT",
-      "change": 15.715
+      "change": 62.791
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 14.992
+      "change": 17.631
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "change": 14.342
+    },
+    {
+      "symbol": "EDENUSDT",
+      "change": 11.925
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "change": 8.333
+    },
+    {
+      "symbol": "BARDUSDT",
+      "change": 6.553
     },
     {
       "symbol": "INITUSDT",
-      "change": 8.441
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 3.378
-    },
-    {
-      "symbol": "ATUSDT",
-      "change": 3.092
+      "change": 5.485
     },
     {
       "symbol": "HEIUSDT",
-      "change": 3.059
+      "change": 4.0
     },
     {
       "symbol": "ENAUSDT",
-      "change": 2.801
+      "change": 3.112
     },
     {
       "symbol": "BTCUSDT",
-      "change": 2.048
+      "change": 2.656
     }
   ],
   "current_day": 20799,
