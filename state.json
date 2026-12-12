@@ -53,7 +53,7 @@
     "RANK:PUMPUSDT:NEW": 1796905322,
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:MEMEUSDT:NEW": 1796543342,
-    "RANK:MONUSDT:NEW": 1796884505,
+    "RANK:MONUSDT:NEW": 1797105750,
     "RANK:UNIUSDT:NEW": 1797054898,
     "RANK:FILUSDT:NEW": 1796607580,
     "RANK:SPCXBUSDT:NEW": 1797043051,
@@ -1121,7 +1121,13 @@
         "고점 돌파"
       ],
       "bar": 1797097500000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -4.335919671382927,
+          "high": 1.5061615700593167,
+          "low": -5.20310360565952
+        }
+      },
       "alerted_at": 1797097527
     },
     {
@@ -1145,7 +1151,13 @@
         "변동성 확장"
       ],
       "bar": 1797100200000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -2.531803442254932,
+          "high": 0.5737091544026018,
+          "low": -2.9807932152656536
+        }
+      },
       "alerted_at": 1797100883
     }
   ],
@@ -1153,43 +1165,43 @@
   "current": [
     {
       "symbol": "PORTOUSDT",
-      "change": 66.279
+      "change": 58.14
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 14.935
     },
     {
       "symbol": "DYMUSDT",
-      "change": 17.269
+      "change": 14.898
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 17.181
+      "change": 13.981
     },
     {
       "symbol": "INITUSDT",
-      "change": 14.914
+      "change": 11.259
     },
     {
       "symbol": "HEIUSDT",
-      "change": 11.765
+      "change": 9.647
     },
     {
       "symbol": "EDENUSDT",
-      "change": 10.418
+      "change": 8.228
     },
     {
       "symbol": "BARDUSDT",
-      "change": 4.98
+      "change": 4.718
     },
     {
       "symbol": "LTCUSDT",
-      "change": 3.801
+      "change": 2.922
     },
     {
       "symbol": "TRXUSDT",
-      "change": 1.755
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 1.548
+      "change": 1.83
     }
   ],
   "current_day": 20799,
