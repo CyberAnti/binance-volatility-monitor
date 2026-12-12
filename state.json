@@ -1,45 +1,45 @@
 {
-  "day": 20798,
+  "day": 20799,
   "previous": [
     {
-      "symbol": "SHELLUSDT",
-      "change": 57.200484066155695
+      "symbol": "ATUSDT",
+      "change": 265.1442307692308
     },
     {
-      "symbol": "UMAUSDT",
-      "change": 27.835051546391743
+      "symbol": "PREDICTUSDT",
+      "change": 203.44827586206898
     },
     {
-      "symbol": "SYNUSDT",
-      "change": 21.497919556171972
+      "symbol": "BARDUSDT",
+      "change": 36.55913978494625
     },
     {
-      "symbol": "CKBUSDT",
-      "change": 15.123456790123457
+      "symbol": "BABYUSDT",
+      "change": 19.491525423728806
     },
     {
-      "symbol": "EDENUSDT",
-      "change": 13.679289387564264
+      "symbol": "MARSCOINUSDT",
+      "change": 15.73033707865168
     },
     {
-      "symbol": "APEUSDT",
-      "change": 5.175983436852993
+      "symbol": "ZKCUSDT",
+      "change": 14.857142857142836
     },
     {
-      "symbol": "API3USDT",
-      "change": 4.9039098740887965
+      "symbol": "GIGGLEUSDT",
+      "change": 12.650221378874127
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 2.3354564755838636
+      "symbol": "MMTUSDT",
+      "change": 8.666666666666668
     },
     {
       "symbol": "LTCUSDT",
-      "change": 0.25062656641605674
+      "change": 7.416666666666671
     },
     {
-      "symbol": "UUSDT",
-      "change": 0.03998800359892307
+      "symbol": "XPLUSDT",
+      "change": 7.254985150615179
     }
   ],
   "cooldown": {
@@ -864,6 +864,11 @@
           "return": -12.372795115332424,
           "high": 1.7808683853459906,
           "low": -24.355495251017633
+        },
+        "24": {
+          "return": -28.01899592944369,
+          "high": 2.764586160108551,
+          "low": -28.850067842605153
         }
       },
       "alerted_at": 1796950179
@@ -966,50 +971,50 @@
       "alerted_at": 1797023167
     }
   ],
-  "daily": 20798,
+  "daily": 20799,
   "current": [
     {
       "symbol": "ATUSDT",
-      "change": 274.519
+      "change": 3.224
     },
     {
-      "symbol": "PREDICTUSDT",
-      "change": 213.103
-    },
-    {
-      "symbol": "BARDUSDT",
-      "change": 36.201
-    },
-    {
-      "symbol": "BABYUSDT",
-      "change": 19.492
-    },
-    {
-      "symbol": "MARSCOINUSDT",
-      "change": 15.73
-    },
-    {
-      "symbol": "ZKCUSDT",
-      "change": 14.857
+      "symbol": "WOOUSDT",
+      "change": 2.193
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 12.46
-    },
-    {
-      "symbol": "MMTUSDT",
-      "change": 8.095
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 7.194
+      "change": 1.741
     },
     {
       "symbol": "XPLUSDT",
-      "change": 6.619
+      "change": 0.989
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 0.786
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.539
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "change": 0.44
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 0.386
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 0.314
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "change": 0.243
     }
   ],
-  "current_day": 20798,
+  "current_day": 20799,
   "version": "1.1",
   "report_version": "1.1",
   "upgrade_version": "1.5",
