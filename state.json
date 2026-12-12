@@ -54,7 +54,7 @@
     "RANK:ARBUSDT:NEW": 1796599125,
     "RANK:MEMEUSDT:NEW": 1796543342,
     "RANK:MONUSDT:NEW": 1796884505,
-    "RANK:UNIUSDT:NEW": 1796611558,
+    "RANK:UNIUSDT:NEW": 1797054898,
     "RANK:FILUSDT:NEW": 1796607580,
     "RANK:SPCXBUSDT:NEW": 1797043051,
     "RANK:TAOUSDT:NEW": 1796905322,
@@ -91,7 +91,7 @@
     "RANK:INJUSDT:RANK_UP": 1796549872,
     "RANK:APTUSDT:RANK_UP": 1796553633,
     "APTUSDT:UP": 1796553633,
-    "RANK:PEPEUSDT:RANK_UP": 1796560700,
+    "RANK:PEPEUSDT:RANK_UP": 1797054898,
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
     "RANK:SOLUSDT:NEW": 1796842717,
@@ -157,7 +157,10 @@
     "APEUSDT:UP": 1797013425,
     "RANK:GIGGLEUSDT:NEW": 1797019151,
     "SPCXBUSDT:UP": 1797023167,
-    "RANK:ZECUSDT:RANK_UP": 1797049031
+    "RANK:ZECUSDT:RANK_UP": 1797049031,
+    "RANK:EDENUSDT:RANK_UP": 1797054898,
+    "RANK:SUIUSDT:NEW": 1797054898,
+    "SHELLUSDT:UP": 1797054898
   },
   "signals": [
     {
@@ -998,51 +1001,80 @@
         "RSI 과열 주의"
       ],
       "bar": 1797048900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -3.247373447946511,
+          "high": 0.0,
+          "low": -4.011461318051568
+        }
+      },
       "alerted_at": 1797049031
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "price": 0.03027,
+      "score": 88.2,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 4.994797086368363,
+      "m60": 3.913491246138001,
+      "vr": 4.155237643668848,
+      "oi": null,
+      "funding": null,
+      "buy": 0.7247494362803439,
+      "expansion": 1.2050210754152746,
+      "rsi": 69.08639101470987,
+      "atr": 1.68929471052244,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파"
+      ],
+      "bar": 1797054300000,
+      "results": {},
+      "alerted_at": 1797054898
     }
   ],
   "daily": 20799,
   "current": [
     {
-      "symbol": "ENAUSDT",
-      "change": 7.158
-    },
-    {
-      "symbol": "XPLUSDT",
-      "change": 4.272
+      "symbol": "EDENUSDT",
+      "change": 34.373
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 3.211
+      "change": 8.598
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 4.564
     },
     {
       "symbol": "AVAXUSDT",
-      "change": 2.182
+      "change": 3.695
     },
     {
       "symbol": "ZECUSDT",
-      "change": 1.766
-    },
-    {
-      "symbol": "EDENUSDT",
-      "change": 1.719
-    },
-    {
-      "symbol": "GIGGLEUSDT",
-      "change": 1.46
-    },
-    {
-      "symbol": "MARSCOINUSDT",
-      "change": 1.456
+      "change": 3.284
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 1.111
+      "change": 2.222
+    },
+    {
+      "symbol": "GIGGLEUSDT",
+      "change": 1.291
+    },
+    {
+      "symbol": "SUIUSDT",
+      "change": 1.264
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.108
+      "change": 1.164
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 0.981
     }
   ],
   "current_day": 20799,
