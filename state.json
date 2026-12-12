@@ -100,7 +100,7 @@
     "RANK:CKBUSDT:NEW": 1796871273,
     "RANK:WLDUSDT:NEW": 1796964083,
     "RANK:ETHUSDT:RANK_UP": 1796611558,
-    "RANK:QNTUSDT:NEW": 1796615322,
+    "RANK:QNTUSDT:NEW": 1797109455,
     "RANK:UNIUSDT:RANK_UP": 1796615322,
     "RANK:MUBARAKUSDT:NEW": 1796619482,
     "RANK:WBTCUSDT:RANK_UP": 1796619482,
@@ -992,6 +992,11 @@
           "return": -0.15880687702825025,
           "high": -0.02761858730927491,
           "low": -1.6156873575916664
+        },
+        "24": {
+          "return": 0.22094869847406606,
+          "high": 0.6490368017675774,
+          "low": -1.6156873575916664
         }
       },
       "alerted_at": 1797023167
@@ -1165,43 +1170,43 @@
   "current": [
     {
       "symbol": "PORTOUSDT",
-      "change": 58.14
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 14.935
+      "change": 48.837
     },
     {
       "symbol": "DYMUSDT",
-      "change": 14.898
+      "change": 12.528
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 13.981
+      "change": 11.342
+    },
+    {
+      "symbol": "QNTUSDT",
+      "change": 11.188
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 10.94
     },
     {
       "symbol": "INITUSDT",
-      "change": 11.259
+      "change": 8.996
     },
     {
       "symbol": "HEIUSDT",
-      "change": 9.647
+      "change": 5.647
     },
     {
       "symbol": "EDENUSDT",
-      "change": 8.228
+      "change": 4.885
     },
     {
       "symbol": "BARDUSDT",
-      "change": 4.718
+      "change": 4.587
     },
     {
       "symbol": "LTCUSDT",
-      "change": 2.922
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": 1.83
+      "change": 2.896
     }
   ],
   "current_day": 20799,
