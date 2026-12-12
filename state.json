@@ -45,7 +45,7 @@
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1797097527,
     "RANK:PORTALUSDT:NEW": 1796970191,
-    "RANK:TRXUSDT:NEW": 1797079304,
+    "RANK:TRXUSDT:NEW": 1797100883,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796833437,
     "RANK:BTCUSDT:NEW": 1797084522,
@@ -166,7 +166,8 @@
     "RANK:PORTOUSDT:NEW": 1797084522,
     "RANK:DYMUSDT:NEW": 1797093413,
     "RANK:HEIUSDT:RANK_UP": 1797097527,
-    "GIGGLEUSDT:UP": 1797097527
+    "GIGGLEUSDT:UP": 1797097527,
+    "INITUSDT:UP": 1797100883
   },
   "signals": [
     {
@@ -952,6 +953,11 @@
           "return": -5.839416058394164,
           "high": 2.007299270072993,
           "low": -6.204379562043794
+        },
+        "24": {
+          "return": -8.394160583941602,
+          "high": 2.007299270072993,
+          "low": -9.306569343065696
         }
       },
       "alerted_at": 1797013425
@@ -1117,49 +1123,73 @@
       "bar": 1797097500000,
       "results": {},
       "alerted_at": 1797097527
+    },
+    {
+      "symbol": "INITUSDT",
+      "price": 0.16036,
+      "score": 90,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 2.414101417805603,
+      "m60": 6.949446445244778,
+      "vr": 4.7826772074898125,
+      "oi": null,
+      "funding": null,
+      "buy": 0.48478732879890357,
+      "expansion": 1.6398036117278978,
+      "rsi": 73.40904659005416,
+      "atr": 1.9395690477833543,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1797100200000,
+      "results": {},
+      "alerted_at": 1797100883
     }
   ],
   "daily": 20799,
   "current": [
     {
       "symbol": "PORTOUSDT",
-      "change": 71.318
-    },
-    {
-      "symbol": "GIGGLEUSDT",
-      "change": 23.189
+      "change": 66.279
     },
     {
       "symbol": "DYMUSDT",
-      "change": 16.93
+      "change": 17.269
     },
     {
-      "symbol": "EDENUSDT",
-      "change": 10.006
+      "symbol": "GIGGLEUSDT",
+      "change": 17.181
     },
     {
       "symbol": "INITUSDT",
-      "change": 8.7
+      "change": 14.914
     },
     {
       "symbol": "HEIUSDT",
-      "change": 6.353
+      "change": 11.765
+    },
+    {
+      "symbol": "EDENUSDT",
+      "change": 10.418
     },
     {
       "symbol": "BARDUSDT",
-      "change": 5.242
+      "change": 4.98
     },
     {
       "symbol": "LTCUSDT",
-      "change": 3.207
+      "change": 3.801
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 2.905
+      "symbol": "TRXUSDT",
+      "change": 1.755
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.97
+      "change": 1.548
     }
   ],
   "current_day": 20799,
