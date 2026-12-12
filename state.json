@@ -45,7 +45,7 @@
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1797043051,
     "RANK:PORTALUSDT:NEW": 1796970191,
-    "RANK:TRXUSDT:NEW": 1796977897,
+    "RANK:TRXUSDT:NEW": 1797079304,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796833437,
     "RANK:BTCUSDT:NEW": 1797070938,
@@ -161,7 +161,8 @@
     "RANK:EDENUSDT:RANK_UP": 1797054898,
     "RANK:SUIUSDT:NEW": 1797054898,
     "SHELLUSDT:UP": 1797054898,
-    "ATUSDT:UP": 1797066071
+    "ATUSDT:UP": 1797066071,
+    "RANK:GIGGLEUSDT:RANK_UP": 1797079304
   },
   "signals": [
     {
@@ -1090,43 +1091,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 31.619
+      "change": 28.252
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 21.513
-    },
-    {
-      "symbol": "HEIUSDT",
-      "change": 9.647
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 9.219
-    },
-    {
-      "symbol": "BARDUSDT",
-      "change": 7.995
+      "change": 20.692
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 7.58
+      "change": 8.31
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 6.221
+    },
+    {
+      "symbol": "HEIUSDT",
+      "change": 4.706
+    },
+    {
+      "symbol": "BARDUSDT",
+      "change": 4.063
     },
     {
       "symbol": "ZECUSDT",
-      "change": 4.374
+      "change": 3.063
     },
     {
       "symbol": "AVAXUSDT",
-      "change": 2.288
+      "change": 2.059
     },
     {
       "symbol": "ENAUSDT",
-      "change": 2.178
+      "change": 1.763
     },
     {
-      "symbol": "BTCUSDT",
-      "change": 1.595
+      "symbol": "TRXUSDT",
+      "change": 1.456
     }
   ],
   "current_day": 20799,
