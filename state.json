@@ -48,7 +48,7 @@
     "RANK:TRXUSDT:NEW": 1797079304,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796833437,
-    "RANK:BTCUSDT:NEW": 1797070938,
+    "RANK:BTCUSDT:NEW": 1797084522,
     "RANK:MARSCOINUSDT:NEW": 1797049031,
     "RANK:PUMPUSDT:NEW": 1796905322,
     "RANK:ARBUSDT:NEW": 1796599125,
@@ -149,7 +149,7 @@
     "RANK:LTCUSDT:RANK_UP": 1796970191,
     "RANK:ADAUSDT:NEW": 1796970191,
     "XLMUSDT:UP": 1796970191,
-    "RANK:ATUSDT:NEW": 1797066071,
+    "RANK:ATUSDT:NEW": 1797084522,
     "RANK:BABYUSDT:NEW": 1796977897,
     "RANK:PREDICTUSDT:NEW": 1797043051,
     "RANK:BARDUSDT:NEW": 1797066071,
@@ -162,7 +162,8 @@
     "RANK:SUIUSDT:NEW": 1797054898,
     "SHELLUSDT:UP": 1797054898,
     "ATUSDT:UP": 1797066071,
-    "RANK:GIGGLEUSDT:RANK_UP": 1797079304
+    "RANK:GIGGLEUSDT:RANK_UP": 1797079304,
+    "RANK:PORTOUSDT:NEW": 1797084522
   },
   "signals": [
     {
@@ -1082,6 +1083,11 @@
           "return": -6.292412091301658,
           "high": 0.6785934608266597,
           "low": -9.253547193090672
+        },
+        "4": {
+          "return": -5.4904380012338,
+          "high": 0.6785934608266597,
+          "low": -11.597779148673649
         }
       },
       "alerted_at": 1797066071
@@ -1090,44 +1096,44 @@
   "daily": 20799,
   "current": [
     {
-      "symbol": "EDENUSDT",
-      "change": 28.252
+      "symbol": "PORTOUSDT",
+      "change": 51.163
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 20.692
+      "change": 17.481
+    },
+    {
+      "symbol": "EDENUSDT",
+      "change": 15.715
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 8.31
+      "change": 14.992
     },
     {
       "symbol": "INITUSDT",
-      "change": 6.221
-    },
-    {
-      "symbol": "HEIUSDT",
-      "change": 4.706
-    },
-    {
-      "symbol": "BARDUSDT",
-      "change": 4.063
+      "change": 8.441
     },
     {
       "symbol": "ZECUSDT",
-      "change": 3.063
+      "change": 3.378
     },
     {
-      "symbol": "AVAXUSDT",
-      "change": 2.059
+      "symbol": "ATUSDT",
+      "change": 3.092
+    },
+    {
+      "symbol": "HEIUSDT",
+      "change": 3.059
     },
     {
       "symbol": "ENAUSDT",
-      "change": 1.763
+      "change": 2.801
     },
     {
-      "symbol": "TRXUSDT",
-      "change": 1.456
+      "symbol": "BTCUSDT",
+      "change": 2.048
     }
   ],
   "current_day": 20799,
