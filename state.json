@@ -163,7 +163,8 @@
     "SHELLUSDT:UP": 1797054898,
     "ATUSDT:UP": 1797066071,
     "RANK:GIGGLEUSDT:RANK_UP": 1797079304,
-    "RANK:PORTOUSDT:NEW": 1797084522
+    "RANK:PORTOUSDT:NEW": 1797084522,
+    "RANK:DYMUSDT:NEW": 1797093413
   },
   "signals": [
     {
@@ -1097,43 +1098,43 @@
   "current": [
     {
       "symbol": "PORTOUSDT",
-      "change": 62.791
+      "change": 64.729
     },
     {
-      "symbol": "GIGGLEUSDT",
-      "change": 17.631
+      "symbol": "DYMUSDT",
+      "change": 22.799
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 14.342
+      "change": 18.302
     },
     {
       "symbol": "EDENUSDT",
-      "change": 11.925
+      "change": 12.643
     },
     {
-      "symbol": "ALLOUSDT",
-      "change": 8.333
-    },
-    {
-      "symbol": "BARDUSDT",
-      "change": 6.553
+      "symbol": "GIGGLEUSDT",
+      "change": 10.949
     },
     {
       "symbol": "INITUSDT",
-      "change": 5.485
+      "change": 9.875
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "change": 9.444
+    },
+    {
+      "symbol": "BARDUSDT",
+      "change": 7.077
     },
     {
       "symbol": "HEIUSDT",
-      "change": 4.0
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 3.112
+      "change": 4.235
     },
     {
       "symbol": "BTCUSDT",
-      "change": 2.656
+      "change": 2.628
     }
   ],
   "current_day": 20799,
