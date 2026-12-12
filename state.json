@@ -110,7 +110,7 @@
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796852060,
     "RANK:NMRUSDT:NEW": 1796728784,
-    "RANK:INITUSDT:NEW": 1796856073,
+    "RANK:INITUSDT:NEW": 1797075630,
     "RANK:SOMIUSDT:NEW": 1796814147,
     "EDENUSDT:UP": 1796814147,
     "RANK:ZKUSDT:NEW": 1796745990,
@@ -1090,43 +1090,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 36.857
-    },
-    {
-      "symbol": "HEIUSDT",
-      "change": 17.882
+      "change": 31.619
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 16.91
+      "change": 21.513
     },
     {
-      "symbol": "GIGGLEUSDT",
-      "change": 8.478
+      "symbol": "HEIUSDT",
+      "change": 9.647
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 9.219
     },
     {
       "symbol": "BARDUSDT",
-      "change": 7.733
+      "change": 7.995
+    },
+    {
+      "symbol": "GIGGLEUSDT",
+      "change": 7.58
     },
     {
       "symbol": "ZECUSDT",
-      "change": 3.902
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 3.008
+      "change": 4.374
     },
     {
       "symbol": "AVAXUSDT",
-      "change": 2.604
+      "change": 2.288
     },
     {
-      "symbol": "ZKCUSDT",
-      "change": 2.5
+      "symbol": "ENAUSDT",
+      "change": 2.178
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.624
+      "change": 1.595
     }
   ],
   "current_day": 20799,
