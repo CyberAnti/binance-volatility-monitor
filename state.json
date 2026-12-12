@@ -48,7 +48,7 @@
     "RANK:TRXUSDT:NEW": 1796977897,
     "RANK:WLFIUSDT:NEW": 1796568562,
     "RANK:ETHUSDT:NEW": 1796833437,
-    "RANK:BTCUSDT:NEW": 1796793080,
+    "RANK:BTCUSDT:NEW": 1797070938,
     "RANK:MARSCOINUSDT:NEW": 1797049031,
     "RANK:PUMPUSDT:NEW": 1796905322,
     "RANK:ARBUSDT:NEW": 1796599125,
@@ -1046,6 +1046,11 @@
           "return": 4.063429137760166,
           "high": 11.430459200528587,
           "low": -0.3964321110009883
+        },
+        "4": {
+          "return": 9.811694747274524,
+          "high": 12.950115626032366,
+          "low": -0.3964321110009883
         }
       },
       "alerted_at": 1797054898
@@ -1071,7 +1076,13 @@
         "변동성 확장"
       ],
       "bar": 1797066000000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -6.292412091301658,
+          "high": 0.6785934608266597,
+          "low": -9.253547193090672
+        }
+      },
       "alerted_at": 1797066071
     }
   ],
@@ -1079,43 +1090,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 34.844
-    },
-    {
-      "symbol": "SHELLUSDT",
-      "change": 19.658
-    },
-    {
-      "symbol": "BARDUSDT",
-      "change": 15.99
+      "change": 36.857
     },
     {
       "symbol": "HEIUSDT",
-      "change": 12.471
+      "change": 17.882
     },
     {
-      "symbol": "ATUSDT",
-      "change": 6.118
+      "symbol": "SHELLUSDT",
+      "change": 16.91
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 5.952
+      "change": 8.478
+    },
+    {
+      "symbol": "BARDUSDT",
+      "change": 7.733
     },
     {
       "symbol": "ZECUSDT",
-      "change": 4.07
+      "change": 3.902
     },
     {
       "symbol": "ENAUSDT",
-      "change": 3.942
-    },
-    {
-      "symbol": "ZKCUSDT",
-      "change": 3.5
+      "change": 3.008
     },
     {
       "symbol": "AVAXUSDT",
-      "change": 3.009
+      "change": 2.604
+    },
+    {
+      "symbol": "ZKCUSDT",
+      "change": 2.5
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 1.624
     }
   ],
   "current_day": 20799,
