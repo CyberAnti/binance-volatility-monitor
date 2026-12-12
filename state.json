@@ -167,7 +167,8 @@
     "RANK:DYMUSDT:NEW": 1797093413,
     "RANK:HEIUSDT:RANK_UP": 1797097527,
     "GIGGLEUSDT:UP": 1797097527,
-    "INITUSDT:UP": 1797100883
+    "INITUSDT:UP": 1797100883,
+    "RANK:CITYUSDT:NEW": 1797113831
   },
   "signals": [
     {
@@ -1131,6 +1132,11 @@
           "return": -4.335919671382927,
           "high": 1.5061615700593167,
           "low": -5.20310360565952
+        },
+        "4": {
+          "return": -6.7549064354176185,
+          "high": 1.5061615700593167,
+          "low": -10.132359653126422
         }
       },
       "alerted_at": 1797097527
@@ -1170,43 +1176,43 @@
   "current": [
     {
       "symbol": "PORTOUSDT",
-      "change": 48.837
+      "change": 58.14
     },
     {
-      "symbol": "DYMUSDT",
-      "change": 12.528
+      "symbol": "CITYUSDT",
+      "change": 16.292
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 11.342
+      "change": 13.476
     },
     {
-      "symbol": "QNTUSDT",
-      "change": 11.188
+      "symbol": "DYMUSDT",
+      "change": 12.077
     },
     {
       "symbol": "MONUSDT",
-      "change": 10.94
+      "change": 10.787
     },
     {
-      "symbol": "INITUSDT",
-      "change": 8.996
+      "symbol": "QNTUSDT",
+      "change": 8.803
     },
     {
       "symbol": "HEIUSDT",
-      "change": 5.647
+      "change": 8.0
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 6.336
     },
     {
       "symbol": "EDENUSDT",
-      "change": 4.885
+      "change": 5.768
     },
     {
       "symbol": "BARDUSDT",
-      "change": 4.587
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 2.896
+      "change": 5.374
     }
   ],
   "current_day": 20799,
