@@ -84,7 +84,7 @@
     "RANK:WBTCUSDT:NEW": 1796611558,
     "RANK:BCHUSDT:RANK_UP": 1796546331,
     "RANK:VANAUSDT:NEW": 1796538488,
-    "RANK:DOGEUSDT:NEW": 1796984154,
+    "RANK:DOGEUSDT:NEW": 1797060590,
     "RANK:ZROUSDT:NEW": 1796852060,
     "RANK:INJUSDT:NEW": 1796782058,
     "RANK:STRKUSDT:NEW": 1796925247,
@@ -94,7 +94,7 @@
     "RANK:PEPEUSDT:RANK_UP": 1797054898,
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
-    "RANK:SOLUSDT:NEW": 1796842717,
+    "RANK:SOLUSDT:NEW": 1797060590,
     "RANK:ERAUSDT:NEW": 1796619482,
     "RANK:ESPUSDT:NEW": 1796807116,
     "RANK:CKBUSDT:NEW": 1796871273,
@@ -908,6 +908,11 @@
           "return": -3.1300160513643704,
           "high": 1.5248796147672605,
           "low": -4.97592295345104
+        },
+        "24": {
+          "return": -0.24077046548957037,
+          "high": 1.5248796147672605,
+          "low": -6.260032102728729
         }
       },
       "alerted_at": 1796970191
@@ -1030,7 +1035,13 @@
         "고점 돌파"
       ],
       "bar": 1797054300000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 4.063429137760166,
+          "high": 11.430459200528587,
+          "low": -0.3964321110009883
+        }
+      },
       "alerted_at": 1797054898
     }
   ],
@@ -1038,43 +1049,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 34.373
+      "change": 36.786
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 8.598
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 4.564
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "change": 3.695
+      "change": 17.481
     },
     {
       "symbol": "ZECUSDT",
-      "change": 3.284
+      "change": 4.178
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 2.222
+      "symbol": "ENAUSDT",
+      "change": 3.942
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "change": 3.255
     },
     {
       "symbol": "GIGGLEUSDT",
-      "change": 1.291
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": 1.264
+      "change": 2.527
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.164
+      "change": 1.414
     },
     {
-      "symbol": "UNIUSDT",
-      "change": 0.981
+      "symbol": "SUIUSDT",
+      "change": 1.316
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 1.151
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 0.993
     }
   ],
   "current_day": 20799,
