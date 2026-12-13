@@ -76,7 +76,7 @@
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:ZROUSDT:NEW": 1796852060,
     "RANK:INJUSDT:NEW": 1796782058,
-    "RANK:STRKUSDT:NEW": 1797171101,
+    "RANK:STRKUSDT:NEW": 1797192016,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
     "RANK:SOLUSDT:NEW": 1797135515,
     "RANK:ERAUSDT:NEW": 1796619482,
@@ -1234,43 +1234,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 40.639
+      "change": 43.953
     },
     {
       "symbol": "INITUSDT",
-      "change": 21.536
+      "change": 23.435
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 18.11
-    },
-    {
-      "symbol": "ETCUSDT",
-      "change": 12.258
+      "change": 18.268
     },
     {
       "symbol": "EULUSDT",
-      "change": 8.646
+      "change": 8.501
+    },
+    {
+      "symbol": "ETCUSDT",
+      "change": 7.957
     },
     {
       "symbol": "UNIUSDT",
-      "change": 5.306
+      "change": 5.069
     },
     {
       "symbol": "CFXUSDT",
-      "change": 4.987
+      "change": 4.429
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 4.197
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 4.063
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": 3.546
+      "change": 3.979
     },
     {
       "symbol": "ENAUSDT",
-      "change": 3.299
+      "change": 3.505
     }
   ],
   "current_day": 20800,
