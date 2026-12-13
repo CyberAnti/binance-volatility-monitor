@@ -124,7 +124,7 @@
     "PORTALUSDT:DOWN": 1796884505,
     "RANK:UMAUSDT:NEW": 1796905322,
     "RANK:API3USDT:NEW": 1796905322,
-    "RANK:SHELLUSDT:NEW": 1797043051,
+    "RANK:SHELLUSDT:NEW": 1797187339,
     "RANK:SYNUSDT:NEW": 1796919107,
     "RANK:LTCUSDT:NEW": 1797097527,
     "EDENUSDT:DOWN": 1796950179,
@@ -1186,6 +1186,11 @@
           "return": -7.576702419555992,
           "high": 0.5737091544026018,
           "low": -8.599401346969316
+        },
+        "24": {
+          "return": 14.829134447493143,
+          "high": 48.44100773260165,
+          "low": -8.599401346969316
         }
       },
       "alerted_at": 1797100883
@@ -1229,43 +1234,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 42.024
+      "change": 40.639
     },
     {
       "symbol": "INITUSDT",
-      "change": 27.89
+      "change": 21.536
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "change": 18.11
     },
     {
       "symbol": "ETCUSDT",
-      "change": 9.247
+      "change": 12.258
     },
     {
       "symbol": "EULUSDT",
-      "change": 8.213
-    },
-    {
-      "symbol": "CFXUSDT",
-      "change": 7.667
+      "change": 8.646
     },
     {
       "symbol": "UNIUSDT",
-      "change": 4.752
+      "change": 5.306
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 3.347
+      "symbol": "CFXUSDT",
+      "change": 4.987
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 3.288
+      "change": 4.063
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 2.825
+      "symbol": "WLDUSDT",
+      "change": 3.546
     },
     {
       "symbol": "ENAUSDT",
-      "change": 2.68
+      "change": 3.299
     }
   ],
   "current_day": 20800,
