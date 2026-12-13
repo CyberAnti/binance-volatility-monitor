@@ -65,7 +65,6 @@
     "RANK:PEPEUSDT:NEW": 1797143406,
     "RANK:BFUSDUSDT:NEW": 1796899541,
     "RANK:MMTUSDT:NEW": 1796984154,
-    "RANK:ARBUSDT:RANK_UP": 1796553633,
     "RANK:XPLUSDT:NEW": 1797049031,
     "RANK:ALGOUSDT:RANK_UP": 1796964083,
     "RANK:PORTALUSDT:RANK_UP": 1796893144,
@@ -79,8 +78,6 @@
     "RANK:ZROUSDT:NEW": 1796852060,
     "RANK:INJUSDT:NEW": 1796782058,
     "RANK:STRKUSDT:NEW": 1797156565,
-    "RANK:APTUSDT:RANK_UP": 1796553633,
-    "APTUSDT:UP": 1796553633,
     "RANK:PEPEUSDT:RANK_UP": 1797054898,
     "RANK:XECUSDT:NEW": 1796568562,
     "RANK:RAYUSDT:NEW": 1796568562,
@@ -88,7 +85,7 @@
     "RANK:ERAUSDT:NEW": 1796619482,
     "RANK:ESPUSDT:NEW": 1796807116,
     "RANK:CKBUSDT:NEW": 1796871273,
-    "RANK:WLDUSDT:NEW": 1796964083,
+    "RANK:WLDUSDT:NEW": 1797161911,
     "RANK:ETHUSDT:RANK_UP": 1796611558,
     "RANK:QNTUSDT:NEW": 1797109455,
     "RANK:UNIUSDT:RANK_UP": 1796615322,
@@ -148,7 +145,7 @@
     "RANK:GIGGLEUSDT:NEW": 1797019151,
     "SPCXBUSDT:UP": 1797023167,
     "RANK:ZECUSDT:RANK_UP": 1797049031,
-    "RANK:EDENUSDT:RANK_UP": 1797150915,
+    "RANK:EDENUSDT:RANK_UP": 1797161911,
     "RANK:SUIUSDT:NEW": 1797054898,
     "SHELLUSDT:UP": 1797054898,
     "ATUSDT:UP": 1797066071,
@@ -162,9 +159,12 @@
     "RANK:TNSRUSDT:NEW": 1797128904,
     "RANK:LINKUSDT:RANK_UP": 1797128904,
     "RANK:NEARUSDT:NEW": 1797128904,
-    "RANK:AVAXUSDT:NEW": 1797128904,
+    "RANK:AVAXUSDT:NEW": 1797161911,
     "RANK:AVAXUSDT:RANK_UP": 1797135515,
-    "RANK:ETCUSDT:NEW": 1797156565
+    "RANK:ETCUSDT:NEW": 1797156565,
+    "RANK:EULUSDT:NEW": 1797161911,
+    "RANK:TNSRUSDT:RANK_UP": 1797161911,
+    "TNSRUSDT:UP": 1797161911
   },
   "signals": [
     {
@@ -1186,49 +1186,72 @@
         }
       },
       "alerted_at": 1797100883
+    },
+    {
+      "symbol": "TNSRUSDT",
+      "price": 0.0178,
+      "score": 84.4,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 7.878787878787863,
+      "m60": 8.536585365853643,
+      "vr": 8.906649971843667,
+      "oi": null,
+      "funding": null,
+      "buy": 0.6691996243681807,
+      "expansion": 1.1105390163678461,
+      "rsi": 63.29161833892324,
+      "atr": 2.9895303097346826,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파"
+      ],
+      "bar": 1797161400000,
+      "results": {},
+      "alerted_at": 1797161911
     }
   ],
   "daily": 20800,
   "current": [
     {
-      "symbol": "ETCUSDT",
-      "change": 5.806
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 5.121
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 3.815
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 3.608
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 3.522
-    },
-    {
       "symbol": "EDENUSDT",
-      "change": 3.492
+      "change": 11.207
+    },
+    {
+      "symbol": "EULUSDT",
+      "change": 10.951
+    },
+    {
+      "symbol": "ETCUSDT",
+      "change": 6.882
     },
     {
       "symbol": "TNSRUSDT",
-      "change": 3.145
+      "change": 6.289
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 4.092
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 3.846
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 2.887
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 2.63
+      "change": 2.411
     },
     {
-      "symbol": "ARBUSDT",
-      "change": 2.459
+      "symbol": "PUMPUSDT",
+      "change": 2.374
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 2.459
+      "symbol": "AVAXUSDT",
+      "change": 2.291
     }
   ],
   "current_day": 20800,
