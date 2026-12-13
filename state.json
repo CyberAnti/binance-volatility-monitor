@@ -97,7 +97,7 @@
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796852060,
     "RANK:NMRUSDT:NEW": 1796728784,
-    "RANK:INITUSDT:NEW": 1797135515,
+    "RANK:INITUSDT:NEW": 1797165987,
     "RANK:SOMIUSDT:NEW": 1796814147,
     "EDENUSDT:UP": 1796814147,
     "RANK:ZKUSDT:NEW": 1796745990,
@@ -139,7 +139,7 @@
     "RANK:ATUSDT:NEW": 1797084522,
     "RANK:BABYUSDT:NEW": 1796977897,
     "RANK:PREDICTUSDT:NEW": 1797043051,
-    "RANK:BARDUSDT:NEW": 1797143406,
+    "RANK:BARDUSDT:NEW": 1797165987,
     "RANK:ZKCUSDT:NEW": 1797066071,
     "APEUSDT:UP": 1797013425,
     "RANK:GIGGLEUSDT:NEW": 1797019151,
@@ -1207,7 +1207,13 @@
         "고점 돌파"
       ],
       "bar": 1797161400000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -6.741573033707859,
+          "high": 1.1235955056179803,
+          "low": -7.86516853932584
+        }
+      },
       "alerted_at": 1797161911
     }
   ],
@@ -1215,43 +1221,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 11.207
+      "change": 13.269
     },
     {
       "symbol": "EULUSDT",
-      "change": 10.951
+      "change": 11.095
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 11.03
     },
     {
       "symbol": "ETCUSDT",
-      "change": 6.882
+      "change": 5.591
     },
     {
       "symbol": "TNSRUSDT",
-      "change": 6.289
+      "change": 4.403
     },
     {
       "symbol": "UNIUSDT",
-      "change": 4.092
+      "change": 3.881
+    },
+    {
+      "symbol": "BARDUSDT",
+      "change": 3.68
     },
     {
       "symbol": "WLDUSDT",
-      "change": 3.846
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 2.887
+      "change": 3.546
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 2.411
+      "change": 3.035
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 2.374
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "change": 2.291
+      "symbol": "ENAUSDT",
+      "change": 2.99
     }
   ],
   "current_day": 20800,
