@@ -1234,23 +1234,19 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 44.197
+      "change": 46.957
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 15.961
+      "change": 17.32
     },
     {
       "symbol": "EULUSDT",
-      "change": 9.654
-    },
-    {
-      "symbol": "XPLUSDT",
-      "change": 9.013
+      "change": 11.527
     },
     {
       "symbol": "INITUSDT",
-      "change": 8.608
+      "change": 10.996
     },
     {
       "symbol": "ETCUSDT",
@@ -1258,19 +1254,23 @@
     },
     {
       "symbol": "UNIUSDT",
-      "change": 5.597
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 4.124
+      "change": 5.28
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 3.827
+      "change": 4.165
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 4.021
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": 3.997
     },
     {
       "symbol": "STRKUSDT",
-      "change": 3.502
+      "change": 3.475
     }
   ],
   "current_day": 20800,
