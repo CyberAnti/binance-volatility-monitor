@@ -49,7 +49,7 @@
     "RANK:ETHUSDT:NEW": 1796833437,
     "RANK:BTCUSDT:NEW": 1797084522,
     "RANK:MARSCOINUSDT:NEW": 1797049031,
-    "RANK:PUMPUSDT:NEW": 1797220712,
+    "RANK:PUMPUSDT:NEW": 1797250040,
     "RANK:ARBUSDT:NEW": 1797214190,
     "RANK:MONUSDT:NEW": 1797234256,
     "RANK:UNIUSDT:NEW": 1797220712,
@@ -96,7 +96,7 @@
     "WINUSDT:UP": 1796754084,
     "RANK:FFUSDT:NEW": 1797013425,
     "RANK:FFUSDT:RANK_UP": 1796782058,
-    "RANK:EDENUSDT:NEW": 1797214190,
+    "RANK:EDENUSDT:NEW": 1797250040,
     "FFUSDT:UP": 1796782058,
     "RANK:MOVRUSDT:NEW": 1796787501,
     "RANK:APEUSDT:RANK_UP": 1796913039,
@@ -1224,6 +1224,11 @@
           "return": -10.1123595505618,
           "high": 1.1235955056179803,
           "low": -11.235955056179769
+        },
+        "24": {
+          "return": -16.85393258426966,
+          "high": 1.1235955056179803,
+          "low": -19.10112359550562
         }
       },
       "alerted_at": 1797161911
@@ -1317,7 +1322,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1797242400000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 5.178791615289757,
+          "high": 6.041923551171391,
+          "low": -0.9864364981504337
+        }
+      },
       "alerted_at": 1797242953
     }
   ],
@@ -1325,43 +1336,43 @@
   "current": [
     {
       "symbol": "SAPIENUSDT",
-      "change": 21.777
+      "change": 18.722
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": 12.432
+      "change": 10.792
+    },
+    {
+      "symbol": "EDENUSDT",
+      "change": 7.886
     },
     {
       "symbol": "MONUSDT",
-      "change": 9.634
+      "change": 6.541
     },
     {
       "symbol": "CFXUSDT",
-      "change": 5.411
+      "change": 6.252
     },
     {
       "symbol": "SHELLUSDT",
-      "change": 5.363
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 3.018
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 2.574
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 1.389
+      "change": 3.521
     },
     {
       "symbol": "TAOUSDT",
-      "change": 1.213
+      "change": 1.752
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 0.99
+      "symbol": "ENAUSDT",
+      "change": 1.584
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 1.569
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 1.275
     }
   ],
   "current_day": 20801,
