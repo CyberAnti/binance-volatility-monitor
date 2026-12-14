@@ -118,7 +118,7 @@
     "RANK:API3USDT:NEW": 1796905322,
     "RANK:SHELLUSDT:NEW": 1797242953,
     "RANK:SYNUSDT:NEW": 1796919107,
-    "RANK:LTCUSDT:NEW": 1797276319,
+    "RANK:LTCUSDT:NEW": 1797285652,
     "EDENUSDT:DOWN": 1796950179,
     "RANK:SAPIENUSDT:NEW": 1797234256,
     "RANK:WOOUSDT:NEW": 1797001944,
@@ -1343,43 +1343,43 @@
   "current": [
     {
       "symbol": "MIRAUSDT",
-      "change": 33.671
+      "change": 47.106
     },
     {
       "symbol": "EDENUSDT",
-      "change": 23.666
+      "change": 24.394
     },
     {
       "symbol": "MONUSDT",
-      "change": 8.554
+      "change": 8.82
     },
     {
       "symbol": "SAPIENUSDT",
-      "change": 7.343
+      "change": 7.567
     },
     {
       "symbol": "STRKUSDT",
-      "change": 5.126
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 4.004
+      "change": 5.673
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": 2.241
+      "change": 1.983
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": 1.776
+      "change": 1.23
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 0.765
+      "change": 0.748
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.615
+      "change": 0.651
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": 0.6
     }
   ],
   "current_day": 20801,
