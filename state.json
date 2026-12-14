@@ -52,7 +52,7 @@
     "RANK:PUMPUSDT:NEW": 1797250040,
     "RANK:ARBUSDT:NEW": 1797214190,
     "RANK:MONUSDT:NEW": 1797234256,
-    "RANK:UNIUSDT:NEW": 1797220712,
+    "RANK:UNIUSDT:NEW": 1797257567,
     "RANK:SPCXBUSDT:NEW": 1797043051,
     "RANK:TAOUSDT:NEW": 1797242953,
     "RANK:AAVEUSDT:NEW": 1797143406,
@@ -86,7 +86,7 @@
     "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796852060,
     "RANK:NMRUSDT:NEW": 1796728784,
-    "RANK:INITUSDT:NEW": 1797165987,
+    "RANK:INITUSDT:NEW": 1797257567,
     "RANK:SOMIUSDT:NEW": 1796814147,
     "EDENUSDT:UP": 1796814147,
     "RANK:ZKUSDT:NEW": 1796745990,
@@ -161,7 +161,8 @@
     "RANK:UNIUSDT:RANK_UP": 1797234256,
     "RANK:LINKUSDT:NEW": 1797234256,
     "RANK:STRKUSDT:RANK_UP": 1797242953,
-    "TRUMPUSDT:UP": 1797242953
+    "TRUMPUSDT:UP": 1797242953,
+    "RANK:MIRAUSDT:NEW": 1797257567
   },
   "signals": [
     {
@@ -1327,6 +1328,11 @@
           "return": 5.178791615289757,
           "high": 6.041923551171391,
           "low": -0.9864364981504337
+        },
+        "4": {
+          "return": -0.12330456226880004,
+          "high": 6.041923551171391,
+          "low": -1.7262638717632561
         }
       },
       "alerted_at": 1797242953
@@ -1335,44 +1341,44 @@
   "daily": 20801,
   "current": [
     {
-      "symbol": "SAPIENUSDT",
-      "change": 18.722
+      "symbol": "MIRAUSDT",
+      "change": 21.53
     },
     {
-      "symbol": "TRUMPUSDT",
-      "change": 10.792
+      "symbol": "SAPIENUSDT",
+      "change": 17.293
     },
     {
       "symbol": "EDENUSDT",
-      "change": 7.886
+      "change": 13.082
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 10.724
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "change": 9.836
     },
     {
       "symbol": "MONUSDT",
-      "change": 6.541
-    },
-    {
-      "symbol": "CFXUSDT",
-      "change": 6.252
-    },
-    {
-      "symbol": "SHELLUSDT",
-      "change": 3.521
+      "change": 7.859
     },
     {
       "symbol": "TAOUSDT",
-      "change": 1.752
+      "change": 5.863
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 3.22
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 1.591
     },
     {
       "symbol": "ENAUSDT",
       "change": 1.584
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 1.569
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 1.275
     }
   ],
   "current_day": 20801,
