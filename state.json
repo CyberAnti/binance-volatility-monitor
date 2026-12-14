@@ -1,45 +1,45 @@
 {
-  "day": 20800,
+  "day": 20801,
   "previous": [
     {
-      "symbol": "PORTOUSDT",
-      "change": 58.914728682170534
+      "symbol": "EDENUSDT",
+      "change": 49.10763773417581
     },
     {
-      "symbol": "CITYUSDT",
-      "change": 15.168539325842701
+      "symbol": "SHELLUSDT",
+      "change": 16.719342604298348
     },
     {
-      "symbol": "GIGGLEUSDT",
-      "change": 14.486243683323984
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 11.754763368162259
-    },
-    {
-      "symbol": "ALLOUSDT",
-      "change": 11.111111111111116
-    },
-    {
-      "symbol": "DYMUSDT",
-      "change": 9.480812641083535
-    },
-    {
-      "symbol": "HEIUSDT",
-      "change": 8.000000000000007
-    },
-    {
-      "symbol": "QNTUSDT",
-      "change": 7.935116177115309
+      "symbol": "EULUSDT",
+      "change": 10.662824207492804
     },
     {
       "symbol": "INITUSDT",
-      "change": 7.395660635767332
+      "change": 8.842670244884276
     },
     {
-      "symbol": "EDENUSDT",
-      "change": 6.238964096527377
+      "symbol": "ETCUSDT",
+      "change": 6.451612903225801
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 4.540654699049629
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 4.020618556701039
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change": 3.6418816388467334
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 3.1968031968031996
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": 2.899686520376177
     }
   ],
   "cooldown": {
@@ -162,7 +162,9 @@
     "RANK:EULUSDT:NEW": 1797161911,
     "RANK:TNSRUSDT:RANK_UP": 1797161911,
     "TNSRUSDT:UP": 1797161911,
-    "RANK:CFXUSDT:NEW": 1797171101
+    "RANK:CFXUSDT:NEW": 1797171101,
+    "INITUSDT:DOWN": 1797207397,
+    "EULUSDT:UP": 1797207397
   },
   "signals": [
     {
@@ -1228,52 +1230,98 @@
         }
       },
       "alerted_at": 1797161911
-    }
-  ],
-  "daily": 20800,
-  "current": [
-    {
-      "symbol": "EDENUSDT",
-      "change": 46.957
-    },
-    {
-      "symbol": "SHELLUSDT",
-      "change": 17.32
-    },
-    {
-      "symbol": "EULUSDT",
-      "change": 11.527
     },
     {
       "symbol": "INITUSDT",
-      "change": 10.996
+      "price": 0.1538,
+      "score": 87.1,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -5.196326203538204,
+      "m60": -6.708722552468771,
+      "vr": 5.81053544567949,
+      "oi": null,
+      "funding": null,
+      "buy": 0.3530800243222174,
+      "expansion": 1.1838742585826876,
+      "rsi": 31.931639622283484,
+      "atr": 5.061920853642062,
+      "tags": [
+        "거래량 급증",
+        "저점 이탈"
+      ],
+      "bar": 1797207300000,
+      "results": {},
+      "alerted_at": 1797207397
     },
     {
-      "symbol": "ETCUSDT",
-      "change": 6.452
+      "symbol": "EULUSDT",
+      "price": 0.806,
+      "score": 80.9,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 4.947916666666674,
+      "m60": 4.404145077720201,
+      "vr": 11.632264073337913,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5182277771926198,
+      "expansion": 1.2428790271339736,
+      "rsi": 69.0659568203792,
+      "atr": 1.7755855616918066,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파"
+      ],
+      "bar": 1797207300000,
+      "results": {},
+      "alerted_at": 1797207397
+    }
+  ],
+  "daily": 20801,
+  "current": [
+    {
+      "symbol": "EULUSDT",
+      "change": 6.389
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 0.823
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 0.439
     },
     {
       "symbol": "UNIUSDT",
-      "change": 5.28
+      "change": 0.429
     },
     {
-      "symbol": "HYPEUSDT",
-      "change": 4.165
+      "symbol": "ETCUSDT",
+      "change": 0.405
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.396
     },
     {
       "symbol": "ENAUSDT",
-      "change": 4.021
+      "change": 0.396
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 3.997
+      "symbol": "XRPUSDT",
+      "change": 0.356
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 3.475
+      "symbol": "ETHUSDT",
+      "change": 0.352
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": 0.319
     }
   ],
-  "current_day": 20800,
+  "current_day": 20801,
   "version": "1.1",
   "report_version": "1.1",
   "upgrade_version": "1.5",
