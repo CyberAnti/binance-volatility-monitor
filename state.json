@@ -45,7 +45,7 @@
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1797097527,
     "RANK:PORTALUSDT:NEW": 1796970191,
-    "RANK:TRXUSDT:NEW": 1797100883,
+    "RANK:TRXUSDT:NEW": 1797281606,
     "RANK:ETHUSDT:NEW": 1796833437,
     "RANK:BTCUSDT:NEW": 1797084522,
     "RANK:MARSCOINUSDT:NEW": 1797049031,
@@ -1343,43 +1343,43 @@
   "current": [
     {
       "symbol": "MIRAUSDT",
-      "change": 46.945
+      "change": 33.671
     },
     {
       "symbol": "EDENUSDT",
-      "change": 21.577
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 11.241
+      "change": 23.666
     },
     {
       "symbol": "MONUSDT",
-      "change": 9.901
+      "change": 8.554
     },
     {
       "symbol": "SAPIENUSDT",
-      "change": 9.669
+      "change": 7.343
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 5.126
     },
     {
       "symbol": "INITUSDT",
-      "change": 6.326
-    },
-    {
-      "symbol": "TRUMPUSDT",
-      "change": 4.235
+      "change": 4.004
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": 2.31
+      "change": 2.241
     },
     {
-      "symbol": "LTCUSDT",
-      "change": 1.749
+      "symbol": "TRUMPUSDT",
+      "change": 1.776
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 1.497
+      "change": 0.765
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.615
     }
   ],
   "current_day": 20801,
