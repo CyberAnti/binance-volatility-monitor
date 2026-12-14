@@ -54,7 +54,7 @@
     "RANK:MONUSDT:NEW": 1797234256,
     "RANK:UNIUSDT:NEW": 1797220712,
     "RANK:SPCXBUSDT:NEW": 1797043051,
-    "RANK:TAOUSDT:NEW": 1796905322,
+    "RANK:TAOUSDT:NEW": 1797242953,
     "RANK:AAVEUSDT:NEW": 1797143406,
     "RANK:ZECUSDT:NEW": 1797043051,
     "RANK:UUSDT:NEW": 1797214190,
@@ -116,7 +116,7 @@
     "PORTALUSDT:DOWN": 1796884505,
     "RANK:UMAUSDT:NEW": 1796905322,
     "RANK:API3USDT:NEW": 1796905322,
-    "RANK:SHELLUSDT:NEW": 1797227296,
+    "RANK:SHELLUSDT:NEW": 1797242953,
     "RANK:SYNUSDT:NEW": 1796919107,
     "RANK:LTCUSDT:NEW": 1797097527,
     "EDENUSDT:DOWN": 1796950179,
@@ -159,7 +159,9 @@
     "EULUSDT:UP": 1797207397,
     "RANK:KAIAUSDT:NEW": 1797214190,
     "RANK:UNIUSDT:RANK_UP": 1797234256,
-    "RANK:LINKUSDT:NEW": 1797234256
+    "RANK:LINKUSDT:NEW": 1797234256,
+    "RANK:STRKUSDT:RANK_UP": 1797242953,
+    "TRUMPUSDT:UP": 1797242953
   },
   "signals": [
     {
@@ -1293,49 +1295,73 @@
         }
       },
       "alerted_at": 1797207397
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "price": 0.811,
+      "score": 87.4,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 1.7565872020075313,
+      "m60": 5.188067444876787,
+      "vr": 2.6812830983265323,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5085140739703466,
+      "expansion": 1.7943693438876662,
+      "rsi": 80.66124158127442,
+      "atr": 1.1477060375127537,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장",
+        "RSI 과열 주의"
+      ],
+      "bar": 1797242400000,
+      "results": {},
+      "alerted_at": 1797242953
     }
   ],
   "daily": 20801,
   "current": [
     {
       "symbol": "SAPIENUSDT",
-      "change": 37.304
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 11.662
-    },
-    {
-      "symbol": "CFXUSDT",
-      "change": 8.373
+      "change": 21.777
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": 5.738
+      "change": 12.432
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 2.893
+      "symbol": "MONUSDT",
+      "change": 9.634
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 2.178
+      "symbol": "CFXUSDT",
+      "change": 5.411
     },
     {
-      "symbol": "UNIUSDT",
-      "change": 1.339
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 1.123
-    },
-    {
-      "symbol": "ADAUSDT",
-      "change": 1.05
+      "symbol": "SHELLUSDT",
+      "change": 5.363
     },
     {
       "symbol": "STRKUSDT",
-      "change": 0.859
+      "change": 3.018
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 2.574
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 1.389
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": 1.213
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": 0.99
     }
   ],
   "current_day": 20801,
