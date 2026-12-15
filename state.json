@@ -72,14 +72,14 @@
     "RANK:HYPEUSDT:NEW": 1797264293,
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:ZROUSDT:NEW": 1796852060,
-    "RANK:INJUSDT:NEW": 1796782058,
+    "RANK:INJUSDT:NEW": 1797314350,
     "RANK:STRKUSDT:NEW": 1797270727,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
     "RANK:SOLUSDT:NEW": 1797135515,
     "RANK:ESPUSDT:NEW": 1796807116,
     "RANK:CKBUSDT:NEW": 1796871273,
     "RANK:WLDUSDT:NEW": 1797195357,
-    "RANK:QNTUSDT:NEW": 1797109455,
+    "RANK:QNTUSDT:NEW": 1797314350,
     "RANK:XRPUSDT:NEW": 1796814147,
     "RANK:APEUSDT:NEW": 1796957473,
     "RANK:WINUSDT:NEW": 1796728784,
@@ -165,7 +165,8 @@
     "RANK:MIRAUSDT:NEW": 1797257567,
     "RANK:MONUSDT:RANK_UP": 1797264293,
     "RANK:MEMEUSDT:NEW": 1797307637,
-    "RANK:CFGUSDT:NEW": 1797307637
+    "RANK:CFGUSDT:NEW": 1797307637,
+    "RANK:MANTRAUSDT:NEW": 1797314350
   },
   "signals": [
     {
@@ -1354,44 +1355,44 @@
   "daily": 20802,
   "current": [
     {
-      "symbol": "MEMEUSDT",
-      "change": 22.857
+      "symbol": "CFGUSDT",
+      "change": 22.737
     },
     {
-      "symbol": "CFGUSDT",
-      "change": 8.609
+      "symbol": "MEMEUSDT",
+      "change": 18.413
     },
     {
       "symbol": "PREDICTUSDT",
-      "change": 6.015
-    },
-    {
-      "symbol": "SAPIENUSDT",
-      "change": 4.019
+      "change": 10.769
     },
     {
       "symbol": "MONUSDT",
-      "change": 3.013
+      "change": 5.531
+    },
+    {
+      "symbol": "SAPIENUSDT",
+      "change": 4.33
+    },
+    {
+      "symbol": "QNTUSDT",
+      "change": 3.423
+    },
+    {
+      "symbol": "INJUSDT",
+      "change": 3.331
+    },
+    {
+      "symbol": "MANTRAUSDT",
+      "change": 2.649
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 1.645
+      "change": 2.193
     },
     {
       "symbol": "ENAUSDT",
-      "change": 1.108
-    },
-    {
-      "symbol": "EDENUSDT",
-      "change": 0.826
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "change": 0.062
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 0.055
+      "change": 1.41
     }
   ],
   "current_day": 20802,
