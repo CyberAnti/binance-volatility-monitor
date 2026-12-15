@@ -1465,15 +1465,15 @@
   "current": [
     {
       "symbol": "ARKUSDT",
-      "change": 44.734
+      "change": 37.185
     },
     {
       "symbol": "CFGUSDT",
-      "change": 23.62
+      "change": 21.854
     },
     {
       "symbol": "BANKUSDT",
-      "change": 20.408
+      "change": 19.388
     },
     {
       "symbol": "MEMEUSDT",
@@ -1481,27 +1481,27 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 10.526
+      "change": 9.759
     },
     {
       "symbol": "ERAUSDT",
       "change": 6.726
     },
     {
-      "symbol": "TRUMPUSDT",
-      "change": 5.198
+      "symbol": "STRKUSDT",
+      "change": 4.105
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 4.765
+      "symbol": "TRUMPUSDT",
+      "change": 3.967
     },
     {
       "symbol": "ASTERUSDT",
-      "change": 3.808
+      "change": 3.545
     },
     {
       "symbol": "QNTUSDT",
-      "change": 3.405
+      "change": 2.569
     }
   ],
   "current_day": 20802,
