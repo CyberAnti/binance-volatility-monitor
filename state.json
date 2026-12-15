@@ -43,7 +43,7 @@
     }
   ],
   "cooldown": {
-    "RANK:ENAUSDT:NEW": 1797307637,
+    "RANK:ENAUSDT:NEW": 1797334708,
     "RANK:PORTALUSDT:NEW": 1796970191,
     "RANK:TRXUSDT:NEW": 1797281606,
     "RANK:ETHUSDT:NEW": 1796833437,
@@ -66,9 +66,7 @@
     "RANK:XPLUSDT:NEW": 1797220712,
     "RANK:ALGOUSDT:RANK_UP": 1796964083,
     "RANK:PORTALUSDT:RANK_UP": 1796893144,
-    "RANK:ALGOUSDT:NEW": 1797301470,
-    "RANK:AAVEUSDT:RANK_UP": 1796724930,
-    "RANK:BCHUSDT:NEW": 1796724930,
+    "RANK:ALGOUSDT:NEW": 1797334708,
     "RANK:HYPEUSDT:NEW": 1797264293,
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:ZROUSDT:NEW": 1796852060,
@@ -82,9 +80,7 @@
     "RANK:QNTUSDT:NEW": 1797314350,
     "RANK:XRPUSDT:NEW": 1796814147,
     "RANK:APEUSDT:NEW": 1796957473,
-    "RANK:WINUSDT:NEW": 1796728784,
     "PORTALUSDT:UP": 1796852060,
-    "RANK:NMRUSDT:NEW": 1796728784,
     "RANK:INITUSDT:NEW": 1797301470,
     "RANK:SOMIUSDT:NEW": 1796814147,
     "EDENUSDT:UP": 1796814147,
@@ -1350,6 +1346,11 @@
           "return": -0.12330456226880004,
           "high": 6.041923551171391,
           "low": -1.7262638717632561
+        },
+        "24": {
+          "return": -7.891491985203459,
+          "high": 6.041923551171391,
+          "low": -11.960542540073993
         }
       },
       "alerted_at": 1797242953
@@ -1375,7 +1376,13 @@
         "RSI 과매도"
       ],
       "bar": 1797327900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -32.156412746049966,
+          "high": 9.153499867596437,
+          "low": -34.93688763350693
+        }
+      },
       "alerted_at": 1797328718
     },
     {
@@ -1399,7 +1406,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1797327900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -7.801418439716312,
+          "high": 5.673758865248235,
+          "low": -12.056737588652489
+        }
+      },
       "alerted_at": 1797328718
     },
     {
@@ -1423,7 +1436,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1797327900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -0.17421602787457413,
+          "high": 5.749128919860613,
+          "low": -2.6132404181184676
+        }
+      },
       "alerted_at": 1797328718
     }
   ],
@@ -1431,43 +1450,43 @@
   "current": [
     {
       "symbol": "BANKUSDT",
-      "change": 36.735
+      "change": 26.531
     },
     {
       "symbol": "MEMEUSDT",
-      "change": 29.524
+      "change": 25.397
     },
     {
       "symbol": "CFGUSDT",
-      "change": 18.322
+      "change": 20.751
     },
     {
       "symbol": "ATUSDT",
-      "change": 15.068
+      "change": 11.35
     },
     {
       "symbol": "ERAUSDT",
-      "change": 9.865
+      "change": 9.417
     },
     {
-      "symbol": "MONUSDT",
-      "change": 8.998
+      "symbol": "ALGOUSDT",
+      "change": 6.25
     },
     {
       "symbol": "SAPIENUSDT",
-      "change": 8.789
+      "change": 5.108
     },
     {
-      "symbol": "ACTUSDT",
-      "change": 5.882
+      "symbol": "ENAUSDT",
+      "change": 4.532
     },
     {
-      "symbol": "PREDICTUSDT",
-      "change": 5.098
+      "symbol": "MONUSDT",
+      "change": 4.196
     },
     {
       "symbol": "INJUSDT",
-      "change": 5.04
+      "change": 3.201
     }
   ],
   "current_day": 20802,
