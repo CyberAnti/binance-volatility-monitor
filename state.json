@@ -83,7 +83,6 @@
     "RANK:XRPUSDT:NEW": 1796814147,
     "RANK:APEUSDT:NEW": 1796957473,
     "RANK:WINUSDT:NEW": 1796728784,
-    "PEPEUSDT:UP": 1796720641,
     "PORTALUSDT:UP": 1796852060,
     "RANK:NMRUSDT:NEW": 1796728784,
     "RANK:INITUSDT:NEW": 1797301470,
@@ -119,7 +118,7 @@
     "RANK:SHELLUSDT:NEW": 1797242953,
     "RANK:SYNUSDT:NEW": 1796919107,
     "RANK:LTCUSDT:NEW": 1797285652,
-    "EDENUSDT:DOWN": 1796950179,
+    "EDENUSDT:DOWN": 1797328718,
     "RANK:SAPIENUSDT:NEW": 1797307637,
     "RANK:WOOUSDT:NEW": 1797001944,
     "RANK:LTCUSDT:RANK_UP": 1796970191,
@@ -137,7 +136,7 @@
     "RANK:EDENUSDT:RANK_UP": 1797161911,
     "RANK:SUIUSDT:NEW": 1797054898,
     "SHELLUSDT:UP": 1797054898,
-    "ATUSDT:UP": 1797066071,
+    "ATUSDT:UP": 1797328718,
     "RANK:GIGGLEUSDT:RANK_UP": 1797097527,
     "RANK:PORTOUSDT:NEW": 1797150915,
     "RANK:DYMUSDT:NEW": 1797128904,
@@ -166,7 +165,11 @@
     "RANK:MONUSDT:RANK_UP": 1797264293,
     "RANK:MEMEUSDT:NEW": 1797307637,
     "RANK:CFGUSDT:NEW": 1797307637,
-    "RANK:MANTRAUSDT:NEW": 1797314350
+    "RANK:MANTRAUSDT:NEW": 1797314350,
+    "RANK:BANKUSDT:NEW": 1797328718,
+    "RANK:ERAUSDT:NEW": 1797328718,
+    "RANK:ACTUSDT:NEW": 1797328718,
+    "BANKUSDT:UP": 1797328718
   },
   "signals": [
     {
@@ -1350,49 +1353,121 @@
         }
       },
       "alerted_at": 1797242953
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price": 0.11329,
+      "score": 90.3,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -13.762655096292908,
+      "m60": -23.991949010399182,
+      "vr": 2.348444962005935,
+      "oi": null,
+      "funding": null,
+      "buy": 0.39783819820222627,
+      "expansion": 1.8735212169180953,
+      "rsi": 24.028947143928164,
+      "atr": 9.019619874475767,
+      "tags": [
+        "저점 이탈",
+        "변동성 확장",
+        "RSI 과매도"
+      ],
+      "bar": 1797327900000,
+      "results": {},
+      "alerted_at": 1797328718
+    },
+    {
+      "symbol": "BANKUSDT",
+      "price": 0.0141,
+      "score": 90.0,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 21.55172413793105,
+      "m60": 36.893203883495154,
+      "vr": 13.525288458475357,
+      "oi": null,
+      "funding": null,
+      "buy": 0.48644928666831355,
+      "expansion": 1.4995785496785636,
+      "rsi": 76.66556827222932,
+      "atr": 5.115679180444485,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "RSI 과열 주의"
+      ],
+      "bar": 1797327900000,
+      "results": {},
+      "alerted_at": 1797328718
+    },
+    {
+      "symbol": "ATUSDT",
+      "price": 0.0574,
+      "score": 87.8,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 7.089552238805963,
+      "m60": 6.296296296296289,
+      "vr": 3.8757050874202212,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5274511927372652,
+      "expansion": 1.4002013913103035,
+      "rsi": 76.65470101125726,
+      "atr": 2.509704480627605,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "RSI 과열 주의"
+      ],
+      "bar": 1797327900000,
+      "results": {},
+      "alerted_at": 1797328718
     }
   ],
   "daily": 20802,
   "current": [
     {
-      "symbol": "CFGUSDT",
-      "change": 20.971
+      "symbol": "BANKUSDT",
+      "change": 36.735
     },
     {
       "symbol": "MEMEUSDT",
-      "change": 13.651
+      "change": 29.524
     },
     {
-      "symbol": "PREDICTUSDT",
-      "change": 7.59
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 6.742
-    },
-    {
-      "symbol": "SAPIENUSDT",
-      "change": 5.471
+      "symbol": "CFGUSDT",
+      "change": 18.322
     },
     {
       "symbol": "ATUSDT",
-      "change": 3.327
+      "change": 15.068
     },
     {
-      "symbol": "QNTUSDT",
-      "change": 2.372
+      "symbol": "ERAUSDT",
+      "change": 9.865
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 2.193
+      "symbol": "MONUSDT",
+      "change": 8.998
+    },
+    {
+      "symbol": "SAPIENUSDT",
+      "change": 8.789
+    },
+    {
+      "symbol": "ACTUSDT",
+      "change": 5.882
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "change": 5.098
     },
     {
       "symbol": "INJUSDT",
-      "change": 1.925
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 0.896
+      "change": 5.04
     }
   ],
   "current_day": 20802,
