@@ -88,9 +88,7 @@
     "RANK:HEIUSDT:NEW": 1797066071,
     "ENAUSDT:UP": 1797049031,
     "RANK:FFUSDT:NEW": 1797013425,
-    "RANK:FFUSDT:RANK_UP": 1796782058,
     "RANK:EDENUSDT:NEW": 1797307637,
-    "FFUSDT:UP": 1796782058,
     "RANK:MOVRUSDT:NEW": 1796787501,
     "RANK:APEUSDT:RANK_UP": 1796913039,
     "RANK:XLMUSDT:NEW": 1796964083,
@@ -160,12 +158,15 @@
     "RANK:MEMEUSDT:NEW": 1797307637,
     "RANK:CFGUSDT:NEW": 1797307637,
     "RANK:MANTRAUSDT:NEW": 1797314350,
-    "RANK:BANKUSDT:NEW": 1797328718,
+    "RANK:BANKUSDT:NEW": 1797388146,
     "RANK:ERAUSDT:NEW": 1797328718,
     "RANK:ACTUSDT:NEW": 1797328718,
     "BANKUSDT:UP": 1797328718,
     "RANK:ARKUSDT:NEW": 1797368079,
-    "RANK:ASTERUSDT:NEW": 1797385741
+    "RANK:ASTERUSDT:NEW": 1797385741,
+    "RANK:ATUSDT:RANK_UP": 1797388146,
+    "RANK:DRAMBUSDT:NEW": 1797388146,
+    "RANK:LUMIAUSDT:NEW": 1797388146
   },
   "signals": [
     {
@@ -1464,44 +1465,44 @@
   "daily": 20803,
   "current": [
     {
+      "symbol": "BANKUSDT",
+      "change": 5.217
+    },
+    {
       "symbol": "INITUSDT",
-      "change": 3.726
-    },
-    {
-      "symbol": "ASTERUSDT",
-      "change": 1.728
-    },
-    {
-      "symbol": "TRUMPUSDT",
-      "change": 1.581
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 1.038
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 0.91
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 0.867
+      "change": 3.674
     },
     {
       "symbol": "ATUSDT",
-      "change": 0.83
+      "change": 3.32
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "change": 2.503
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": 2.312
     },
     {
       "symbol": "INJUSDT",
-      "change": 0.769
+      "change": 2.136
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 0.677
+      "symbol": "ARBUSDT",
+      "change": 1.869
     },
     {
-      "symbol": "AVAXUSDT",
-      "change": 0.618
+      "symbol": "PUMPUSDT",
+      "change": 1.517
+    },
+    {
+      "symbol": "DRAMBUSDT",
+      "change": 1.417
+    },
+    {
+      "symbol": "LUMIAUSDT",
+      "change": 1.354
     }
   ],
   "current_day": 20803,
