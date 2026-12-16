@@ -54,7 +54,7 @@
     "RANK:MONUSDT:NEW": 1797234256,
     "RANK:UNIUSDT:NEW": 1797257567,
     "RANK:SPCXBUSDT:NEW": 1797307637,
-    "RANK:TAOUSDT:NEW": 1797242953,
+    "RANK:TAOUSDT:NEW": 1797390814,
     "RANK:AAVEUSDT:NEW": 1797143406,
     "RANK:ZECUSDT:NEW": 1797043051,
     "RANK:UUSDT:NEW": 1797301470,
@@ -1465,44 +1465,44 @@
   "daily": 20803,
   "current": [
     {
-      "symbol": "BANKUSDT",
-      "change": 5.217
-    },
-    {
       "symbol": "INITUSDT",
-      "change": 3.674
-    },
-    {
-      "symbol": "ATUSDT",
-      "change": 3.32
+      "change": 4.389
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": 2.503
+      "change": 4.084
     },
     {
       "symbol": "LTCUSDT",
-      "change": 2.312
+      "change": 3.591
     },
     {
-      "symbol": "INJUSDT",
-      "change": 2.136
+      "symbol": "TAOUSDT",
+      "change": 3.458
     },
     {
       "symbol": "ARBUSDT",
-      "change": 1.869
+      "change": 3.219
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 1.517
+      "symbol": "BANKUSDT",
+      "change": 2.609
     },
     {
-      "symbol": "DRAMBUSDT",
-      "change": 1.417
+      "symbol": "INJUSDT",
+      "change": 2.285
+    },
+    {
+      "symbol": "ATUSDT",
+      "change": 2.282
     },
     {
       "symbol": "LUMIAUSDT",
-      "change": 1.354
+      "change": 2.257
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 2.211
     }
   ],
   "current_day": 20803,
