@@ -1,45 +1,45 @@
 {
-  "day": 20802,
+  "day": 20803,
   "previous": [
     {
-      "symbol": "MIRAUSDT",
-      "change": 31.64710643464186
+      "symbol": "ARKUSDT",
+      "change": 31.5004659832246
     },
     {
-      "symbol": "EDENUSDT",
-      "change": 18.93117288538726
+      "symbol": "CFGUSDT",
+      "change": 27.15231788079471
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 10.278428311215194
+      "symbol": "BANKUSDT",
+      "change": 18.36734693877551
     },
     {
-      "symbol": "SAPIENUSDT",
-      "change": 8.18385650224216
+      "symbol": "MEMEUSDT",
+      "change": 18.0952380952381
     },
     {
-      "symbol": "MONUSDT",
-      "change": 7.62172561787775
+      "symbol": "ALGOUSDT",
+      "change": 8.991228070175428
     },
     {
-      "symbol": "SPCXBUSDT",
-      "change": 1.7535314174378813
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 1.077918078226059
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": 0.723327305605781
-    },
-    {
-      "symbol": "UUSDT",
-      "change": 0.0
+      "symbol": "ERAUSDT",
+      "change": 6.726457399103136
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": -0.2732240437158473
+      "change": 3.830369357045149
+    },
+    {
+      "symbol": "ASTERUSDT",
+      "change": 3.361344537815114
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 2.972399150743099
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": 2.624274539490279
     }
   ],
   "cooldown": {
@@ -1461,50 +1461,50 @@
       "alerted_at": 1797328718
     }
   ],
-  "daily": 20802,
+  "daily": 20803,
   "current": [
     {
-      "symbol": "ARKUSDT",
-      "change": 37.185
+      "symbol": "INITUSDT",
+      "change": 2.915
     },
     {
-      "symbol": "CFGUSDT",
-      "change": 21.854
-    },
-    {
-      "symbol": "BANKUSDT",
-      "change": 19.388
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "change": 15.238
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 9.759
-    },
-    {
-      "symbol": "ERAUSDT",
-      "change": 6.726
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 4.105
+      "symbol": "MANTRAUSDT",
+      "change": 1.575
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": 3.967
+      "change": 1.318
     },
     {
-      "symbol": "ASTERUSDT",
-      "change": 3.545
+      "symbol": "STRKUSDT",
+      "change": 1.145
     },
     {
-      "symbol": "QNTUSDT",
-      "change": 2.569
+      "symbol": "MEMEUSDT",
+      "change": 1.07
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": 0.889
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 0.786
+    },
+    {
+      "symbol": "DRAMBUSDT",
+      "change": 0.735
+    },
+    {
+      "symbol": "ADAUSDT",
+      "change": 0.669
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.659
     }
   ],
-  "current_day": 20802,
+  "current_day": 20803,
   "version": "1.1",
   "report_version": "1.1",
   "upgrade_version": "1.5",
