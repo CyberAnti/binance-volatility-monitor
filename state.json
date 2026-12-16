@@ -71,7 +71,7 @@
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:ZROUSDT:NEW": 1796852060,
     "RANK:INJUSDT:NEW": 1797385741,
-    "RANK:STRKUSDT:NEW": 1797368079,
+    "RANK:STRKUSDT:NEW": 1797396204,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
     "RANK:SOLUSDT:NEW": 1797135515,
     "RANK:ESPUSDT:NEW": 1796807116,
@@ -112,8 +112,8 @@
     "EDENUSDT:DOWN": 1797328718,
     "RANK:SAPIENUSDT:NEW": 1797307637,
     "RANK:WOOUSDT:NEW": 1797001944,
-    "RANK:LTCUSDT:RANK_UP": 1796970191,
-    "RANK:ADAUSDT:NEW": 1797227296,
+    "RANK:LTCUSDT:RANK_UP": 1797396204,
+    "RANK:ADAUSDT:NEW": 1797396204,
     "XLMUSDT:UP": 1796970191,
     "RANK:ATUSDT:NEW": 1797385741,
     "RANK:BABYUSDT:NEW": 1796977897,
@@ -165,7 +165,7 @@
     "RANK:ASTERUSDT:NEW": 1797385741,
     "RANK:ATUSDT:RANK_UP": 1797393471,
     "RANK:DRAMBUSDT:NEW": 1797388146,
-    "RANK:LUMIAUSDT:NEW": 1797388146,
+    "RANK:LUMIAUSDT:NEW": 1797396204,
     "RANK:EWYBUSDT:NEW": 1797393471
   },
   "signals": [
@@ -1466,43 +1466,43 @@
   "current": [
     {
       "symbol": "INITUSDT",
-      "change": 5.946
+      "change": 6.512
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": 4.743
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 4.633
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 3.738
-    },
-    {
-      "symbol": "ATUSDT",
-      "change": 3.734
+      "change": 5.665
     },
     {
       "symbol": "LTCUSDT",
-      "change": 3.074
+      "change": 4.943
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 2.71
+      "symbol": "TAOUSDT",
+      "change": 4.564
     },
     {
-      "symbol": "BANKUSDT",
-      "change": 2.609
+      "symbol": "ATUSDT",
+      "change": 2.905
+    },
+    {
+      "symbol": "ARBUSDT",
+      "change": 2.804
     },
     {
       "symbol": "EWYBUSDT",
-      "change": 2.461
+      "change": 2.393
     },
     {
-      "symbol": "INJUSDT",
-      "change": 2.179
+      "symbol": "LUMIAUSDT",
+      "change": 2.257
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 2.016
+    },
+    {
+      "symbol": "ADAUSDT",
+      "change": 2.007
     }
   ],
   "current_day": 20803,
