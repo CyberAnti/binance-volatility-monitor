@@ -151,7 +151,10 @@
     "BARDUSDT:DOWN": 1797517848,
     "RANK:FILUSDT:NEW": 1797528067,
     "RANK:MOVRUSDT:NEW": 1797534064,
-    "NOTUSDT:DOWN": 1797550239
+    "NOTUSDT:DOWN": 1797550239,
+    "ARBUSDT:DOWN": 1797551927,
+    "FETUSDT:DOWN": 1797551927,
+    "LINKUSDT:DOWN": 1797551927
   },
   "signals": [
     {
@@ -1551,49 +1554,121 @@
       "bar": 1797550200000,
       "results": {},
       "alerted_at": 1797550239
+    },
+    {
+      "symbol": "ARBUSDT",
+      "price": 0.1042,
+      "score": 83.0,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -1.5122873345935761,
+      "m60": -1.9755409219191056,
+      "vr": 6.728113674633598,
+      "oi": null,
+      "funding": null,
+      "buy": 0.4196750171996768,
+      "expansion": 1.7531541614559294,
+      "rsi": 34.76396048406551,
+      "atr": 0.7811884895743955,
+      "tags": [
+        "거래량 급증",
+        "저점 이탈",
+        "변동성 확장"
+      ],
+      "bar": 1797551100000,
+      "results": {},
+      "alerted_at": 1797551927
+    },
+    {
+      "symbol": "FETUSDT",
+      "price": 0.089,
+      "score": 82.2,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -0.7803790412486133,
+      "m60": -1.439645625692143,
+      "vr": 4.807266994498072,
+      "oi": null,
+      "funding": null,
+      "buy": 0.15544344504873353,
+      "expansion": 1.6248033409728706,
+      "rsi": 33.542080509550104,
+      "atr": 0.9365850406516002,
+      "tags": [
+        "거래량 급증",
+        "저점 이탈",
+        "변동성 확장"
+      ],
+      "bar": 1797551100000,
+      "results": {},
+      "alerted_at": 1797551927
+    },
+    {
+      "symbol": "LINKUSDT",
+      "price": 7.463,
+      "score": 80.2,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -0.7183716908341076,
+      "m60": -1.8671926364234093,
+      "vr": 3.009119337738376,
+      "oi": null,
+      "funding": null,
+      "buy": 0.41242611686122693,
+      "expansion": 2.150699521520983,
+      "rsi": 28.06898566049756,
+      "atr": 0.5383837776272529,
+      "tags": [
+        "거래량 급증",
+        "저점 이탈",
+        "변동성 확장"
+      ],
+      "bar": 1797551100000,
+      "results": {},
+      "alerted_at": 1797551927
     }
   ],
   "daily": 20804,
   "current": [
     {
       "symbol": "NOTUSDT",
-      "change": 37.778
+      "change": 35.556
     },
     {
       "symbol": "INITUSDT",
-      "change": 34.598
+      "change": 33.97
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 31.131
+      "change": 32.251
     },
     {
       "symbol": "WLDUSDT",
-      "change": 16.006
+      "change": 15.172
     },
     {
       "symbol": "ENAUSDT",
-      "change": 14.384
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 12.563
+      "change": 13.112
     },
     {
       "symbol": "FFUSDT",
-      "change": 11.485
+      "change": 11.412
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 10.865
     },
     {
       "symbol": "FETUSDT",
-      "change": 10.644
+      "change": 10.272
     },
     {
       "symbol": "FILUSDT",
-      "change": 9.743
+      "change": 8.96
     },
     {
       "symbol": "LINKUSDT",
-      "change": 7.741
+      "change": 7.037
     }
   ],
   "current_day": 20804,
