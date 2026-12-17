@@ -82,7 +82,7 @@
     "RANK:XLMUSDT:NEW": 1796964083,
     "RANK:INITUSDT:RANK_UP": 1797150915,
     "RANK:ALLOUSDT:NEW": 1797089054,
-    "RANK:FETUSDT:NEW": 1796957473,
+    "RANK:FETUSDT:NEW": 1797520703,
     "RANK:SHELLUSDT:NEW": 1797242953,
     "RANK:SYNUSDT:NEW": 1796919107,
     "RANK:LTCUSDT:NEW": 1797385741,
@@ -110,7 +110,7 @@
     "RANK:DYMUSDT:NEW": 1797128904,
     "RANK:HEIUSDT:RANK_UP": 1797097527,
     "GIGGLEUSDT:UP": 1797097527,
-    "INITUSDT:UP": 1797100883,
+    "INITUSDT:UP": 1797520703,
     "RANK:CITYUSDT:NEW": 1797113831,
     "RANK:TNSRUSDT:NEW": 1797128904,
     "RANK:LINKUSDT:RANK_UP": 1797128904,
@@ -1481,49 +1481,72 @@
       "bar": 1797517800000,
       "results": {},
       "alerted_at": 1797517848
+    },
+    {
+      "symbol": "INITUSDT",
+      "price": 0.22266,
+      "score": 86.0,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 3.8380823578790135,
+      "m60": 4.58922448212693,
+      "vr": 3.164699838173834,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5953338630484675,
+      "expansion": 1.2416445444303112,
+      "rsi": 65.34509736881819,
+      "atr": 3.1623713406748966,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파"
+      ],
+      "bar": 1797520500000,
+      "results": {},
+      "alerted_at": 1797520703
     }
   ],
   "daily": 20804,
   "current": [
     {
       "symbol": "NOTUSDT",
-      "change": 41.333
+      "change": 42.222
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 27.268
+      "change": 29.115
     },
     {
       "symbol": "INITUSDT",
-      "change": 16.559
+      "change": 23.481
     },
     {
       "symbol": "WLDUSDT",
-      "change": 12.148
+      "change": 16.267
     },
     {
       "symbol": "ENAUSDT",
-      "change": 11.546
+      "change": 15.851
+    },
+    {
+      "symbol": "FETUSDT",
+      "change": 10.52
     },
     {
       "symbol": "FFUSDT",
-      "change": 11.264
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 8.06
+      "change": 10.133
     },
     {
       "symbol": "LINKUSDT",
-      "change": 7.353
+      "change": 8.545
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 7.101
+      "change": 8.109
     },
     {
       "symbol": "ETHUSDT",
-      "change": 5.953
+      "change": 7.975
     }
   ],
   "current_day": 20804,
