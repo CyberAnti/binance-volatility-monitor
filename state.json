@@ -84,8 +84,6 @@
     "RANK:INITUSDT:RANK_UP": 1797150915,
     "RANK:ALLOUSDT:NEW": 1797089054,
     "RANK:FETUSDT:NEW": 1796957473,
-    "RANK:UMAUSDT:NEW": 1796905322,
-    "RANK:API3USDT:NEW": 1796905322,
     "RANK:SHELLUSDT:NEW": 1797242953,
     "RANK:SYNUSDT:NEW": 1796919107,
     "RANK:LTCUSDT:NEW": 1797385741,
@@ -93,7 +91,7 @@
     "RANK:SAPIENUSDT:NEW": 1797307637,
     "RANK:WOOUSDT:NEW": 1797001944,
     "RANK:LTCUSDT:RANK_UP": 1797396204,
-    "RANK:ADAUSDT:NEW": 1797506030,
+    "RANK:ADAUSDT:NEW": 1797511705,
     "XLMUSDT:UP": 1796970191,
     "RANK:ATUSDT:NEW": 1797385741,
     "RANK:BABYUSDT:NEW": 1796977897,
@@ -149,7 +147,8 @@
     "RANK:EWYBUSDT:NEW": 1797393471,
     "RANK:HBARUSDT:NEW": 1797398748,
     "RANK:FFUSDT:RANK_UP": 1797500766,
-    "RANK:WLDUSDT:RANK_UP": 1797503231
+    "RANK:WLDUSDT:RANK_UP": 1797503231,
+    "RANK:EGLDUSDT:NEW": 1797511705
   },
   "signals": [
     {
@@ -1464,43 +1463,43 @@
   "current": [
     {
       "symbol": "NOTUSDT",
-      "change": 50.222
+      "change": 50.667
     },
     {
-      "symbol": "FFUSDT",
-      "change": 13.01
+      "symbol": "EGLDUSDT",
+      "change": 23.852
     },
     {
       "symbol": "INITUSDT",
-      "change": 11.919
+      "change": 13.643
     },
     {
       "symbol": "ENAUSDT",
-      "change": 10.176
+      "change": 10.763
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 7.418
+      "symbol": "FFUSDT",
+      "change": 10.01
     },
     {
-      "symbol": "AAVEUSDT",
-      "change": 7.125
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 7.052
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 6.874
+      "symbol": "ADAUSDT",
+      "change": 7.954
     },
     {
       "symbol": "WLDUSDT",
-      "change": 6.83
+      "change": 7.873
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": 7.755
     },
     {
       "symbol": "SUIUSDT",
-      "change": 6.73
+      "change": 6.635
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 6.522
     }
   ],
   "current_day": 20804,
