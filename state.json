@@ -147,8 +147,9 @@
     "RANK:FFUSDT:RANK_UP": 1797500766,
     "RANK:WLDUSDT:RANK_UP": 1797515060,
     "RANK:EGLDUSDT:NEW": 1797511705,
-    "RANK:ETHUSDT:NEW": 1797517848,
-    "BARDUSDT:DOWN": 1797517848
+    "RANK:ETHUSDT:NEW": 1797528067,
+    "BARDUSDT:DOWN": 1797517848,
+    "RANK:FILUSDT:NEW": 1797528067
   },
   "signals": [
     {
@@ -1521,43 +1522,43 @@
   "current": [
     {
       "symbol": "NOTUSDT",
-      "change": 41.778
+      "change": 42.222
     },
     {
       "symbol": "INITUSDT",
-      "change": 28.439
+      "change": 29.24
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 24.748
+      "change": 26.54
+    },
+    {
+      "symbol": "FILUSDT",
+      "change": 19.939
     },
     {
       "symbol": "WLDUSDT",
-      "change": 23.775
+      "change": 19.917
     },
     {
       "symbol": "ENAUSDT",
-      "change": 14.873
+      "change": 14.775
     },
     {
       "symbol": "FETUSDT",
-      "change": 13.243
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 10.549
+      "change": 13.738
     },
     {
       "symbol": "FFUSDT",
-      "change": 10.28
+      "change": 11.363
     },
     {
-      "symbol": "LINKUSDT",
-      "change": 8.502
+      "symbol": "STRKUSDT",
+      "change": 10.883
     },
     {
-      "symbol": "SUIUSDT",
-      "change": 8.19
+      "symbol": "ETHUSDT",
+      "change": 9.994
     }
   ],
   "current_day": 20804,
