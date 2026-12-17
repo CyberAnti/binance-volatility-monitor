@@ -1533,43 +1533,43 @@
   "current": [
     {
       "symbol": "NOTUSDT",
-      "change": 45.778
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 36.373
+      "change": 46.222
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 30.291
+      "change": 32.643
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 32.044
     },
     {
       "symbol": "WLDUSDT",
-      "change": 18.509
+      "change": 17.831
     },
     {
       "symbol": "ENAUSDT",
       "change": 16.438
     },
     {
-      "symbol": "MONUSDT",
-      "change": 15.122
-    },
-    {
       "symbol": "FETUSDT",
-      "change": 14.975
+      "change": 14.48
     },
     {
-      "symbol": "FILUSDT",
-      "change": 12.721
+      "symbol": "MONUSDT",
+      "change": 13.954
     },
     {
       "symbol": "FFUSDT",
-      "change": 12.125
+      "change": 12.223
+    },
+    {
+      "symbol": "FILUSDT",
+      "change": 11.459
     },
     {
       "symbol": "LINKUSDT",
-      "change": 9.651
+      "change": 9.924
     }
   ],
   "current_day": 20804,
