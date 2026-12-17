@@ -84,7 +84,6 @@
     "RANK:ALLOUSDT:NEW": 1797089054,
     "RANK:FETUSDT:NEW": 1797520703,
     "RANK:SHELLUSDT:NEW": 1797242953,
-    "RANK:SYNUSDT:NEW": 1796919107,
     "RANK:LTCUSDT:NEW": 1797385741,
     "EDENUSDT:DOWN": 1797328718,
     "RANK:SAPIENUSDT:NEW": 1797307637,
@@ -102,7 +101,7 @@
     "SPCXBUSDT:UP": 1797023167,
     "RANK:ZECUSDT:RANK_UP": 1797049031,
     "RANK:EDENUSDT:RANK_UP": 1797161911,
-    "RANK:SUIUSDT:NEW": 1797500766,
+    "RANK:SUIUSDT:NEW": 1797525608,
     "SHELLUSDT:UP": 1797054898,
     "ATUSDT:UP": 1797328718,
     "RANK:GIGGLEUSDT:RANK_UP": 1797097527,
@@ -1508,7 +1507,13 @@
         "고점 돌파"
       ],
       "bar": 1797520500000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 4.796550794933974,
+          "high": 5.128896074732792,
+          "low": -1.7605317524476805
+        }
+      },
       "alerted_at": 1797520703
     }
   ],
@@ -1516,43 +1521,43 @@
   "current": [
     {
       "symbol": "NOTUSDT",
-      "change": 42.222
-    },
-    {
-      "symbol": "EGLDUSDT",
-      "change": 27.828
+      "change": 41.778
     },
     {
       "symbol": "INITUSDT",
-      "change": 24.833
+      "change": 28.439
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "change": 24.748
     },
     {
       "symbol": "WLDUSDT",
-      "change": 17.935
+      "change": 23.775
     },
     {
       "symbol": "ENAUSDT",
-      "change": 14.384
+      "change": 14.873
     },
     {
       "symbol": "FETUSDT",
-      "change": 9.53
-    },
-    {
-      "symbol": "FFUSDT",
-      "change": 9.346
+      "change": 13.243
     },
     {
       "symbol": "STRKUSDT",
-      "change": 9.138
+      "change": 10.549
+    },
+    {
+      "symbol": "FFUSDT",
+      "change": 10.28
     },
     {
       "symbol": "LINKUSDT",
-      "change": 8.057
+      "change": 8.502
     },
     {
-      "symbol": "ETHUSDT",
-      "change": 7.719
+      "symbol": "SUIUSDT",
+      "change": 8.19
     }
   ],
   "current_day": 20804,
