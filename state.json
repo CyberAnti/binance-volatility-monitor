@@ -67,7 +67,7 @@
     "RANK:HYPEUSDT:NEW": 1797398748,
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:INJUSDT:NEW": 1797385741,
-    "RANK:STRKUSDT:NEW": 1797515060,
+    "RANK:STRKUSDT:NEW": 1797523126,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
     "RANK:SOLUSDT:NEW": 1797135515,
     "RANK:WLDUSDT:NEW": 1797500766,
@@ -1479,7 +1479,13 @@
         "저점 이탈"
       ],
       "bar": 1797517800000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 0.9283819628647327,
+          "high": 1.7241379310344973,
+          "low": -0.3978779840848712
+        }
+      },
       "alerted_at": 1797517848
     },
     {
@@ -1514,39 +1520,39 @@
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 29.115
+      "change": 27.828
     },
     {
       "symbol": "INITUSDT",
-      "change": 23.481
+      "change": 24.833
     },
     {
       "symbol": "WLDUSDT",
-      "change": 16.267
+      "change": 17.935
     },
     {
       "symbol": "ENAUSDT",
-      "change": 15.851
+      "change": 14.384
     },
     {
       "symbol": "FETUSDT",
-      "change": 10.52
+      "change": 9.53
     },
     {
       "symbol": "FFUSDT",
-      "change": 10.133
+      "change": 9.346
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 9.138
     },
     {
       "symbol": "LINKUSDT",
-      "change": 8.545
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 8.109
+      "change": 8.057
     },
     {
       "symbol": "ETHUSDT",
-      "change": 7.975
+      "change": 7.719
     }
   ],
   "current_day": 20804,
