@@ -150,7 +150,8 @@
     "RANK:ETHUSDT:NEW": 1797528067,
     "BARDUSDT:DOWN": 1797517848,
     "RANK:FILUSDT:NEW": 1797528067,
-    "RANK:MOVRUSDT:NEW": 1797534064
+    "RANK:MOVRUSDT:NEW": 1797534064,
+    "NOTUSDT:DOWN": 1797550239
   },
   "signals": [
     {
@@ -1527,49 +1528,72 @@
         }
       },
       "alerted_at": 1797520703
+    },
+    {
+      "symbol": "NOTUSDT",
+      "price": 0.000311,
+      "score": 91.1,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -2.507836990595602,
+      "m60": -4.307692307692301,
+      "vr": 2.457364573627042,
+      "oi": null,
+      "funding": null,
+      "buy": 0.3013126654729455,
+      "expansion": 1.5848899221545623,
+      "rsi": 32.6467774662631,
+      "atr": 2.3668608101473914,
+      "tags": [
+        "저점 이탈",
+        "변동성 확장"
+      ],
+      "bar": 1797550200000,
+      "results": {},
+      "alerted_at": 1797550239
     }
   ],
   "daily": 20804,
   "current": [
     {
       "symbol": "NOTUSDT",
-      "change": 41.333
-    },
-    {
-      "symbol": "EGLDUSDT",
-      "change": 32.643
+      "change": 37.778
     },
     {
       "symbol": "INITUSDT",
-      "change": 31.827
+      "change": 34.598
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "change": 31.131
     },
     {
       "symbol": "WLDUSDT",
-      "change": 16.997
+      "change": 16.006
     },
     {
       "symbol": "ENAUSDT",
-      "change": 16.243
+      "change": 14.384
     },
     {
       "symbol": "MONUSDT",
-      "change": 13.328
-    },
-    {
-      "symbol": "FETUSDT",
-      "change": 11.881
+      "change": 12.563
     },
     {
       "symbol": "FFUSDT",
-      "change": 11.24
+      "change": 11.485
+    },
+    {
+      "symbol": "FETUSDT",
+      "change": 10.644
     },
     {
       "symbol": "FILUSDT",
-      "change": 11.206
+      "change": 9.743
     },
     {
       "symbol": "LINKUSDT",
-      "change": 9.235
+      "change": 7.741
     }
   ],
   "current_day": 20804,
