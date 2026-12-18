@@ -119,7 +119,7 @@
     "EULUSDT:UP": 1797207397,
     "RANK:KAIAUSDT:NEW": 1797214190,
     "RANK:UNIUSDT:RANK_UP": 1797234256,
-    "RANK:LINKUSDT:NEW": 1797580784,
+    "RANK:LINKUSDT:NEW": 1797591593,
     "RANK:STRKUSDT:RANK_UP": 1797561886,
     "TRUMPUSDT:UP": 1797242953,
     "RANK:MIRAUSDT:NEW": 1797257567,
@@ -1705,44 +1705,44 @@
   "daily": 20805,
   "current": [
     {
-      "symbol": "INITUSDT",
-      "change": 8.604
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 5.303
-    },
-    {
       "symbol": "EDENUSDT",
-      "change": 4.94
+      "change": 17.565
     },
     {
-      "symbol": "EGLDUSDT",
-      "change": 4.444
+      "symbol": "INITUSDT",
+      "change": 10.054
     },
     {
       "symbol": "MMTUSDT",
-      "change": 3.252
+      "change": 4.287
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 2.967
+      "change": 3.6
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "change": 3.597
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 3.234
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 1.857
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 1.472
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": 1.421
+      "change": 2.053
     },
     {
       "symbol": "FLOKIUSDT",
-      "change": 0.981
+      "change": 1.962
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": 1.796
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 1.643
     }
   ],
   "current_day": 20805,
