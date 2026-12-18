@@ -76,7 +76,7 @@
     "ENAUSDT:UP": 1797049031,
     "RANK:FFUSDT:NEW": 1797611764,
     "RANK:EDENUSDT:NEW": 1797558674,
-    "RANK:INITUSDT:RANK_UP": 1797622151,
+    "RANK:INITUSDT:RANK_UP": 1797629642,
     "RANK:ALLOUSDT:NEW": 1797089054,
     "RANK:FETUSDT:NEW": 1797520703,
     "RANK:SHELLUSDT:NEW": 1797242953,
@@ -89,7 +89,6 @@
     "RANK:PREDICTUSDT:NEW": 1797043051,
     "RANK:BARDUSDT:NEW": 1797165987,
     "RANK:ZKCUSDT:NEW": 1797066071,
-    "SPCXBUSDT:UP": 1797023167,
     "RANK:ZECUSDT:RANK_UP": 1797049031,
     "RANK:EDENUSDT:RANK_UP": 1797161911,
     "RANK:SUIUSDT:NEW": 1797622151,
@@ -140,7 +139,7 @@
     "RANK:EGLDUSDT:NEW": 1797616836,
     "RANK:ETHUSDT:NEW": 1797609290,
     "BARDUSDT:DOWN": 1797517848,
-    "RANK:FILUSDT:NEW": 1797528067,
+    "RANK:FILUSDT:NEW": 1797629642,
     "RANK:MOVRUSDT:NEW": 1797534064,
     "NOTUSDT:DOWN": 1797550239,
     "ARBUSDT:DOWN": 1797551927,
@@ -1822,43 +1821,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 32.686
+      "change": 31.966
     },
     {
       "symbol": "LISTAUSDT",
-      "change": 27.664
+      "change": 29.494
     },
     {
       "symbol": "MMTUSDT",
-      "change": 16.26
+      "change": 16.63
     },
     {
       "symbol": "FFUSDT",
-      "change": 12.679
+      "change": 14.62
     },
     {
       "symbol": "MONUSDT",
-      "change": 9.966
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 8.663
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 6.98
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 6.941
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": 6.05
+      "change": 10.443
     },
     {
       "symbol": "INITUSDT",
-      "change": 6.021
+      "change": 8.168
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 7.726
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 7.634
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 7.632
+    },
+    {
+      "symbol": "FILUSDT",
+      "change": 6.23
     }
   ],
   "current_day": 20805,
