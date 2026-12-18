@@ -43,7 +43,7 @@
     }
   ],
   "cooldown": {
-    "RANK:ENAUSDT:NEW": 1797564430,
+    "RANK:ENAUSDT:NEW": 1797570983,
     "RANK:PORTALUSDT:NEW": 1796970191,
     "RANK:TRXUSDT:NEW": 1797281606,
     "RANK:BTCUSDT:NEW": 1797084522,
@@ -62,8 +62,7 @@
     "RANK:PEPEUSDT:NEW": 1797508443,
     "RANK:MMTUSDT:NEW": 1797561886,
     "RANK:XPLUSDT:NEW": 1797393471,
-    "RANK:ALGOUSDT:RANK_UP": 1796964083,
-    "RANK:ALGOUSDT:NEW": 1797334708,
+    "RANK:ALGOUSDT:NEW": 1797570983,
     "RANK:HYPEUSDT:NEW": 1797398748,
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:INJUSDT:NEW": 1797385741,
@@ -72,13 +71,12 @@
     "RANK:SOLUSDT:NEW": 1797135515,
     "RANK:WLDUSDT:NEW": 1797500766,
     "RANK:QNTUSDT:NEW": 1797368079,
-    "RANK:INITUSDT:NEW": 1797301470,
+    "RANK:INITUSDT:NEW": 1797570983,
     "RANK:ENAUSDT:RANK_UP": 1797558674,
     "RANK:HEIUSDT:NEW": 1797066071,
     "ENAUSDT:UP": 1797049031,
     "RANK:FFUSDT:NEW": 1797506030,
     "RANK:EDENUSDT:NEW": 1797558674,
-    "RANK:XLMUSDT:NEW": 1796964083,
     "RANK:INITUSDT:RANK_UP": 1797150915,
     "RANK:ALLOUSDT:NEW": 1797089054,
     "RANK:FETUSDT:NEW": 1797520703,
@@ -1674,44 +1672,44 @@
   "daily": 20805,
   "current": [
     {
-      "symbol": "STRKUSDT",
-      "change": 3.262
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": 3.115
-    },
-    {
       "symbol": "EDENUSDT",
-      "change": 2.428
+      "change": 5.107
     },
     {
-      "symbol": "FETUSDT",
-      "change": 2.357
+      "symbol": "STRKUSDT",
+      "change": 5.102
     },
     {
-      "symbol": "FFUSDT",
-      "change": 2.249
+      "symbol": "INITUSDT",
+      "change": 3.007
     },
     {
       "symbol": "MONUSDT",
-      "change": 1.993
+      "change": 2.582
     },
     {
-      "symbol": "ARBUSDT",
-      "change": 1.918
+      "symbol": "WLDUSDT",
+      "change": 1.806
+    },
+    {
+      "symbol": "FETUSDT",
+      "change": 1.796
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 1.859
+      "change": 1.384
     },
     {
-      "symbol": "SUIUSDT",
-      "change": 1.056
+      "symbol": "ALGOUSDT",
+      "change": 1.369
     },
     {
-      "symbol": "LINKUSDT",
-      "change": 1.032
+      "symbol": "ARBUSDT",
+      "change": 1.342
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 1.123
     }
   ],
   "current_day": 20805,
