@@ -139,7 +139,7 @@
     "RANK:HBARUSDT:NEW": 1797398748,
     "RANK:FFUSDT:RANK_UP": 1797561886,
     "RANK:WLDUSDT:RANK_UP": 1797515060,
-    "RANK:EGLDUSDT:NEW": 1797576827,
+    "RANK:EGLDUSDT:NEW": 1797616836,
     "RANK:ETHUSDT:NEW": 1797609290,
     "BARDUSDT:DOWN": 1797517848,
     "RANK:FILUSDT:NEW": 1797528067,
@@ -150,7 +150,7 @@
     "LINKUSDT:DOWN": 1797551927,
     "RANK:ARBUSDT:RANK_UP": 1797573479,
     "RANK:PUMPUSDT:RANK_UP": 1797580784,
-    "RANK:PROMUSDT:NEW": 1797586191,
+    "RANK:PROMUSDT:NEW": 1797616836,
     "PROMUSDT:UP": 1797586191,
     "RANK:MMTUSDT:RANK_UP": 1797589053,
     "RANK:FLOKIUSDT:NEW": 1797600604,
@@ -1769,51 +1769,57 @@
         "변동성 확장"
       ],
       "bar": 1797611400000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 2.521566025215649,
+          "high": 4.379562043795615,
+          "low": -3.583278035832771
+        }
+      },
       "alerted_at": 1797611764
     }
   ],
   "daily": 20805,
   "current": [
     {
-      "symbol": "LISTAUSDT",
-      "change": 39.29
+      "symbol": "EDENUSDT",
+      "change": 43.068
     },
     {
-      "symbol": "EDENUSDT",
-      "change": 37.508
+      "symbol": "LISTAUSDT",
+      "change": 31.539
     },
     {
       "symbol": "MMTUSDT",
-      "change": 13.008
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 12.645
+      "change": 20.103
     },
     {
       "symbol": "FFUSDT",
-      "change": 12.393
+      "change": 12.128
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 11.034
     },
     {
       "symbol": "MONUSDT",
-      "change": 9.377
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 6.647
+      "change": 9.878
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 5.419
+      "change": 7.714
     },
     {
-      "symbol": "NEARUSDT",
-      "change": 3.851
+      "symbol": "STRKUSDT",
+      "change": 6.156
     },
     {
-      "symbol": "UNIUSDT",
-      "change": 3.766
+      "symbol": "EGLDUSDT",
+      "change": 5.501
+    },
+    {
+      "symbol": "PROMUSDT",
+      "change": 4.863
     }
   ],
   "current_day": 20805,
