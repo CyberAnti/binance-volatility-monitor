@@ -1812,6 +1812,11 @@
           "return": 0.12925463162429818,
           "high": 0.6893580353295903,
           "low": -0.9047824213700983
+        },
+        "4": {
+          "return": 0.8186126669539107,
+          "high": 2.6712623869022067,
+          "low": -0.9047824213700983
         }
       },
       "alerted_at": 1797619515
@@ -1845,43 +1850,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 29.99
+      "change": 31.162
     },
     {
       "symbol": "LISTAUSDT",
-      "change": 25.834
+      "change": 25.619
     },
     {
       "symbol": "FFUSDT",
-      "change": 16.935
+      "change": 17.266
     },
     {
       "symbol": "MMTUSDT",
-      "change": 12.86
+      "change": 12.786
     },
     {
       "symbol": "MONUSDT",
-      "change": 10.656
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 10.043
+      "change": 12.712
     },
     {
       "symbol": "INITUSDT",
-      "change": 9.954
+      "change": 11.744
     },
     {
-      "symbol": "FILUSDT",
-      "change": 9.935
+      "symbol": "UNIUSDT",
+      "change": 11.147
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 9.217
+      "change": 9.573
     },
     {
       "symbol": "STRKUSDT",
-      "change": 8.168
+      "change": 8.364
+    },
+    {
+      "symbol": "FILUSDT",
+      "change": 8.221
     }
   ],
   "current_day": 20805,
