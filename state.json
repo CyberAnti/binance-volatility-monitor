@@ -62,7 +62,7 @@
     "RANK:MMTUSDT:NEW": 1797586191,
     "RANK:XPLUSDT:NEW": 1797393471,
     "RANK:ALGOUSDT:NEW": 1797580784,
-    "RANK:HYPEUSDT:NEW": 1797593882,
+    "RANK:HYPEUSDT:NEW": 1797611764,
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797596486,
@@ -74,7 +74,7 @@
     "RANK:ENAUSDT:RANK_UP": 1797558674,
     "RANK:HEIUSDT:NEW": 1797066071,
     "ENAUSDT:UP": 1797049031,
-    "RANK:FFUSDT:NEW": 1797506030,
+    "RANK:FFUSDT:NEW": 1797611764,
     "RANK:EDENUSDT:NEW": 1797558674,
     "RANK:INITUSDT:RANK_UP": 1797583714,
     "RANK:ALLOUSDT:NEW": 1797089054,
@@ -156,7 +156,8 @@
     "RANK:FLOKIUSDT:NEW": 1797600604,
     "RANK:HYPEUSDT:RANK_UP": 1797596486,
     "RANK:LISTAUSDT:NEW": 1797600604,
-    "FFUSDT:UP": 1797609290
+    "FFUSDT:UP": 1797609290,
+    "MMTUSDT:UP": 1797611764
   },
   "signals": [
     {
@@ -1741,49 +1742,72 @@
       "bar": 1797608700000,
       "results": {},
       "alerted_at": 1797609290
+    },
+    {
+      "symbol": "MMTUSDT",
+      "price": 0.1507,
+      "score": 89.5,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 2.031144211239,
+      "m60": 5.75438596491229,
+      "vr": 2.949301313972377,
+      "oi": null,
+      "funding": null,
+      "buy": 0.47537461735371234,
+      "expansion": 1.5033219789607175,
+      "rsi": 70.51847999107187,
+      "atr": 2.0206429742428327,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1797611400000,
+      "results": {},
+      "alerted_at": 1797611764
     }
   ],
   "daily": 20805,
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 47.605
+      "change": 51.674
     },
     {
       "symbol": "LISTAUSDT",
-      "change": 37.029
+      "change": 43.918
     },
     {
-      "symbol": "INITUSDT",
-      "change": 8.156
-    },
-    {
-      "symbol": "EGLDUSDT",
-      "change": 6.602
+      "symbol": "FFUSDT",
+      "change": 13.561
     },
     {
       "symbol": "MMTUSDT",
-      "change": 6.504
+      "change": 11.086
     },
     {
       "symbol": "MONUSDT",
-      "change": 4.638
+      "change": 8.261
     },
     {
-      "symbol": "LINKUSDT",
-      "change": 3.7
+      "symbol": "INITUSDT",
+      "change": 7.45
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 3.639
+      "change": 4.786
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change": 4.744
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": 4.049
     },
     {
       "symbol": "UNIUSDT",
-      "change": 3.264
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 3.006
+      "change": 4.017
     }
   ],
   "current_day": 20805,
