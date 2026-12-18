@@ -89,7 +89,6 @@
     "RANK:PREDICTUSDT:NEW": 1797043051,
     "RANK:BARDUSDT:NEW": 1797165987,
     "RANK:ZKCUSDT:NEW": 1797066071,
-    "APEUSDT:UP": 1797013425,
     "RANK:GIGGLEUSDT:NEW": 1797019151,
     "SPCXBUSDT:UP": 1797023167,
     "RANK:ZECUSDT:RANK_UP": 1797049031,
@@ -157,7 +156,8 @@
     "RANK:HYPEUSDT:RANK_UP": 1797596486,
     "RANK:LISTAUSDT:NEW": 1797600604,
     "FFUSDT:UP": 1797609290,
-    "MMTUSDT:UP": 1797611764
+    "MMTUSDT:UP": 1797611764,
+    "WLDUSDT:UP": 1797619515
   },
   "signals": [
     {
@@ -1777,49 +1777,73 @@
         }
       },
       "alerted_at": 1797611764
+    },
+    {
+      "symbol": "WLDUSDT",
+      "price": 0.2321,
+      "score": 90.7,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 1.8876207199297612,
+      "m60": 2.7900797165633318,
+      "vr": 14.331267151664314,
+      "oi": null,
+      "funding": null,
+      "buy": 0.6926588930812104,
+      "expansion": 1.6469439052798285,
+      "rsi": 73.76502098761293,
+      "atr": 1.0045864867419474,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1797619500000,
+      "results": {},
+      "alerted_at": 1797619515
     }
   ],
   "daily": 20805,
   "current": [
     {
-      "symbol": "EDENUSDT",
-      "change": 43.068
+      "symbol": "LISTAUSDT",
+      "change": 36.921
     },
     {
-      "symbol": "LISTAUSDT",
-      "change": 31.539
+      "symbol": "EDENUSDT",
+      "change": 35.666
     },
     {
       "symbol": "MMTUSDT",
-      "change": 20.103
+      "change": 32.594
     },
     {
       "symbol": "FFUSDT",
-      "change": 12.128
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 11.034
+      "change": 12.326
     },
     {
       "symbol": "MONUSDT",
-      "change": 9.878
+      "change": 8.449
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 7.714
+      "change": 8.228
     },
     {
       "symbol": "STRKUSDT",
-      "change": 6.156
+      "change": 7.922
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 5.501
+      "change": 6.179
     },
     {
       "symbol": "PROMUSDT",
-      "change": 4.863
+      "change": 5.979
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 5.581
     }
   ],
   "current_day": 20805,
