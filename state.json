@@ -65,7 +65,7 @@
     "RANK:HYPEUSDT:NEW": 1797611764,
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:INJUSDT:NEW": 1797385741,
-    "RANK:STRKUSDT:NEW": 1797596486,
+    "RANK:STRKUSDT:NEW": 1797614399,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
     "RANK:SOLUSDT:NEW": 1797135515,
     "RANK:WLDUSDT:NEW": 1797583714,
@@ -106,7 +106,7 @@
     "RANK:CITYUSDT:NEW": 1797113831,
     "RANK:TNSRUSDT:NEW": 1797128904,
     "RANK:LINKUSDT:RANK_UP": 1797128904,
-    "RANK:NEARUSDT:NEW": 1797606956,
+    "RANK:NEARUSDT:NEW": 1797614399,
     "RANK:AVAXUSDT:NEW": 1797385741,
     "RANK:AVAXUSDT:RANK_UP": 1797135515,
     "RANK:ETCUSDT:NEW": 1797156565,
@@ -1740,7 +1740,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1797608700000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -1.1498658489842772,
+          "high": 4.197010348792651,
+          "low": -2.7596780375622743
+        }
+      },
       "alerted_at": 1797609290
     },
     {
@@ -1770,44 +1776,44 @@
   "daily": 20805,
   "current": [
     {
-      "symbol": "EDENUSDT",
-      "change": 51.674
-    },
-    {
       "symbol": "LISTAUSDT",
-      "change": 43.918
+      "change": 39.29
     },
     {
-      "symbol": "FFUSDT",
-      "change": 13.561
+      "symbol": "EDENUSDT",
+      "change": 37.508
     },
     {
       "symbol": "MMTUSDT",
-      "change": 11.086
-    },
-    {
-      "symbol": "MONUSDT",
-      "change": 8.261
+      "change": 13.008
     },
     {
       "symbol": "INITUSDT",
-      "change": 7.45
+      "change": 12.645
+    },
+    {
+      "symbol": "FFUSDT",
+      "change": 12.393
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 9.377
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 6.647
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 4.786
+      "change": 5.419
     },
     {
-      "symbol": "HYPEUSDT",
-      "change": 4.744
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 4.049
+      "symbol": "NEARUSDT",
+      "change": 3.851
     },
     {
       "symbol": "UNIUSDT",
-      "change": 4.017
+      "change": 3.766
     }
   ],
   "current_day": 20805,
