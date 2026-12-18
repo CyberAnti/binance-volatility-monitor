@@ -65,7 +65,7 @@
     "RANK:HYPEUSDT:NEW": 1797593882,
     "RANK:DOGEUSDT:NEW": 1797150915,
     "RANK:INJUSDT:NEW": 1797385741,
-    "RANK:STRKUSDT:NEW": 1797558674,
+    "RANK:STRKUSDT:NEW": 1797596486,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
     "RANK:SOLUSDT:NEW": 1797135515,
     "RANK:WLDUSDT:NEW": 1797583714,
@@ -107,7 +107,7 @@
     "RANK:CITYUSDT:NEW": 1797113831,
     "RANK:TNSRUSDT:NEW": 1797128904,
     "RANK:LINKUSDT:RANK_UP": 1797128904,
-    "RANK:NEARUSDT:NEW": 1797580784,
+    "RANK:NEARUSDT:NEW": 1797596486,
     "RANK:AVAXUSDT:NEW": 1797385741,
     "RANK:AVAXUSDT:RANK_UP": 1797135515,
     "RANK:ETCUSDT:NEW": 1797156565,
@@ -154,7 +154,8 @@
     "RANK:PROMUSDT:NEW": 1797586191,
     "PROMUSDT:UP": 1797586191,
     "RANK:MMTUSDT:RANK_UP": 1797589053,
-    "RANK:FLOKIUSDT:NEW": 1797589053
+    "RANK:FLOKIUSDT:NEW": 1797589053,
+    "RANK:HYPEUSDT:RANK_UP": 1797596486
   },
   "signals": [
     {
@@ -1706,43 +1707,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 16.879
+      "change": 15.037
     },
     {
       "symbol": "INITUSDT",
-      "change": 4.398
-    },
-    {
-      "symbol": "EGLDUSDT",
-      "change": 3.555
-    },
-    {
-      "symbol": "MMTUSDT",
-      "change": 3.326
+      "change": 4.456
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 3.125
+      "change": 3.995
     },
     {
-      "symbol": "FLOKIUSDT",
-      "change": 2.878
+      "symbol": "MMTUSDT",
+      "change": 3.917
     },
     {
-      "symbol": "MONUSDT",
-      "change": 1.931
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 1.857
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 1.662
+      "symbol": "EGLDUSDT",
+      "change": 3.386
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 1.629
+      "change": 2.683
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 2.257
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "change": 1.955
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 1.479
+    },
+    {
+      "symbol": "NEARUSDT",
+      "change": 1.433
     }
   ],
   "current_day": 20805,
