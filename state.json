@@ -86,11 +86,8 @@
     "RANK:EDENUSDT:RANK_UP": 1797699358,
     "RANK:SUIUSDT:NEW": 1797681838,
     "ATUSDT:UP": 1797328718,
-    "RANK:GIGGLEUSDT:RANK_UP": 1797097527,
     "RANK:PORTOUSDT:NEW": 1797150915,
     "RANK:DYMUSDT:NEW": 1797128904,
-    "RANK:HEIUSDT:RANK_UP": 1797097527,
-    "GIGGLEUSDT:UP": 1797097527,
     "INITUSDT:UP": 1797699358,
     "RANK:CITYUSDT:NEW": 1797113831,
     "RANK:TNSRUSDT:NEW": 1797128904,
@@ -1982,7 +1979,13 @@
         "변동성 확장"
       ],
       "bar": 1797698700000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -27.106049592116953,
+          "high": 1.0876881242764647,
+          "low": -30.35026788358507
+        }
+      },
       "alerted_at": 1797699358
     }
   ],
@@ -1990,11 +1993,11 @@
   "current": [
     {
       "symbol": "MMTUSDT",
-      "change": 19.423
+      "change": 19.16
     },
     {
       "symbol": "WLDUSDT",
-      "change": 11.196
+      "change": 10.6
     },
     {
       "symbol": "TAOUSDT",
@@ -2002,31 +2005,31 @@
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 4.627
+      "change": 4.845
     },
     {
       "symbol": "ENAUSDT",
-      "change": 4.229
+      "change": 3.897
     },
     {
       "symbol": "DOGEUSDT",
       "change": 3.4
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 3.083
+      "symbol": "STRKUSDT",
+      "change": 3.318
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 3.03
+      "change": 3.283
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 2.889
+      "symbol": "SOLUSDT",
+      "change": 3.239
     },
     {
       "symbol": "LTCUSDT",
-      "change": 2.751
+      "change": 3.133
     }
   ],
   "current_day": 20806,
