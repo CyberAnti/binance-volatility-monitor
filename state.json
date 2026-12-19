@@ -77,7 +77,7 @@
     "RANK:EDENUSDT:NEW": 1797558674,
     "RANK:INITUSDT:RANK_UP": 1797650534,
     "RANK:ALLOUSDT:NEW": 1797089054,
-    "RANK:FETUSDT:NEW": 1797520703,
+    "RANK:FETUSDT:NEW": 1797658457,
     "RANK:SHELLUSDT:NEW": 1797242953,
     "RANK:LTCUSDT:NEW": 1797385741,
     "EDENUSDT:DOWN": 1797328718,
@@ -100,7 +100,7 @@
     "RANK:CITYUSDT:NEW": 1797113831,
     "RANK:TNSRUSDT:NEW": 1797128904,
     "RANK:LINKUSDT:RANK_UP": 1797128904,
-    "RANK:NEARUSDT:NEW": 1797648110,
+    "RANK:NEARUSDT:NEW": 1797658457,
     "RANK:AVAXUSDT:NEW": 1797385741,
     "RANK:AVAXUSDT:RANK_UP": 1797135515,
     "RANK:ETCUSDT:NEW": 1797156565,
@@ -160,7 +160,9 @@
     "RANK:ETHUSDT:RANK_UP": 1797645094,
     "RANK:BCHUSDT:NEW": 1797645094,
     "RANK:BCHUSDT:RANK_UP": 1797650534,
-    "RANK:XPLUSDT:RANK_UP": 1797656031
+    "RANK:XPLUSDT:RANK_UP": 1797656031,
+    "RANK:VIRTUALUSDT:NEW": 1797658457,
+    "RANK:MARSCOINUSDT:RANK_UP": 1797658457
   },
   "signals": [
     {
@@ -1954,44 +1956,44 @@
   "daily": 20806,
   "current": [
     {
-      "symbol": "MMTUSDT",
-      "change": 11.024
+      "symbol": "INITUSDT",
+      "change": 17.367
     },
     {
       "symbol": "WLDUSDT",
-      "change": 8.685
+      "change": 11.75
     },
     {
-      "symbol": "INITUSDT",
-      "change": 7.18
+      "symbol": "MMTUSDT",
+      "change": 9.843
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 4.517
-    },
-    {
-      "symbol": "BCHUSDT",
-      "change": 4.139
-    },
-    {
-      "symbol": "XPLUSDT",
-      "change": 3.994
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 3.895
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "change": 3.788
+      "symbol": "VIRTUALUSDT",
+      "change": 5.866
     },
     {
       "symbol": "MARSCOINUSDT",
-      "change": 3.676
+      "change": 5.392
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 3.521
+      "symbol": "TAOUSDT",
+      "change": 5.234
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 4.866
+    },
+    {
+      "symbol": "FETUSDT",
+      "change": 4.713
+    },
+    {
+      "symbol": "NEARUSDT",
+      "change": 4.372
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 4.293
     }
   ],
   "current_day": 20806,
