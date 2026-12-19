@@ -62,11 +62,11 @@
     "RANK:XPLUSDT:NEW": 1797660483,
     "RANK:ALGOUSDT:NEW": 1797580784,
     "RANK:HYPEUSDT:NEW": 1797611764,
-    "RANK:DOGEUSDT:NEW": 1797676246,
+    "RANK:DOGEUSDT:NEW": 1797686810,
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797678089,
-    "RANK:PEPEUSDT:RANK_UP": 1797179779,
-    "RANK:SOLUSDT:NEW": 1797681838,
+    "RANK:PEPEUSDT:RANK_UP": 1797686810,
+    "RANK:SOLUSDT:NEW": 1797686810,
     "RANK:WLDUSDT:NEW": 1797645094,
     "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797648110,
@@ -1959,43 +1959,43 @@
   "current": [
     {
       "symbol": "MMTUSDT",
-      "change": 37.205
+      "change": 37.139
     },
     {
       "symbol": "INITUSDT",
-      "change": 16.34
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 10.043
+      "change": 19.392
     },
     {
       "symbol": "WLDUSDT",
-      "change": 9.706
+      "change": 9.919
     },
     {
-      "symbol": "FFUSDT",
-      "change": 8.065
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 6.682
-    },
-    {
-      "symbol": "EDENUSDT",
-      "change": 5.328
+      "symbol": "TAOUSDT",
+      "change": 9.677
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 5.303
+      "change": 6.061
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 5.824
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 4.589
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 4.227
     },
     {
       "symbol": "FETUSDT",
-      "change": 5.287
+      "change": 4.023
     },
     {
       "symbol": "SUIUSDT",
-      "change": 4.385
+      "change": 4.012
     }
   ],
   "current_day": 20806,
