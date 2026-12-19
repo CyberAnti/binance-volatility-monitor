@@ -43,7 +43,7 @@
     }
   ],
   "cooldown": {
-    "RANK:ENAUSDT:NEW": 1797570983,
+    "RANK:ENAUSDT:NEW": 1797695256,
     "RANK:TRXUSDT:NEW": 1797281606,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797689013,
@@ -72,10 +72,9 @@
     "RANK:ENAUSDT:RANK_UP": 1797558674,
     "ENAUSDT:UP": 1797631699,
     "RANK:FFUSDT:NEW": 1797689013,
-    "RANK:EDENUSDT:NEW": 1797664085,
+    "RANK:EDENUSDT:NEW": 1797695256,
     "RANK:INITUSDT:RANK_UP": 1797650534,
-    "RANK:ALLOUSDT:NEW": 1797089054,
-    "RANK:FETUSDT:NEW": 1797684404,
+    "RANK:FETUSDT:NEW": 1797695256,
     "RANK:SHELLUSDT:NEW": 1797242953,
     "RANK:LTCUSDT:NEW": 1797676246,
     "EDENUSDT:DOWN": 1797328718,
@@ -1776,6 +1775,11 @@
           "return": -1.2648524338827016,
           "high": 4.197010348792651,
           "low": -3.6412418551169057
+        },
+        "24": {
+          "return": 3.7945573016481493,
+          "high": 10.770410118819473,
+          "low": -10.61709467228823
         }
       },
       "alerted_at": 1797609290
@@ -1958,43 +1962,43 @@
   "current": [
     {
       "symbol": "MMTUSDT",
-      "change": 24.409
+      "change": 29.659
     },
     {
       "symbol": "INITUSDT",
-      "change": 19.117
+      "change": 19.618
     },
     {
       "symbol": "WLDUSDT",
-      "change": 9.706
+      "change": 11.154
     },
     {
       "symbol": "TAOUSDT",
-      "change": 9.008
+      "change": 10.53
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 4.833
+      "symbol": "ENAUSDT",
+      "change": 6.385
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 4.798
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 4.695
-    },
-    {
-      "symbol": "FFUSDT",
-      "change": 4.601
+      "symbol": "FETUSDT",
+      "change": 5.402
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 4.547
+      "change": 4.985
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 3.971
+      "symbol": "EDENUSDT",
+      "change": 4.95
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 4.545
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 4.504
     }
   ],
   "current_day": 20806,
