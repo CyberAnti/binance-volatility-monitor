@@ -45,7 +45,6 @@
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1797570983,
     "RANK:TRXUSDT:NEW": 1797281606,
-    "RANK:BTCUSDT:NEW": 1797084522,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797689013,
     "RANK:ARBUSDT:NEW": 1797564430,
@@ -1959,43 +1958,43 @@
   "current": [
     {
       "symbol": "MMTUSDT",
-      "change": 33.268
+      "change": 41.732
     },
     {
       "symbol": "INITUSDT",
-      "change": 18.624
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 9.434
+      "change": 19.874
     },
     {
       "symbol": "WLDUSDT",
-      "change": 9.068
+      "change": 9.706
     },
     {
-      "symbol": "FFUSDT",
-      "change": 8.841
+      "symbol": "TAOUSDT",
+      "change": 8.947
     },
     {
       "symbol": "PEPEUSDT",
       "change": 5.556
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 4.673
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 4.627
+      "symbol": "FFUSDT",
+      "change": 5.055
     },
     {
       "symbol": "SOLUSDT",
-      "change": 4.59
+      "change": 4.486
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 4.299
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 4.041
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 4.547
+      "change": 4.026
     }
   ],
   "current_day": 20806,
