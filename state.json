@@ -59,14 +59,14 @@
     "RANK:TRUMPUSDT:NEW": 1797645094,
     "RANK:PEPEUSDT:NEW": 1797508443,
     "RANK:MMTUSDT:NEW": 1797645094,
-    "RANK:XPLUSDT:NEW": 1797653641,
+    "RANK:XPLUSDT:NEW": 1797660483,
     "RANK:ALGOUSDT:NEW": 1797580784,
     "RANK:HYPEUSDT:NEW": 1797611764,
-    "RANK:DOGEUSDT:NEW": 1797150915,
+    "RANK:DOGEUSDT:NEW": 1797660483,
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797656031,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
-    "RANK:SOLUSDT:NEW": 1797650534,
+    "RANK:SOLUSDT:NEW": 1797660483,
     "RANK:WLDUSDT:NEW": 1797645094,
     "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797648110,
@@ -88,8 +88,7 @@
     "RANK:BARDUSDT:NEW": 1797165987,
     "RANK:ZKCUSDT:NEW": 1797066071,
     "RANK:EDENUSDT:RANK_UP": 1797161911,
-    "RANK:SUIUSDT:NEW": 1797645094,
-    "SHELLUSDT:UP": 1797054898,
+    "RANK:SUIUSDT:NEW": 1797660483,
     "ATUSDT:UP": 1797328718,
     "RANK:GIGGLEUSDT:RANK_UP": 1797097527,
     "RANK:PORTOUSDT:NEW": 1797150915,
@@ -1957,43 +1956,43 @@
   "current": [
     {
       "symbol": "INITUSDT",
-      "change": 17.367
+      "change": 18.576
     },
     {
       "symbol": "WLDUSDT",
-      "change": 11.75
+      "change": 12.133
     },
     {
       "symbol": "MMTUSDT",
-      "change": 9.843
-    },
-    {
-      "symbol": "VIRTUALUSDT",
-      "change": 5.866
-    },
-    {
-      "symbol": "MARSCOINUSDT",
-      "change": 5.392
+      "change": 7.283
     },
     {
       "symbol": "TAOUSDT",
-      "change": 5.234
+      "change": 4.869
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": 4.712
     },
     {
       "symbol": "BCHUSDT",
-      "change": 4.866
+      "change": 4.306
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 4.296
     },
     {
       "symbol": "FETUSDT",
-      "change": 4.713
+      "change": 4.138
     },
     {
-      "symbol": "NEARUSDT",
-      "change": 4.372
+      "symbol": "SUIUSDT",
+      "change": 3.978
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 4.293
+      "symbol": "DOGEUSDT",
+      "change": 3.963
     }
   ],
   "current_day": 20806,
