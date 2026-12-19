@@ -70,7 +70,7 @@
     "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797705368,
     "RANK:ENAUSDT:RANK_UP": 1797558674,
-    "ENAUSDT:UP": 1797631699,
+    "ENAUSDT:UP": 1797715748,
     "RANK:FFUSDT:NEW": 1797689013,
     "RANK:EDENUSDT:NEW": 1797705368,
     "RANK:INITUSDT:RANK_UP": 1797708208,
@@ -82,7 +82,7 @@
     "RANK:LTCUSDT:RANK_UP": 1797396204,
     "RANK:ADAUSDT:NEW": 1797511705,
     "RANK:ATUSDT:NEW": 1797385741,
-    "RANK:BARDUSDT:NEW": 1797165987,
+    "RANK:BARDUSDT:NEW": 1797715748,
     "RANK:EDENUSDT:RANK_UP": 1797699358,
     "RANK:SUIUSDT:NEW": 1797681838,
     "ATUSDT:UP": 1797328718,
@@ -1997,37 +1997,65 @@
         }
       },
       "alerted_at": 1797699358
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.1329,
+      "score": 95.5,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 2.3094688221709125,
+      "m60": 4.317111459968581,
+      "vr": 3.385125829117843,
+      "oi": null,
+      "funding": null,
+      "buy": 0.6336232116458105,
+      "expansion": 1.5543626685283882,
+      "rsi": 72.44121331108589,
+      "atr": 1.2828668022194294,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1797714900000,
+      "results": {},
+      "alerted_at": 1797715748
     }
   ],
   "daily": 20806,
   "current": [
     {
       "symbol": "INITUSDT",
-      "change": 20.2
+      "change": 19.299
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 10.813
+      "symbol": "BARDUSDT",
+      "change": 19.121
     },
     {
       "symbol": "MMTUSDT",
-      "change": 10.761
+      "change": 15.617
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 10.685
     },
     {
       "symbol": "ENAUSDT",
-      "change": 7.794
+      "change": 10.116
     },
     {
       "symbol": "TAOUSDT",
-      "change": 7.608
+      "change": 8.46
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 5.719
+      "change": 5.647
     },
     {
       "symbol": "LTCUSDT",
-      "change": 5.142
+      "change": 5.262
     },
     {
       "symbol": "PEPEUSDT",
@@ -2035,11 +2063,7 @@
     },
     {
       "symbol": "SOLUSDT",
-      "change": 3.672
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change": 3.4
+      "change": 4.227
     }
   ],
   "current_day": 20806,
