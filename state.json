@@ -1956,43 +1956,43 @@
   "current": [
     {
       "symbol": "INITUSDT",
-      "change": 17.593
+      "change": 17.645
     },
     {
       "symbol": "MMTUSDT",
-      "change": 14.108
+      "change": 16.273
     },
     {
       "symbol": "WLDUSDT",
-      "change": 12.175
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 7.243
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "change": 7.071
+      "change": 10.685
     },
     {
       "symbol": "EDENUSDT",
-      "change": 5.119
+      "change": 9.704
     },
     {
-      "symbol": "BCHUSDT",
-      "change": 5.089
+      "symbol": "TAOUSDT",
+      "change": 8.399
     },
     {
-      "symbol": "DOGEUSDT",
-      "change": 4.36
+      "symbol": "PEPEUSDT",
+      "change": 8.333
     },
     {
       "symbol": "SUIUSDT",
-      "change": 4.317
+      "change": 5.197
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 5.048
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 5.034
     },
     {
       "symbol": "SOLUSDT",
-      "change": 4.261
+      "change": 4.816
     }
   ],
   "current_day": 20806,
