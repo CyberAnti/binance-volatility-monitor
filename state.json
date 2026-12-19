@@ -57,14 +57,14 @@
     "RANK:UUSDT:NEW": 1797301470,
     "RANK:RWUSDUSDT:NEW": 1797214190,
     "RANK:TRUMPUSDT:NEW": 1797645094,
-    "RANK:PEPEUSDT:NEW": 1797508443,
+    "RANK:PEPEUSDT:NEW": 1797664085,
     "RANK:MMTUSDT:NEW": 1797645094,
     "RANK:XPLUSDT:NEW": 1797660483,
     "RANK:ALGOUSDT:NEW": 1797580784,
     "RANK:HYPEUSDT:NEW": 1797611764,
     "RANK:DOGEUSDT:NEW": 1797660483,
     "RANK:INJUSDT:NEW": 1797385741,
-    "RANK:STRKUSDT:NEW": 1797656031,
+    "RANK:STRKUSDT:NEW": 1797664085,
     "RANK:PEPEUSDT:RANK_UP": 1797179779,
     "RANK:SOLUSDT:NEW": 1797660483,
     "RANK:WLDUSDT:NEW": 1797645094,
@@ -74,7 +74,7 @@
     "RANK:HEIUSDT:NEW": 1797066071,
     "ENAUSDT:UP": 1797631699,
     "RANK:FFUSDT:NEW": 1797611764,
-    "RANK:EDENUSDT:NEW": 1797558674,
+    "RANK:EDENUSDT:NEW": 1797664085,
     "RANK:INITUSDT:RANK_UP": 1797650534,
     "RANK:ALLOUSDT:NEW": 1797089054,
     "RANK:FETUSDT:NEW": 1797658457,
@@ -1955,44 +1955,44 @@
   "daily": 20806,
   "current": [
     {
-      "symbol": "INITUSDT",
-      "change": 18.576
+      "symbol": "WLDUSDT",
+      "change": 13.112
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 12.133
+      "symbol": "INITUSDT",
+      "change": 11.344
+    },
+    {
+      "symbol": "EDENUSDT",
+      "change": 10.304
     },
     {
       "symbol": "MMTUSDT",
-      "change": 7.283
+      "change": 9.121
     },
     {
       "symbol": "TAOUSDT",
-      "change": 4.869
+      "change": 6.999
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 4.712
+      "symbol": "STRKUSDT",
+      "change": 5.779
     },
     {
-      "symbol": "BCHUSDT",
-      "change": 4.306
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change": 4.296
+      "symbol": "PEPEUSDT",
+      "change": 5.051
     },
     {
       "symbol": "FETUSDT",
-      "change": 4.138
+      "change": 4.713
     },
     {
-      "symbol": "SUIUSDT",
-      "change": 3.978
+      "symbol": "BCHUSDT",
+      "change": 4.698
     },
     {
-      "symbol": "DOGEUSDT",
-      "change": 3.963
+      "symbol": "XPLUSDT",
+      "change": 4.513
     }
   ],
   "current_day": 20806,
