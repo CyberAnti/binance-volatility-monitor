@@ -46,7 +46,7 @@
     "RANK:ENAUSDT:NEW": 1797570983,
     "RANK:TRXUSDT:NEW": 1797281606,
     "RANK:BTCUSDT:NEW": 1797084522,
-    "RANK:MARSCOINUSDT:NEW": 1797656031,
+    "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797648110,
     "RANK:ARBUSDT:NEW": 1797564430,
     "RANK:MONUSDT:NEW": 1797653641,
@@ -1958,44 +1958,44 @@
   "daily": 20806,
   "current": [
     {
-      "symbol": "INITUSDT",
-      "change": 15.88
+      "symbol": "MMTUSDT",
+      "change": 16.995
     },
     {
-      "symbol": "MMTUSDT",
-      "change": 10.696
+      "symbol": "INITUSDT",
+      "change": 12.665
     },
     {
       "symbol": "WLDUSDT",
-      "change": 10.6
+      "change": 10.856
     },
     {
       "symbol": "TAOUSDT",
-      "change": 9.008
+      "change": 9.738
     },
     {
       "symbol": "EDENUSDT",
-      "change": 8.358
+      "change": 7.47
     },
     {
       "symbol": "FETUSDT",
-      "change": 5.632
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": 5.383
+      "change": 5.862
     },
     {
       "symbol": "PEPEUSDT",
       "change": 5.303
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 4.876
+      "symbol": "SUIUSDT",
+      "change": 5.18
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "change": 5.147
     },
     {
       "symbol": "BCHUSDT",
-      "change": 4.866
+      "change": 4.922
     }
   ],
   "current_day": 20806,
