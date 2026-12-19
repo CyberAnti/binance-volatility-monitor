@@ -1997,44 +1997,44 @@
   "daily": 20806,
   "current": [
     {
-      "symbol": "MMTUSDT",
-      "change": 17.126
+      "symbol": "INITUSDT",
+      "change": 14.014
     },
     {
-      "symbol": "INITUSDT",
-      "change": 15.665
+      "symbol": "MMTUSDT",
+      "change": 11.024
     },
     {
       "symbol": "WLDUSDT",
-      "change": 10.643
+      "change": 10.898
     },
     {
       "symbol": "TAOUSDT",
-      "change": 8.338
+      "change": 8.034
     },
     {
       "symbol": "ENAUSDT",
-      "change": 6.219
+      "change": 5.721
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 5.683
+      "change": 4.845
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 5.051
+      "change": 4.798
     },
     {
       "symbol": "LTCUSDT",
-      "change": 4.688
+      "change": 4.473
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 3.922
+      "change": 3.776
     },
     {
       "symbol": "SOLUSDT",
-      "change": 3.897
+      "change": 3.638
     }
   ],
   "current_day": 20806,
