@@ -49,7 +49,7 @@
     "RANK:MARSCOINUSDT:NEW": 1797049031,
     "RANK:PUMPUSDT:NEW": 1797648110,
     "RANK:ARBUSDT:NEW": 1797564430,
-    "RANK:MONUSDT:NEW": 1797603667,
+    "RANK:MONUSDT:NEW": 1797653641,
     "RANK:UNIUSDT:NEW": 1797624608,
     "RANK:SPCXBUSDT:NEW": 1797600604,
     "RANK:TAOUSDT:NEW": 1797650534,
@@ -59,7 +59,7 @@
     "RANK:TRUMPUSDT:NEW": 1797645094,
     "RANK:PEPEUSDT:NEW": 1797508443,
     "RANK:MMTUSDT:NEW": 1797645094,
-    "RANK:XPLUSDT:NEW": 1797393471,
+    "RANK:XPLUSDT:NEW": 1797653641,
     "RANK:ALGOUSDT:NEW": 1797580784,
     "RANK:HYPEUSDT:NEW": 1797611764,
     "RANK:DOGEUSDT:NEW": 1797150915,
@@ -147,7 +147,7 @@
     "RANK:PUMPUSDT:RANK_UP": 1797650534,
     "RANK:PROMUSDT:NEW": 1797616836,
     "PROMUSDT:UP": 1797586191,
-    "RANK:MMTUSDT:RANK_UP": 1797589053,
+    "RANK:MMTUSDT:RANK_UP": 1797653641,
     "RANK:FLOKIUSDT:NEW": 1797600604,
     "RANK:HYPEUSDT:RANK_UP": 1797596486,
     "RANK:LISTAUSDT:NEW": 1797600604,
@@ -1944,44 +1944,44 @@
   "daily": 20806,
   "current": [
     {
-      "symbol": "INITUSDT",
-      "change": 6.319
-    },
-    {
       "symbol": "WLDUSDT",
-      "change": 5.321
+      "change": 8.344
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 5.303
+      "symbol": "MMTUSDT",
+      "change": 7.152
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 6.701
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 4.517
+      "change": 5.064
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 4.128
     },
     {
       "symbol": "BCHUSDT",
       "change": 4.027
     },
     {
+      "symbol": "PEPEUSDT",
+      "change": 3.788
+    },
+    {
       "symbol": "TAOUSDT",
       "change": 3.53
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 3.409
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change": 3.108
-    },
-    {
       "symbol": "SOLUSDT",
-      "change": 3.066
+      "change": 3.516
     },
     {
-      "symbol": "MMTUSDT",
-      "change": 3.018
+      "symbol": "XPLUSDT",
+      "change": 3.395
     }
   ],
   "current_day": 20806,
