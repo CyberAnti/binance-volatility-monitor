@@ -43,7 +43,7 @@
     }
   ],
   "cooldown": {
-    "RANK:ENAUSDT:NEW": 1797695256,
+    "RANK:ENAUSDT:NEW": 1797699358,
     "RANK:TRXUSDT:NEW": 1797281606,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797697049,
@@ -83,7 +83,7 @@
     "RANK:ADAUSDT:NEW": 1797511705,
     "RANK:ATUSDT:NEW": 1797385741,
     "RANK:BARDUSDT:NEW": 1797165987,
-    "RANK:EDENUSDT:RANK_UP": 1797161911,
+    "RANK:EDENUSDT:RANK_UP": 1797699358,
     "RANK:SUIUSDT:NEW": 1797681838,
     "ATUSDT:UP": 1797328718,
     "RANK:GIGGLEUSDT:RANK_UP": 1797097527,
@@ -91,7 +91,7 @@
     "RANK:DYMUSDT:NEW": 1797128904,
     "RANK:HEIUSDT:RANK_UP": 1797097527,
     "GIGGLEUSDT:UP": 1797097527,
-    "INITUSDT:UP": 1797520703,
+    "INITUSDT:UP": 1797699358,
     "RANK:CITYUSDT:NEW": 1797113831,
     "RANK:TNSRUSDT:NEW": 1797128904,
     "RANK:LINKUSDT:RANK_UP": 1797128904,
@@ -1814,6 +1814,11 @@
           "return": 16.788321167883204,
           "high": 31.917717319177186,
           "low": -3.583278035832771
+        },
+        "24": {
+          "return": 28.666224286662235,
+          "high": 49.96682149966822,
+          "low": -3.583278035832771
         }
       },
       "alerted_at": 1797611764
@@ -1956,49 +1961,72 @@
         }
       },
       "alerted_at": 1797641496
+    },
+    {
+      "symbol": "INITUSDT",
+      "price": 0.37143,
+      "score": 90.9,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 4.112008072653883,
+      "m60": 16.42478763752626,
+      "vr": 2.7989295723705228,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5437263487816204,
+      "expansion": 2.060625734976931,
+      "rsi": 74.29222745754338,
+      "atr": 3.684905662525394,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1797698700000,
+      "results": {},
+      "alerted_at": 1797699358
     }
   ],
   "daily": 20806,
   "current": [
     {
-      "symbol": "MMTUSDT",
-      "change": 29.659
+      "symbol": "INITUSDT",
+      "change": 32.917
     },
     {
-      "symbol": "INITUSDT",
-      "change": 26.571
+      "symbol": "MMTUSDT",
+      "change": 21.457
     },
     {
       "symbol": "WLDUSDT",
-      "change": 10.302
+      "change": 10.558
     },
     {
       "symbol": "TAOUSDT",
-      "change": 10.103
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change": 4.839
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "change": 4.798
-    },
-    {
-      "symbol": "FETUSDT",
-      "change": 4.483
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 4.481
+      "change": 10.53
     },
     {
       "symbol": "EDENUSDT",
-      "change": 4.48
+      "change": 5.159
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 4.382
+      "symbol": "PUMPUSDT",
+      "change": 5.064
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 5.058
+    },
+    {
+      "symbol": "FETUSDT",
+      "change": 5.057
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 5.051
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 4.735
     }
   ],
   "current_day": 20806,
