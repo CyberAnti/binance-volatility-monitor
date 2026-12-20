@@ -64,7 +64,7 @@
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797736298,
     "RANK:PEPEUSDT:RANK_UP": 1797697049,
-    "RANK:SOLUSDT:NEW": 1797773641,
+    "RANK:SOLUSDT:NEW": 1797785618,
     "RANK:WLDUSDT:NEW": 1797645094,
     "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797730497,
@@ -75,7 +75,7 @@
     "RANK:INITUSDT:RANK_UP": 1797741509,
     "RANK:FETUSDT:NEW": 1797717532,
     "RANK:SHELLUSDT:NEW": 1797242953,
-    "RANK:LTCUSDT:NEW": 1797708208,
+    "RANK:LTCUSDT:NEW": 1797785618,
     "EDENUSDT:DOWN": 1797328718,
     "RANK:SAPIENUSDT:NEW": 1797307637,
     "RANK:LTCUSDT:RANK_UP": 1797396204,
@@ -2011,6 +2011,11 @@
           "return": -18.388390813881482,
           "high": 1.0876881242764647,
           "low": -31.612955334787163
+        },
+        "24": {
+          "return": -12.923027219126082,
+          "high": 1.0876881242764647,
+          "low": -31.612955334787163
         }
       },
       "alerted_at": 1797699358
@@ -2163,7 +2168,13 @@
         "저점 이탈"
       ],
       "bar": 1797778800000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 2.8846153846153744,
+          "high": 4.6875,
+          "low": -0.24038461538460343
+        }
+      },
       "alerted_at": 1797779638
     },
     {
@@ -2187,7 +2198,13 @@
         "변동성 확장"
       ],
       "bar": 1797778800000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 0.2852485737571353,
+          "high": 0.916870415647919,
+          "low": -0.22412387938059997
+        }
+      },
       "alerted_at": 1797779638
     }
   ],
@@ -2195,43 +2212,43 @@
   "current": [
     {
       "symbol": "RESOLVUSDT",
-      "change": 34.655
+      "change": 40.997
     },
     {
       "symbol": "INITUSDT",
-      "change": 15.827
+      "change": 16.137
     },
     {
       "symbol": "STRKUSDT",
-      "change": 15.487
+      "change": 16.049
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 11.302
+      "change": 11.542
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 4.115
+      "change": 4.402
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.896
+      "change": 1.81
     },
     {
-      "symbol": "EIGENUSDT",
-      "change": 2.381
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 0.0
-    },
-    {
-      "symbol": "BARDUSDT",
-      "change": 0.0
+      "symbol": "LTCUSDT",
+      "change": 0.433
     },
     {
       "symbol": "UUSDT",
       "change": -0.012
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": -0.013
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": -0.348
     }
   ],
   "current_day": 20807,
