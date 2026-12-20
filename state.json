@@ -2274,43 +2274,43 @@
   "current": [
     {
       "symbol": "RESOLVUSDT",
-      "change": 25.028
+      "change": 27.407
     },
     {
       "symbol": "STRKUSDT",
-      "change": 18.768
+      "change": 20.139
     },
     {
       "symbol": "INITUSDT",
-      "change": 15.613
+      "change": 18.555
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 9.984
+      "change": 10.623
     },
     {
       "symbol": "DODOUSDT",
-      "change": 4.339
+      "change": 3.237
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 3.541
+      "change": 2.488
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 0.631
+      "change": 0.045
     },
     {
       "symbol": "UUSDT",
-      "change": 0.005
+      "change": 0.004
     },
     {
       "symbol": "ARBUSDT",
-      "change": -0.271
+      "change": -0.814
     },
     {
       "symbol": "LINKUSDT",
-      "change": -0.379
+      "change": -0.91
     }
   ],
   "current_day": 20807,
