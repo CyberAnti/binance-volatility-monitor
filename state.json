@@ -2134,7 +2134,13 @@
         "변동성 확장"
       ],
       "bar": 1797776100000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -0.43859649122808264,
+          "high": 1.1164274322168932,
+          "low": -1.1164274322169154
+        }
+      },
       "alerted_at": 1797776859
     },
     {
@@ -2189,43 +2195,43 @@
   "current": [
     {
       "symbol": "RESOLVUSDT",
-      "change": 31.823
+      "change": 34.655
     },
     {
       "symbol": "INITUSDT",
-      "change": 16.169
+      "change": 15.827
     },
     {
       "symbol": "STRKUSDT",
-      "change": 13.104
+      "change": 15.487
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 9.665
+      "change": 11.302
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 2.871
+      "change": 4.115
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.805
+      "change": 2.896
     },
     {
       "symbol": "EIGENUSDT",
       "change": 2.381
     },
     {
+      "symbol": "LINKUSDT",
+      "change": 0.0
+    },
+    {
       "symbol": "BARDUSDT",
-      "change": 1.943
+      "change": 0.0
     },
     {
       "symbol": "UUSDT",
-      "change": -0.013
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": -0.19
+      "change": -0.012
     }
   ],
   "current_day": 20807,
