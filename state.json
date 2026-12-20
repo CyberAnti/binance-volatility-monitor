@@ -2053,6 +2053,11 @@
           "return": -0.52671181339351,
           "high": 4.589917231000773,
           "low": -1.8058690744920836
+        },
+        "24": {
+          "return": -4.665161775771242,
+          "high": 4.589917231000773,
+          "low": -6.395786305492845
         }
       },
       "alerted_at": 1797715748
@@ -2255,6 +2260,11 @@
           "return": 0.9683098591549255,
           "high": 1.320422535211252,
           "low": -1.3204225352112742
+        },
+        "4": {
+          "return": -2.9049295774647987,
+          "high": 2.3767605633802757,
+          "low": -3.3450704225352235
         }
       },
       "alerted_at": 1797788979
@@ -2264,43 +2274,43 @@
   "current": [
     {
       "symbol": "RESOLVUSDT",
-      "change": 30.804
+      "change": 27.973
     },
     {
       "symbol": "STRKUSDT",
-      "change": 19.128
+      "change": 17.285
     },
     {
       "symbol": "INITUSDT",
-      "change": 16.642
+      "change": 17.234
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 9.026
+      "change": 9.625
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 6.411
+      "change": 5.455
     },
     {
       "symbol": "DODOUSDT",
-      "change": 4.867
+      "change": 4.459
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 1.593
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 0.62
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 0.452
+      "change": 0.15
     },
     {
       "symbol": "UUSDT",
-      "change": -0.01
+      "change": 0.003
+    },
+    {
+      "symbol": "ARBUSDT",
+      "change": -0.09
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": -0.278
     }
   ],
   "current_day": 20807,
