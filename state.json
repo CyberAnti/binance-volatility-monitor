@@ -44,7 +44,7 @@
   ],
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1797699358,
-    "RANK:TRXUSDT:NEW": 1797733237,
+    "RANK:TRXUSDT:NEW": 1797764445,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797736298,
     "RANK:ARBUSDT:NEW": 1797564430,
@@ -2087,43 +2087,43 @@
   "current": [
     {
       "symbol": "RESOLVUSDT",
-      "change": 28.992
+      "change": 31.823
     },
     {
       "symbol": "STRKUSDT",
-      "change": 15.554
+      "change": 12.048
     },
     {
       "symbol": "INITUSDT",
-      "change": 10.045
+      "change": 8.367
     },
     {
       "symbol": "EIGENUSDT",
-      "change": 6.19
+      "change": 3.095
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.443
+      "change": 1.9
     },
     {
       "symbol": "BARDUSDT",
-      "change": 1.143
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 0.126
+      "change": 0.343
     },
     {
       "symbol": "UUSDT",
-      "change": -0.008
+      "change": -0.007
     },
     {
-      "symbol": "BCHUSDT",
-      "change": -0.163
+      "symbol": "LINKUSDT",
+      "change": -0.101
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": -0.635
     },
     {
       "symbol": "DOGEUSDT",
-      "change": -0.179
+      "change": -0.698
     }
   ],
   "current_day": 20807,
