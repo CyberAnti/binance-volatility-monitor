@@ -53,10 +53,10 @@
     "RANK:SPCXBUSDT:NEW": 1797600604,
     "RANK:TAOUSDT:NEW": 1797650534,
     "RANK:AAVEUSDT:NEW": 1797143406,
-    "RANK:UUSDT:NEW": 1797301470,
+    "RANK:UUSDT:NEW": 1797730497,
     "RANK:RWUSDUSDT:NEW": 1797214190,
     "RANK:TRUMPUSDT:NEW": 1797645094,
-    "RANK:PEPEUSDT:NEW": 1797664085,
+    "RANK:PEPEUSDT:NEW": 1797730497,
     "RANK:MMTUSDT:NEW": 1797645094,
     "RANK:XPLUSDT:NEW": 1797660483,
     "RANK:ALGOUSDT:NEW": 1797580784,
@@ -68,7 +68,7 @@
     "RANK:SOLUSDT:NEW": 1797724481,
     "RANK:WLDUSDT:NEW": 1797645094,
     "RANK:QNTUSDT:NEW": 1797368079,
-    "RANK:INITUSDT:NEW": 1797724481,
+    "RANK:INITUSDT:NEW": 1797730497,
     "RANK:ENAUSDT:RANK_UP": 1797717532,
     "ENAUSDT:UP": 1797715748,
     "RANK:FFUSDT:NEW": 1797689013,
@@ -125,7 +125,7 @@
     "RANK:FFUSDT:RANK_UP": 1797561886,
     "RANK:WLDUSDT:RANK_UP": 1797650534,
     "RANK:EGLDUSDT:NEW": 1797616836,
-    "RANK:ETHUSDT:NEW": 1797609290,
+    "RANK:ETHUSDT:NEW": 1797730497,
     "BARDUSDT:DOWN": 1797517848,
     "RANK:FILUSDT:NEW": 1797629642,
     "RANK:MOVRUSDT:NEW": 1797534064,
@@ -133,7 +133,7 @@
     "ARBUSDT:DOWN": 1797551927,
     "FETUSDT:DOWN": 1797551927,
     "LINKUSDT:DOWN": 1797551927,
-    "RANK:ARBUSDT:RANK_UP": 1797573479,
+    "RANK:ARBUSDT:RANK_UP": 1797730497,
     "RANK:PUMPUSDT:RANK_UP": 1797650534,
     "RANK:PROMUSDT:NEW": 1797616836,
     "PROMUSDT:UP": 1797586191,
@@ -153,7 +153,8 @@
     "RANK:BCHUSDT:RANK_UP": 1797650534,
     "RANK:XPLUSDT:RANK_UP": 1797656031,
     "RANK:VIRTUALUSDT:NEW": 1797658457,
-    "RANK:MARSCOINUSDT:RANK_UP": 1797658457
+    "RANK:MARSCOINUSDT:RANK_UP": 1797658457,
+    "RANK:WOOUSDT:RANK_UP": 1797730497
   },
   "signals": [
     {
@@ -2038,6 +2039,11 @@
           "return": 2.784048156508656,
           "high": 4.364183596689242,
           "low": -0.9781790820165503
+        },
+        "4": {
+          "return": -0.52671181339351,
+          "high": 4.589917231000773,
+          "low": -1.8058690744920836
         }
       },
       "alerted_at": 1797715748
@@ -2047,43 +2053,43 @@
   "current": [
     {
       "symbol": "BARDUSDT",
-      "change": 9.714
+      "change": 7.886
     },
     {
       "symbol": "MMTUSDT",
-      "change": 0.729
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": 0.661
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 0.655
-    },
-    {
-      "symbol": "NEARUSDT",
-      "change": 0.494
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 0.405
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 0.362
+      "change": 6.809
     },
     {
       "symbol": "WOOUSDT",
-      "change": 0.334
+      "change": 1.893
     },
     {
-      "symbol": "TAOUSDT",
-      "change": 0.28
+      "symbol": "ARBUSDT",
+      "change": 1.176
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 0.267
+      "symbol": "INITUSDT",
+      "change": 0.684
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change": 0.316
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 0.276
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 0.159
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 0.0
+    },
+    {
+      "symbol": "UUSDT",
+      "change": -0.008
     }
   ],
   "current_day": 20807,
