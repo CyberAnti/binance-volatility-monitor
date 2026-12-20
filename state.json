@@ -101,7 +101,7 @@
     "RANK:KAIAUSDT:NEW": 1797214190,
     "RANK:UNIUSDT:RANK_UP": 1797631699,
     "RANK:LINKUSDT:NEW": 1797603667,
-    "RANK:STRKUSDT:RANK_UP": 1797680005,
+    "RANK:STRKUSDT:RANK_UP": 1797738957,
     "TRUMPUSDT:UP": 1797242953,
     "RANK:MIRAUSDT:NEW": 1797257567,
     "RANK:MONUSDT:RANK_UP": 1797534064,
@@ -152,7 +152,8 @@
     "RANK:VIRTUALUSDT:NEW": 1797658457,
     "RANK:MARSCOINUSDT:RANK_UP": 1797658457,
     "RANK:WOOUSDT:RANK_UP": 1797730497,
-    "RANK:UUSDT:RANK_UP": 1797733237
+    "RANK:UUSDT:RANK_UP": 1797733237,
+    "RANK:WOOUSDT:NEW": 1797738957
   },
   "signals": [
     {
@@ -2066,7 +2067,13 @@
         "고점 돌파"
       ],
       "bar": 1797732900000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -5.3601340033500815,
+          "high": 1.3958682300390768,
+          "low": -7.091010608598558
+        }
+      },
       "alerted_at": 1797733237
     }
   ],
@@ -2074,43 +2081,43 @@
   "current": [
     {
       "symbol": "BARDUSDT",
-      "change": 5.6
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 4.161
+      "change": 7.086
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.443
-    },
-    {
-      "symbol": "MMTUSDT",
-      "change": 2.432
-    },
-    {
-      "symbol": "LISTAUSDT",
-      "change": 0.103
-    },
-    {
-      "symbol": "UUSDT",
-      "change": -0.009
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": -0.635
-    },
-    {
-      "symbol": "EDENUSDT",
-      "change": -0.678
+      "change": 2.986
     },
     {
       "symbol": "STRKUSDT",
-      "change": -0.764
+      "change": 2.472
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": -1.275
+      "symbol": "INITUSDT",
+      "change": 2.404
+    },
+    {
+      "symbol": "MMTUSDT",
+      "change": 1.52
+    },
+    {
+      "symbol": "LISTAUSDT",
+      "change": 0.308
+    },
+    {
+      "symbol": "UUSDT",
+      "change": -0.018
+    },
+    {
+      "symbol": "EDENUSDT",
+      "change": -0.279
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": -0.529
+    },
+    {
+      "symbol": "WOOUSDT",
+      "change": -0.557
     }
   ],
   "current_day": 20807,
