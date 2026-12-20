@@ -64,7 +64,7 @@
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797736298,
     "RANK:PEPEUSDT:RANK_UP": 1797697049,
-    "RANK:SOLUSDT:NEW": 1797724481,
+    "RANK:SOLUSDT:NEW": 1797773641,
     "RANK:WLDUSDT:NEW": 1797645094,
     "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797730497,
@@ -139,7 +139,7 @@
     "RANK:DOGEUSDT:RANK_UP": 1797701305,
     "RANK:ONDOUSDT:NEW": 1797645094,
     "RANK:ETHUSDT:RANK_UP": 1797645094,
-    "RANK:BCHUSDT:NEW": 1797766286,
+    "RANK:BCHUSDT:NEW": 1797773641,
     "RANK:BCHUSDT:RANK_UP": 1797650534,
     "RANK:XPLUSDT:RANK_UP": 1797656031,
     "RANK:VIRTUALUSDT:NEW": 1797658457,
@@ -151,7 +151,8 @@
     "RANK:RESOLVUSDT:NEW": 1797743946,
     "RANK:BNBUSDT:NEW": 1797752273,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
-    "RANK:EIGENUSDT:NEW": 1797762636
+    "RANK:EIGENUSDT:NEW": 1797762636,
+    "ARBUSDT:UP": 1797773641
   },
   "signals": [
     {
@@ -2078,49 +2079,72 @@
         }
       },
       "alerted_at": 1797733237
+    },
+    {
+      "symbol": "ARBUSDT",
+      "price": 0.1164,
+      "score": 83.9,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 1.5706806282722585,
+      "m60": 2.917771883289122,
+      "vr": 2.4331929959308747,
+      "oi": null,
+      "funding": null,
+      "buy": 0.6587156768309861,
+      "expansion": 1.9139863615838195,
+      "rsi": 71.20248982062341,
+      "atr": 0.8371974854577011,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1797773400000,
+      "results": {},
+      "alerted_at": 1797773641
     }
   ],
   "daily": 20807,
   "current": [
     {
       "symbol": "RESOLVUSDT",
-      "change": 27.973
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 14.127
+      "change": 29.219
     },
     {
       "symbol": "STRKUSDT",
-      "change": 12.767
+      "change": 12.924
     },
     {
-      "symbol": "BARDUSDT",
-      "change": 5.029
+      "symbol": "INITUSDT",
+      "change": 11.281
     },
     {
       "symbol": "EIGENUSDT",
-      "change": 4.881
+      "change": 6.31
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.805
+      "change": 5.158
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 1.737
+    },
+    {
+      "symbol": "BARDUSDT",
+      "change": 1.714
     },
     {
       "symbol": "LINKUSDT",
-      "change": 0.556
+      "change": 1.707
     },
     {
-      "symbol": "UUSDT",
-      "change": -0.007
+      "symbol": "SOLUSDT",
+      "change": 1.675
     },
     {
       "symbol": "DOGEUSDT",
-      "change": -0.199
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": -0.361
+      "change": 1.595
     }
   ],
   "current_day": 20807,
