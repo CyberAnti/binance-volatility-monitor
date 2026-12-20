@@ -52,7 +52,7 @@
     "RANK:UNIUSDT:NEW": 1797722772,
     "RANK:SPCXBUSDT:NEW": 1797600604,
     "RANK:TAOUSDT:NEW": 1797650534,
-    "RANK:UUSDT:NEW": 1797779638,
+    "RANK:UUSDT:NEW": 1797792312,
     "RANK:RWUSDUSDT:NEW": 1797214190,
     "RANK:TRUMPUSDT:NEW": 1797645094,
     "RANK:PEPEUSDT:NEW": 1797752273,
@@ -2151,6 +2151,11 @@
           "return": -0.43859649122808264,
           "high": 1.1164274322168932,
           "low": -1.1164274322169154
+        },
+        "4": {
+          "return": -1.9537480063795964,
+          "high": 1.1164274322168932,
+          "low": -2.272727272727282
         }
       },
       "alerted_at": 1797776859
@@ -2235,7 +2240,13 @@
         "변동성 확장"
       ],
       "bar": 1797788700000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 0.9683098591549255,
+          "high": 1.320422535211252,
+          "low": -1.3204225352112742
+        }
+      },
       "alerted_at": 1797788979
     }
   ],
@@ -2243,43 +2254,43 @@
   "current": [
     {
       "symbol": "RESOLVUSDT",
-      "change": 38.165
+      "change": 37.259
     },
     {
       "symbol": "INITUSDT",
-      "change": 18.691
+      "change": 18.448
     },
     {
       "symbol": "STRKUSDT",
-      "change": 18.543
+      "change": 18.251
     },
     {
       "symbol": "EGLDUSDT",
-      "change": 11.861
+      "change": 11.222
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 7.56
+      "change": 9.569
     },
     {
       "symbol": "DODOUSDT",
-      "change": 4.651
+      "change": 9.374
     },
     {
       "symbol": "ARBUSDT",
-      "change": 1.448
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 0.98
+      "change": 0.905
     },
     {
       "symbol": "LINKUSDT",
-      "change": 0.62
+      "change": 0.291
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 0.1
+      "symbol": "LTCUSDT",
+      "change": 0.228
+    },
+    {
+      "symbol": "UUSDT",
+      "change": -0.017
     }
   ],
   "current_day": 20807,
