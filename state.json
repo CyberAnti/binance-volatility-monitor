@@ -44,7 +44,7 @@
   ],
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1797827467,
-    "RANK:TRXUSDT:NEW": 1797831199,
+    "RANK:TRXUSDT:NEW": 1797839818,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797736298,
     "RANK:ARBUSDT:NEW": 1797834721,
@@ -52,7 +52,7 @@
     "RANK:UNIUSDT:NEW": 1797834721,
     "RANK:SPCXBUSDT:NEW": 1797600604,
     "RANK:TAOUSDT:NEW": 1797831199,
-    "RANK:UUSDT:NEW": 1797831199,
+    "RANK:UUSDT:NEW": 1797839818,
     "RANK:TRUMPUSDT:NEW": 1797820383,
     "RANK:PEPEUSDT:NEW": 1797834721,
     "RANK:MMTUSDT:NEW": 1797645094,
@@ -62,7 +62,7 @@
     "RANK:DOGEUSDT:NEW": 1797755179,
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797820383,
-    "RANK:PEPEUSDT:RANK_UP": 1797697049,
+    "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
     "RANK:WLDUSDT:NEW": 1797827467,
     "RANK:QNTUSDT:NEW": 1797368079,
@@ -2294,7 +2294,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1797834600000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 4.854783599088841,
+          "high": 6.77676537585421,
+          "low": -3.815489749430523
+        }
+      },
       "alerted_at": 1797834721
     }
   ],
@@ -2302,43 +2308,43 @@
   "current": [
     {
       "symbol": "EDENUSDT",
-      "change": 8.304
+      "change": 14.015
     },
     {
       "symbol": "MMTUSDT",
-      "change": 2.24
+      "change": 7.394
     },
     {
       "symbol": "UNIUSDT",
-      "change": 1.133
+      "change": 1.405
     },
     {
       "symbol": "TAOUSDT",
-      "change": 0.885
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": 0.291
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 0.191
-    },
-    {
-      "symbol": "NEARUSDT",
-      "change": 0.129
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change": 0.0
+      "change": 0.649
     },
     {
       "symbol": "PEPEUSDT",
       "change": 0.0
     },
     {
+      "symbol": "UUSDT",
+      "change": -0.019
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": -0.036
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": -0.089
+    },
+    {
+      "symbol": "SUIUSDT",
+      "change": -0.427
+    },
+    {
       "symbol": "SOLUSDT",
-      "change": -0.017
+      "change": -0.572
     }
   ],
   "current_day": 20808,
