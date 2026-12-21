@@ -154,7 +154,7 @@
     "RANK:LUNAUSDT:NEW": 1797823517,
     "RANK:TAOUSDT:RANK_UP": 1797856339,
     "EDENUSDT:UP": 1797834721,
-    "RANK:ZKUSDT:NEW": 1797886647,
+    "RANK:ZKUSDT:NEW": 1797894643,
     "RANK:AAVEUSDT:NEW": 1797856339,
     "RANK:HOMEUSDT:NEW": 1797850252,
     "RANK:PHAUSDT:NEW": 1797853510,
@@ -2344,43 +2344,43 @@
   "current": [
     {
       "symbol": "HOMEUSDT",
-      "change": 121.824
+      "change": 122.476
     },
     {
       "symbol": "KATUSDT",
-      "change": 25.943
+      "change": 24.057
     },
     {
       "symbol": "HUMAUSDT",
-      "change": 5.165
+      "change": 4.339
     },
     {
       "symbol": "UUSDT",
-      "change": -0.018
+      "change": -0.016
     },
     {
       "symbol": "TRXUSDT",
-      "change": -0.643
+      "change": -0.785
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": -1.46
+      "change": -0.919
     },
     {
       "symbol": "TAOUSDT",
-      "change": -1.888
+      "change": -1.77
     },
     {
       "symbol": "FETUSDT",
-      "change": -2.117
+      "change": -1.868
+    },
+    {
+      "symbol": "ZKUSDT",
+      "change": -2.288
     },
     {
       "symbol": "LINKUSDT",
-      "change": -2.213
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change": -2.273
+      "change": -2.34
     }
   ],
   "current_day": 20808,
