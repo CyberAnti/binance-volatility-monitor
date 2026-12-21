@@ -55,7 +55,7 @@
     "RANK:UUSDT:NEW": 1797839818,
     "RANK:TRUMPUSDT:NEW": 1797860333,
     "RANK:PEPEUSDT:NEW": 1797834721,
-    "RANK:MMTUSDT:NEW": 1797645094,
+    "RANK:MMTUSDT:NEW": 1797881385,
     "RANK:XPLUSDT:NEW": 1797660483,
     "RANK:ALGOUSDT:NEW": 1797779638,
     "RANK:HYPEUSDT:NEW": 1797863598,
@@ -87,7 +87,7 @@
     "RANK:NEARUSDT:NEW": 1797834721,
     "RANK:AVAXUSDT:NEW": 1797385741,
     "RANK:UNIUSDT:RANK_UP": 1797856339,
-    "RANK:LINKUSDT:NEW": 1797860333,
+    "RANK:LINKUSDT:NEW": 1797881385,
     "RANK:STRKUSDT:RANK_UP": 1797827467,
     "RANK:MONUSDT:RANK_UP": 1797534064,
     "RANK:MEMEUSDT:NEW": 1797307637,
@@ -161,7 +161,8 @@
     "RANK:ASTERUSDT:RANK_UP": 1797860333,
     "RANK:ZKUSDT:RANK_UP": 1797863598,
     "RANK:HUMAUSDT:NEW": 1797866610,
-    "RANK:KATUSDT:NEW": 1797869947
+    "RANK:KATUSDT:NEW": 1797869947,
+    "RANK:SPCXBUSDT:RANK_UP": 1797881385
   },
   "signals": [
     {
@@ -2343,43 +2344,43 @@
   "current": [
     {
       "symbol": "HOMEUSDT",
-      "change": 116.938
+      "change": 132.248
     },
     {
       "symbol": "KATUSDT",
-      "change": 20.755
+      "change": 22.642
     },
     {
       "symbol": "HUMAUSDT",
-      "change": 3.306
+      "change": 3.099
     },
     {
       "symbol": "UUSDT",
-      "change": -0.008
+      "change": -0.015
     },
     {
       "symbol": "TRXUSDT",
-      "change": -0.143
+      "change": -0.214
     },
     {
-      "symbol": "FETUSDT",
-      "change": -1.494
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": -1.888
-    },
-    {
-      "symbol": "ZKUSDT",
-      "change": -1.961
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change": -1.986
+      "symbol": "MMTUSDT",
+      "change": -1.419
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": -2.289
+      "change": -1.929
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": -2.301
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": -2.907
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": -2.925
     }
   ],
   "current_day": 20808,
