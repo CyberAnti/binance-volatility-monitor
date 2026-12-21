@@ -43,7 +43,7 @@
     }
   ],
   "cooldown": {
-    "RANK:ENAUSDT:NEW": 1797820383,
+    "RANK:ENAUSDT:NEW": 1797827467,
     "RANK:TRXUSDT:NEW": 1797764445,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797736298,
@@ -64,7 +64,7 @@
     "RANK:STRKUSDT:NEW": 1797820383,
     "RANK:PEPEUSDT:RANK_UP": 1797697049,
     "RANK:SOLUSDT:NEW": 1797785618,
-    "RANK:WLDUSDT:NEW": 1797645094,
+    "RANK:WLDUSDT:NEW": 1797827467,
     "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797730497,
     "RANK:ENAUSDT:RANK_UP": 1797717532,
@@ -85,12 +85,11 @@
     "RANK:SUIUSDT:NEW": 1797820383,
     "ATUSDT:UP": 1797328718,
     "INITUSDT:UP": 1797699358,
-    "RANK:NEARUSDT:NEW": 1797658457,
+    "RANK:NEARUSDT:NEW": 1797827467,
     "RANK:AVAXUSDT:NEW": 1797385741,
-    "RANK:CFXUSDT:NEW": 1797220712,
     "RANK:UNIUSDT:RANK_UP": 1797631699,
     "RANK:LINKUSDT:NEW": 1797746042,
-    "RANK:STRKUSDT:RANK_UP": 1797738957,
+    "RANK:STRKUSDT:RANK_UP": 1797827467,
     "TRUMPUSDT:UP": 1797242953,
     "RANK:MIRAUSDT:NEW": 1797257567,
     "RANK:MONUSDT:RANK_UP": 1797534064,
@@ -2275,44 +2274,44 @@
   "daily": 20808,
   "current": [
     {
-      "symbol": "ONDOUSDT",
-      "change": 2.124
+      "symbol": "STRKUSDT",
+      "change": 4.096
     },
     {
       "symbol": "LUNAUSDT",
-      "change": 2.064
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 1.981
+      "change": 2.799
     },
     {
       "symbol": "MMTUSDT",
-      "change": 1.568
+      "change": 1.046
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 0.853
+      "symbol": "ENAUSDT",
+      "change": 0.879
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 0.654
+      "change": 0.729
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "change": 0.66
+    },
+    {
+      "symbol": "NEARUSDT",
+      "change": 0.517
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 0.452
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "change": 0.425
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 0.0
-    },
-    {
-      "symbol": "UUSDT",
-      "change": -0.016
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": -0.107
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": -0.291
+      "change": 0.249
     }
   ],
   "current_day": 20808,
