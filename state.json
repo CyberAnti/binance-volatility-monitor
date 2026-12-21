@@ -47,14 +47,14 @@
     "RANK:TRXUSDT:NEW": 1797831199,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797736298,
-    "RANK:ARBUSDT:NEW": 1797564430,
+    "RANK:ARBUSDT:NEW": 1797834721,
     "RANK:MONUSDT:NEW": 1797653641,
-    "RANK:UNIUSDT:NEW": 1797722772,
+    "RANK:UNIUSDT:NEW": 1797834721,
     "RANK:SPCXBUSDT:NEW": 1797600604,
     "RANK:TAOUSDT:NEW": 1797831199,
     "RANK:UUSDT:NEW": 1797831199,
     "RANK:TRUMPUSDT:NEW": 1797820383,
-    "RANK:PEPEUSDT:NEW": 1797752273,
+    "RANK:PEPEUSDT:NEW": 1797834721,
     "RANK:MMTUSDT:NEW": 1797645094,
     "RANK:XPLUSDT:NEW": 1797660483,
     "RANK:ALGOUSDT:NEW": 1797779638,
@@ -63,14 +63,14 @@
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797820383,
     "RANK:PEPEUSDT:RANK_UP": 1797697049,
-    "RANK:SOLUSDT:NEW": 1797785618,
+    "RANK:SOLUSDT:NEW": 1797834721,
     "RANK:WLDUSDT:NEW": 1797827467,
     "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797730497,
     "RANK:ENAUSDT:RANK_UP": 1797717532,
     "ENAUSDT:UP": 1797715748,
     "RANK:FFUSDT:NEW": 1797733237,
-    "RANK:EDENUSDT:NEW": 1797733237,
+    "RANK:EDENUSDT:NEW": 1797834721,
     "RANK:INITUSDT:RANK_UP": 1797741509,
     "RANK:FETUSDT:NEW": 1797717532,
     "RANK:SHELLUSDT:NEW": 1797242953,
@@ -85,10 +85,10 @@
     "RANK:SUIUSDT:NEW": 1797831199,
     "ATUSDT:UP": 1797328718,
     "INITUSDT:UP": 1797699358,
-    "RANK:NEARUSDT:NEW": 1797827467,
+    "RANK:NEARUSDT:NEW": 1797834721,
     "RANK:AVAXUSDT:NEW": 1797385741,
     "RANK:UNIUSDT:RANK_UP": 1797631699,
-    "RANK:LINKUSDT:NEW": 1797746042,
+    "RANK:LINKUSDT:NEW": 1797834721,
     "RANK:STRKUSDT:RANK_UP": 1797827467,
     "TRUMPUSDT:UP": 1797242953,
     "RANK:MIRAUSDT:NEW": 1797257567,
@@ -154,7 +154,9 @@
     "DOGEUSDT:DOWN": 1797779638,
     "RANK:DODOUSDT:NEW": 1797788979,
     "ALGOUSDT:UP": 1797788979,
-    "RANK:LUNAUSDT:NEW": 1797823517
+    "RANK:LUNAUSDT:NEW": 1797823517,
+    "RANK:TAOUSDT:RANK_UP": 1797834721,
+    "EDENUSDT:UP": 1797834721
   },
   "signals": [
     {
@@ -2269,49 +2271,74 @@
         }
       },
       "alerted_at": 1797788979
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price": 0.07024,
+      "score": 92.8,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 5.008222454776479,
+      "m60": 9.852987175477,
+      "vr": 4.409659046936312,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5415509059121572,
+      "expansion": 2.649314368291241,
+      "rsi": 77.82432215234371,
+      "atr": 2.0829422258751498,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장",
+        "RSI 과열 주의"
+      ],
+      "bar": 1797834600000,
+      "results": {},
+      "alerted_at": 1797834721
     }
   ],
   "daily": 20808,
   "current": [
     {
+      "symbol": "EDENUSDT",
+      "change": 8.304
+    },
+    {
       "symbol": "MMTUSDT",
-      "change": 1.046
+      "change": 2.24
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 0.799
-    },
-    {
-      "symbol": "UUSDT",
-      "change": -0.01
-    },
-    {
-      "symbol": "LUNAUSDT",
-      "change": -0.175
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": -0.214
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": -0.369
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": -0.444
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": -0.461
+      "symbol": "UNIUSDT",
+      "change": 1.133
     },
     {
       "symbol": "TAOUSDT",
-      "change": -0.472
+      "change": 0.885
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": -0.478
+      "symbol": "SUIUSDT",
+      "change": 0.291
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": 0.191
+    },
+    {
+      "symbol": "NEARUSDT",
+      "change": 0.129
+    },
+    {
+      "symbol": "ARBUSDT",
+      "change": 0.0
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 0.0
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": -0.017
     }
   ],
   "current_day": 20808,
