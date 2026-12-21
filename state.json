@@ -101,7 +101,7 @@
     "RANK:ACTUSDT:NEW": 1797328718,
     "BANKUSDT:UP": 1797328718,
     "RANK:ARKUSDT:NEW": 1797368079,
-    "RANK:ASTERUSDT:NEW": 1797385741,
+    "RANK:ASTERUSDT:NEW": 1797846949,
     "RANK:ATUSDT:RANK_UP": 1797393471,
     "RANK:DRAMBUSDT:NEW": 1797388146,
     "RANK:LUMIAUSDT:NEW": 1797396204,
@@ -156,7 +156,9 @@
     "ALGOUSDT:UP": 1797788979,
     "RANK:LUNAUSDT:NEW": 1797823517,
     "RANK:TAOUSDT:RANK_UP": 1797834721,
-    "EDENUSDT:UP": 1797834721
+    "EDENUSDT:UP": 1797834721,
+    "RANK:ZKUSDT:NEW": 1797846949,
+    "RANK:AAVEUSDT:NEW": 1797846949
   },
   "signals": [
     {
@@ -2308,43 +2310,43 @@
   "current": [
     {
       "symbol": "MMTUSDT",
-      "change": 8.738
+      "change": 12.621
     },
     {
       "symbol": "EDENUSDT",
-      "change": 7.501
+      "change": 5.093
     },
     {
-      "symbol": "INITUSDT",
-      "change": 1.212
-    },
-    {
-      "symbol": "UUSDT",
-      "change": -0.016
+      "symbol": "ZKUSDT",
+      "change": 0.98
     },
     {
       "symbol": "UNIUSDT",
-      "change": -0.068
+      "change": 0.634
+    },
+    {
+      "symbol": "UUSDT",
+      "change": -0.014
     },
     {
       "symbol": "TAOUSDT",
-      "change": -0.354
+      "change": -0.531
     },
     {
       "symbol": "TRXUSDT",
-      "change": -0.678
+      "change": -0.571
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": -1.244
+      "symbol": "ASTERUSDT",
+      "change": -0.738
     },
     {
-      "symbol": "FETUSDT",
-      "change": -1.245
+      "symbol": "AAVEUSDT",
+      "change": -0.878
     },
     {
       "symbol": "LINKUSDT",
-      "change": -1.259
+      "change": -1.297
     }
   ],
   "current_day": 20808,
