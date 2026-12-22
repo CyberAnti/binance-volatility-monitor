@@ -61,7 +61,7 @@
     "RANK:HYPEUSDT:NEW": 1797863598,
     "RANK:DOGEUSDT:NEW": 1797891833,
     "RANK:INJUSDT:NEW": 1797385741,
-    "RANK:STRKUSDT:NEW": 1797903737,
+    "RANK:STRKUSDT:NEW": 1797956735,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
     "RANK:WLDUSDT:NEW": 1797896955,
@@ -147,7 +147,7 @@
     "EDENUSDT:UP": 1797834721,
     "RANK:ZKUSDT:NEW": 1797894643,
     "RANK:AAVEUSDT:NEW": 1797906792,
-    "RANK:HOMEUSDT:NEW": 1797909841,
+    "RANK:HOMEUSDT:NEW": 1797956735,
     "RANK:PHAUSDT:NEW": 1797853510,
     "RANK:ASTERUSDT:RANK_UP": 1797860333,
     "RANK:ZKUSDT:RANK_UP": 1797863598,
@@ -2380,43 +2380,43 @@
   "current": [
     {
       "symbol": "MIRAUSDT",
-      "change": 26.525
+      "change": 23.369
     },
     {
       "symbol": "BMTUSDT",
-      "change": 16.998
+      "change": 16.115
     },
     {
       "symbol": "INITUSDT",
-      "change": 12.056
+      "change": 10.619
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 8.075
+      "change": 8.696
     },
     {
       "symbol": "MEMEUSDT",
-      "change": 6.344
+      "change": 8.157
     },
     {
       "symbol": "MMTUSDT",
-      "change": 5.712
+      "change": 5.103
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 3.017
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 1.382
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 2.842
-    },
-    {
-      "symbol": "GTCUSDT",
-      "change": 1.446
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": 1.391
+      "change": 1.286
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.196
+      "change": 0.616
     }
   ],
   "current_day": 20809,
