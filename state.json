@@ -75,7 +75,6 @@
     "RANK:FETUSDT:NEW": 1797903737,
     "RANK:LTCUSDT:NEW": 1797903737,
     "EDENUSDT:DOWN": 1797328718,
-    "RANK:SAPIENUSDT:NEW": 1797307637,
     "RANK:LTCUSDT:RANK_UP": 1797396204,
     "RANK:ADAUSDT:NEW": 1797511705,
     "RANK:ATUSDT:NEW": 1797385741,
@@ -90,8 +89,6 @@
     "RANK:LINKUSDT:NEW": 1797891833,
     "RANK:STRKUSDT:RANK_UP": 1797827467,
     "RANK:MONUSDT:RANK_UP": 1797534064,
-    "RANK:MEMEUSDT:NEW": 1797307637,
-    "RANK:CFGUSDT:NEW": 1797307637,
     "RANK:MANTRAUSDT:NEW": 1797314350,
     "RANK:BANKUSDT:NEW": 1797388146,
     "RANK:ERAUSDT:NEW": 1797328718,
@@ -160,10 +157,10 @@
     "RANK:PHAUSDT:NEW": 1797853510,
     "RANK:ASTERUSDT:RANK_UP": 1797860333,
     "RANK:ZKUSDT:RANK_UP": 1797863598,
-    "RANK:HUMAUSDT:NEW": 1797866610,
+    "RANK:HUMAUSDT:NEW": 1797913440,
     "RANK:KATUSDT:NEW": 1797869947,
     "RANK:SPCXBUSDT:RANK_UP": 1797881385,
-    "RANK:BTCUSDT:NEW": 1797906792,
+    "RANK:BTCUSDT:NEW": 1797913440,
     "AAVEUSDT:UP": 1797909841
   },
   "signals": [
@@ -2361,51 +2358,57 @@
         "변동성 확장"
       ],
       "bar": 1797909300000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 0.05358482477761939,
+          "high": 0.15003750937734317,
+          "low": -0.33222591362126463
+        }
+      },
       "alerted_at": 1797909841
     }
   ],
   "daily": 20809,
   "current": [
     {
-      "symbol": "MMTUSDT",
-      "change": 8.225
-    },
-    {
       "symbol": "HOMEUSDT",
       "change": 7.834
     },
     {
-      "symbol": "INITUSDT",
-      "change": 6.094
-    },
-    {
       "symbol": "ONDOUSDT",
-      "change": 5.074
+      "change": 3.924
     },
     {
-      "symbol": "BCHUSDT",
-      "change": 4.242
+      "symbol": "MMTUSDT",
+      "change": 3.351
     },
     {
       "symbol": "FETUSDT",
-      "change": 2.658
+      "change": 3.291
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 3.054
     },
     {
       "symbol": "EDENUSDT",
-      "change": 2.044
+      "change": 2.459
     },
     {
-      "symbol": "UNIUSDT",
-      "change": 1.608
+      "symbol": "INITUSDT",
+      "change": 2.024
     },
     {
-      "symbol": "ZECUSDT",
-      "change": 1.508
+      "symbol": "BTCUSDT",
+      "change": 1.69
+    },
+    {
+      "symbol": "HUMAUSDT",
+      "change": 1.581
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 1.438
+      "change": 1.558
     }
   ],
   "current_day": 20809,
