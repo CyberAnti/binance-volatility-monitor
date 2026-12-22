@@ -2426,51 +2426,57 @@
         "RSI 과열 주의"
       ],
       "bar": 1797970500000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 7.092907092907086,
+          "high": 8.719851576994419,
+          "low": -4.352790067075785
+        }
+      },
       "alerted_at": 1797971300
     }
   ],
   "daily": 20809,
   "current": [
     {
-      "symbol": "BANKUSDT",
-      "change": 27.928
-    },
-    {
       "symbol": "ZECUSDT",
-      "change": 24.336
+      "change": 28.089
     },
     {
-      "symbol": "HOMEUSDT",
-      "change": 22.734
+      "symbol": "BANKUSDT",
+      "change": 21.622
     },
     {
       "symbol": "MIRAUSDT",
-      "change": 22.175
+      "change": 20.299
     },
     {
       "symbol": "STRKUSDT",
-      "change": 13.629
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "change": 12.085
+      "change": 13.957
     },
     {
       "symbol": "BMTUSDT",
-      "change": 11.921
+      "change": 12.362
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "change": 11.782
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 9.627
+      "change": 11.077
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 10.292
     },
     {
       "symbol": "INITUSDT",
-      "change": 9.397
+      "change": 7.72
     },
     {
       "symbol": "DOGEUSDT",
-      "change": 6.216
+      "change": 7.221
     }
   ],
   "current_day": 20809,
