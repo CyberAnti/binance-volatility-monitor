@@ -61,7 +61,7 @@
     "RANK:HYPEUSDT:NEW": 1797863598,
     "RANK:DOGEUSDT:NEW": 1797891833,
     "RANK:INJUSDT:NEW": 1797385741,
-    "RANK:STRKUSDT:NEW": 1797956735,
+    "RANK:STRKUSDT:NEW": 1797971300,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
     "RANK:WLDUSDT:NEW": 1797896955,
@@ -136,7 +136,7 @@
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1797773641,
-    "RANK:ZECUSDT:NEW": 1797909841,
+    "RANK:ZECUSDT:NEW": 1797971300,
     "WLDUSDT:DOWN": 1797776859,
     "EIGENUSDT:DOWN": 1797779638,
     "DOGEUSDT:DOWN": 1797779638,
@@ -160,7 +160,8 @@
     "RANK:BMTUSDT:NEW": 1797954273,
     "RANK:MEMEUSDT:NEW": 1797954273,
     "RANK:GTCUSDT:NEW": 1797959943,
-    "BANKUSDT:UP": 1797968639
+    "BANKUSDT:UP": 1797968639,
+    "ZECUSDT:UP": 1797971300
   },
   "signals": [
     {
@@ -2398,49 +2399,74 @@
       "bar": 1797967800000,
       "results": {},
       "alerted_at": 1797968639
+    },
+    {
+      "symbol": "ZECUSDT",
+      "price": 700.7,
+      "score": 93.2,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 6.505547955616375,
+      "m60": 17.15432201972915,
+      "vr": 4.2690463308942475,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5483015256964123,
+      "expansion": 3.918189431923291,
+      "rsi": 88.33701452245339,
+      "atr": 1.7308451835881071,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장",
+        "RSI 과열 주의"
+      ],
+      "bar": 1797970500000,
+      "results": {},
+      "alerted_at": 1797971300
     }
   ],
   "daily": 20809,
   "current": [
     {
       "symbol": "BANKUSDT",
-      "change": 40.541
+      "change": 29.73
     },
     {
       "symbol": "MIRAUSDT",
-      "change": 19.616
+      "change": 22.942
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": 15.88
     },
     {
       "symbol": "BMTUSDT",
-      "change": 12.804
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "change": 10.876
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 9.015
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 8.903
+      "change": 13.834
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 5.837
+      "change": 13.057
     },
     {
-      "symbol": "GTCUSDT",
-      "change": 4.431
+      "symbol": "ALGOUSDT",
+      "change": 11.077
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "change": 10.574
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 9.212
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 6.445
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 3.045
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 0.578
+      "change": 6.428
     }
   ],
   "current_day": 20809,
