@@ -84,7 +84,7 @@
     "RANK:AVAXUSDT:NEW": 1797385741,
     "RANK:UNIUSDT:RANK_UP": 1797856339,
     "RANK:LINKUSDT:NEW": 1797891833,
-    "RANK:STRKUSDT:RANK_UP": 1797974028,
+    "RANK:STRKUSDT:RANK_UP": 1797981589,
     "RANK:MONUSDT:RANK_UP": 1797534064,
     "RANK:BANKUSDT:NEW": 1797965279,
     "RANK:ASTERUSDT:NEW": 1797853510,
@@ -2441,43 +2441,43 @@
   "current": [
     {
       "symbol": "ZECUSDT",
-      "change": 32.694
+      "change": 30.99
     },
     {
       "symbol": "BANKUSDT",
-      "change": 21.622
+      "change": 24.324
     },
     {
       "symbol": "TOWNSUSDT",
-      "change": 19.811
+      "change": 23.208
     },
     {
       "symbol": "MIRAUSDT",
-      "change": 18.124
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 17.035
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 14.132
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 14.054
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "change": 13.897
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 11.18
+      "change": 18.081
     },
     {
       "symbol": "STRKUSDT",
-      "change": 10.263
+      "change": 15.989
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 15.598
+    },
+    {
+      "symbol": "BMTUSDT",
+      "change": 14.864
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "change": 14.493
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 14.439
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "change": 13.595
     }
   ],
   "current_day": 20809,
