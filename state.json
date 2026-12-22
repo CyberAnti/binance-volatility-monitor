@@ -159,7 +159,8 @@
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1797954273,
     "RANK:MEMEUSDT:NEW": 1797954273,
-    "RANK:GTCUSDT:NEW": 1797959943
+    "RANK:GTCUSDT:NEW": 1797959943,
+    "BANKUSDT:UP": 1797968639
   },
   "signals": [
     {
@@ -2374,49 +2375,72 @@
         }
       },
       "alerted_at": 1797909841
+    },
+    {
+      "symbol": "BANKUSDT",
+      "price": 0.0154,
+      "score": 91.2,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 8.450704225352101,
+      "m60": 9.219858156028371,
+      "vr": 2.738105996369279,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5571371320657869,
+      "expansion": 1.5333781137812692,
+      "rsi": 73.52145837747724,
+      "atr": 3.556457351122369,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1797967800000,
+      "results": {},
+      "alerted_at": 1797968639
     }
   ],
   "daily": 20809,
   "current": [
     {
       "symbol": "BANKUSDT",
-      "change": 23.423
+      "change": 40.541
     },
     {
       "symbol": "MIRAUSDT",
-      "change": 18.55
+      "change": 19.616
     },
     {
       "symbol": "BMTUSDT",
-      "change": 14.275
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 10.906
+      "change": 12.804
     },
     {
       "symbol": "MEMEUSDT",
       "change": 10.876
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 9.524
+      "symbol": "INITUSDT",
+      "change": 9.015
     },
     {
-      "symbol": "INITUSDT",
-      "change": 6.695
+      "symbol": "ALGOUSDT",
+      "change": 8.903
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 5.837
     },
     {
       "symbol": "GTCUSDT",
-      "change": 5.134
+      "change": 4.431
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 4.601
+      "change": 3.045
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.563
+      "change": 0.578
     }
   ],
   "current_day": 20809,
