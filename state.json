@@ -87,7 +87,7 @@
     "RANK:LINKUSDT:NEW": 1797891833,
     "RANK:STRKUSDT:RANK_UP": 1797827467,
     "RANK:MONUSDT:RANK_UP": 1797534064,
-    "RANK:BANKUSDT:NEW": 1797388146,
+    "RANK:BANKUSDT:NEW": 1797965279,
     "RANK:ARKUSDT:NEW": 1797368079,
     "RANK:ASTERUSDT:NEW": 1797853510,
     "RANK:ATUSDT:RANK_UP": 1797393471,
@@ -2379,44 +2379,44 @@
   "daily": 20809,
   "current": [
     {
+      "symbol": "BANKUSDT",
+      "change": 23.423
+    },
+    {
       "symbol": "MIRAUSDT",
-      "change": 24.478
+      "change": 18.55
     },
     {
       "symbol": "BMTUSDT",
-      "change": 12.362
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 11.712
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "change": 9.063
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 8.178
+      "change": 14.275
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 7.68
+      "change": 10.906
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "change": 10.876
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "change": 9.524
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 6.695
     },
     {
       "symbol": "GTCUSDT",
-      "change": 4.772
+      "change": 5.134
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 0.947
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": 0.36
+      "change": 4.601
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.022
+      "change": 0.563
     }
   ],
   "current_day": 20809,
