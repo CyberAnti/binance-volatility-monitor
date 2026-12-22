@@ -59,13 +59,12 @@
     "RANK:XPLUSDT:NEW": 1797660483,
     "RANK:ALGOUSDT:NEW": 1797954273,
     "RANK:HYPEUSDT:NEW": 1797863598,
-    "RANK:DOGEUSDT:NEW": 1797891833,
+    "RANK:DOGEUSDT:NEW": 1797974028,
     "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797971300,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
     "RANK:WLDUSDT:NEW": 1797896955,
-    "RANK:QNTUSDT:NEW": 1797368079,
     "RANK:INITUSDT:NEW": 1797909841,
     "RANK:ENAUSDT:RANK_UP": 1797717532,
     "ENAUSDT:UP": 1797715748,
@@ -85,10 +84,9 @@
     "RANK:AVAXUSDT:NEW": 1797385741,
     "RANK:UNIUSDT:RANK_UP": 1797856339,
     "RANK:LINKUSDT:NEW": 1797891833,
-    "RANK:STRKUSDT:RANK_UP": 1797827467,
+    "RANK:STRKUSDT:RANK_UP": 1797974028,
     "RANK:MONUSDT:RANK_UP": 1797534064,
     "RANK:BANKUSDT:NEW": 1797965279,
-    "RANK:ARKUSDT:NEW": 1797368079,
     "RANK:ASTERUSDT:NEW": 1797853510,
     "RANK:ATUSDT:RANK_UP": 1797393471,
     "RANK:DRAMBUSDT:NEW": 1797388146,
@@ -2397,7 +2395,13 @@
         "변동성 확장"
       ],
       "bar": 1797967800000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -5.844155844155841,
+          "high": 3.2467532467532534,
+          "low": -8.441558441558449
+        }
+      },
       "alerted_at": 1797968639
     },
     {
@@ -2430,43 +2434,43 @@
   "current": [
     {
       "symbol": "BANKUSDT",
-      "change": 29.73
-    },
-    {
-      "symbol": "MIRAUSDT",
-      "change": 22.942
+      "change": 27.928
     },
     {
       "symbol": "ZECUSDT",
-      "change": 15.88
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 13.834
+      "change": 24.336
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 13.057
+      "change": 22.734
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 11.077
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "change": 10.574
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 9.212
+      "symbol": "MIRAUSDT",
+      "change": 22.175
     },
     {
       "symbol": "STRKUSDT",
-      "change": 6.445
+      "change": 13.629
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": 6.428
+      "symbol": "MEMEUSDT",
+      "change": 12.085
+    },
+    {
+      "symbol": "BMTUSDT",
+      "change": 11.921
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "change": 9.627
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 9.397
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "change": 6.216
     }
   ],
   "current_day": 20809,
