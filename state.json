@@ -2380,43 +2380,43 @@
   "current": [
     {
       "symbol": "MIRAUSDT",
-      "change": 24.009
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 15.975
+      "change": 24.478
     },
     {
       "symbol": "BMTUSDT",
-      "change": 14.57
+      "change": 12.362
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 11.712
     },
     {
       "symbol": "MEMEUSDT",
-      "change": 12.085
+      "change": 9.063
     },
     {
       "symbol": "ALGOUSDT",
-      "change": 8.075
-    },
-    {
-      "symbol": "GTCUSDT",
-      "change": 2.634
+      "change": 8.178
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 2.151
+      "change": 7.68
     },
     {
-      "symbol": "TRXUSDT",
-      "change": 0.324
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 0.254
+      "symbol": "GTCUSDT",
+      "change": 4.772
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 0.203
+      "change": 0.947
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.36
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.022
     }
   ],
   "current_day": 20809,
