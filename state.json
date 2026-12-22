@@ -44,7 +44,7 @@
   ],
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1797827467,
-    "RANK:TRXUSDT:NEW": 1797839818,
+    "RANK:TRXUSDT:NEW": 1797959943,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797906792,
     "RANK:ARBUSDT:NEW": 1797834721,
@@ -159,7 +159,7 @@
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1797954273,
     "RANK:MEMEUSDT:NEW": 1797954273,
-    "RANK:GTCUSDT:NEW": 1797954273
+    "RANK:GTCUSDT:NEW": 1797959943
   },
   "signals": [
     {
@@ -2380,43 +2380,43 @@
   "current": [
     {
       "symbol": "MIRAUSDT",
-      "change": 23.369
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 16.115
+      "change": 24.009
     },
     {
       "symbol": "INITUSDT",
-      "change": 10.619
+      "change": 15.975
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": 8.696
+      "symbol": "BMTUSDT",
+      "change": 14.57
     },
     {
       "symbol": "MEMEUSDT",
-      "change": 8.157
+      "change": 12.085
     },
     {
-      "symbol": "MMTUSDT",
-      "change": 5.103
+      "symbol": "ALGOUSDT",
+      "change": 8.075
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 3.017
+      "symbol": "GTCUSDT",
+      "change": 2.634
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 1.382
+      "change": 2.151
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": 1.286
+      "symbol": "TRXUSDT",
+      "change": 0.324
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.616
+      "change": 0.254
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "change": 0.203
     }
   ],
   "current_day": 20809,
