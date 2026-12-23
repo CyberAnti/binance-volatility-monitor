@@ -60,7 +60,6 @@
     "RANK:ALGOUSDT:NEW": 1797989131,
     "RANK:HYPEUSDT:NEW": 1797863598,
     "RANK:DOGEUSDT:NEW": 1797974028,
-    "RANK:INJUSDT:NEW": 1797385741,
     "RANK:STRKUSDT:NEW": 1797971300,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
@@ -75,7 +74,6 @@
     "RANK:LTCUSDT:NEW": 1797954273,
     "RANK:LTCUSDT:RANK_UP": 1797396204,
     "RANK:ADAUSDT:NEW": 1797511705,
-    "RANK:ATUSDT:NEW": 1797385741,
     "RANK:BARDUSDT:NEW": 1797755179,
     "RANK:EDENUSDT:RANK_UP": 1797906792,
     "RANK:SUIUSDT:NEW": 1797831199,
@@ -86,13 +84,13 @@
     "RANK:LINKUSDT:NEW": 1797891833,
     "RANK:STRKUSDT:RANK_UP": 1797981589,
     "RANK:MONUSDT:RANK_UP": 1797534064,
-    "RANK:BANKUSDT:NEW": 1797965279,
+    "RANK:BANKUSDT:NEW": 1797992559,
     "RANK:ASTERUSDT:NEW": 1797853510,
     "RANK:ATUSDT:RANK_UP": 1797393471,
     "RANK:DRAMBUSDT:NEW": 1797388146,
     "RANK:LUMIAUSDT:NEW": 1797396204,
     "RANK:EWYBUSDT:NEW": 1797393471,
-    "RANK:HBARUSDT:NEW": 1797398748,
+    "RANK:HBARUSDT:NEW": 1797992559,
     "RANK:FFUSDT:RANK_UP": 1797561886,
     "RANK:WLDUSDT:RANK_UP": 1797650534,
     "RANK:EGLDUSDT:NEW": 1797776859,
@@ -160,7 +158,7 @@
     "RANK:GTCUSDT:NEW": 1797989131,
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1797971300,
-    "RANK:TOWNSUSDT:NEW": 1797979107,
+    "RANK:TOWNSUSDT:NEW": 1797992559,
     "RANK:XRPUSDT:NEW": 1797989131,
     "MIRAUSDT:DOWN": 1797989131
   },
@@ -2467,7 +2465,13 @@
         "저점 이탈"
       ],
       "bar": 1797988500000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -2.659176029962551,
+          "high": 0.5243445692883819,
+          "low": -2.9588014981273503
+        }
+      },
       "alerted_at": 1797989131
     }
   ],
@@ -2475,43 +2479,43 @@
   "current": [
     {
       "symbol": "MMTUSDT",
-      "change": 3.338
+      "change": 3.551
+    },
+    {
+      "symbol": "TOWNSUSDT",
+      "change": 1.878
     },
     {
       "symbol": "INITUSDT",
-      "change": 0.472
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 0.091
+      "change": 1.275
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.071
+      "change": 0.176
     },
     {
       "symbol": "UUSDT",
-      "change": 0.01
+      "change": 0.007
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": -0.191
+      "change": -0.724
     },
     {
-      "symbol": "GTCUSDT",
-      "change": -0.539
+      "symbol": "BANKUSDT",
+      "change": -0.73
     },
     {
-      "symbol": "HOMEUSDT",
-      "change": -0.946
+      "symbol": "ALGOUSDT",
+      "change": -1.545
     },
     {
-      "symbol": "XRPUSDT",
-      "change": -0.975
+      "symbol": "HBARUSDT",
+      "change": -1.849
     },
     {
       "symbol": "AVAXUSDT",
-      "change": -1.116
+      "change": -1.975
     }
   ],
   "current_day": 20810,
