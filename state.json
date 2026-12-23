@@ -44,15 +44,15 @@
   ],
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1798019390,
-    "RANK:TRXUSDT:NEW": 1797959943,
+    "RANK:TRXUSDT:NEW": 1798035556,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1798025275,
     "RANK:ARBUSDT:NEW": 1797834721,
-    "RANK:MONUSDT:NEW": 1797653641,
+    "RANK:MONUSDT:NEW": 1798035556,
     "RANK:UNIUSDT:NEW": 1797906792,
     "RANK:SPCXBUSDT:NEW": 1797878687,
     "RANK:TAOUSDT:NEW": 1797831199,
-    "RANK:UUSDT:NEW": 1797989131,
+    "RANK:UUSDT:NEW": 1798035556,
     "RANK:TRUMPUSDT:NEW": 1798014001,
     "RANK:PEPEUSDT:NEW": 1797834721,
     "RANK:MMTUSDT:NEW": 1798027992,
@@ -2521,43 +2521,43 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 93.57
+      "change": 93.858
     },
     {
       "symbol": "TOWNSUSDT",
-      "change": 8.92
+      "change": 7.668
+    },
+    {
+      "symbol": "MONUSDT",
+      "change": 6.307
     },
     {
       "symbol": "WLFIUSDT",
-      "change": 6.25
+      "change": 4.688
     },
     {
       "symbol": "MMTUSDT",
-      "change": 4.403
+      "change": 4.048
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 3.108
-    },
-    {
-      "symbol": "ASTERUSDT",
-      "change": 1.313
+      "change": 3.243
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": 0.921
+      "change": 0.974
     },
     {
-      "symbol": "TRUMPUSDT",
-      "change": 0.526
+      "symbol": "ASTERUSDT",
+      "change": 0.371
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 0.206
+      "symbol": "UUSDT",
+      "change": 0.054
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 0.201
+      "symbol": "TRXUSDT",
+      "change": 0.0
     }
   ],
   "current_day": 20810,
