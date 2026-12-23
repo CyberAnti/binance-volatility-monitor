@@ -83,7 +83,7 @@
     "RANK:LINKUSDT:NEW": 1797891833,
     "RANK:STRKUSDT:RANK_UP": 1797981589,
     "RANK:MONUSDT:RANK_UP": 1797534064,
-    "RANK:BANKUSDT:NEW": 1797992559,
+    "RANK:BANKUSDT:NEW": 1798005593,
     "RANK:ASTERUSDT:NEW": 1797853510,
     "RANK:HBARUSDT:NEW": 1797992559,
     "RANK:FFUSDT:RANK_UP": 1797561886,
@@ -2471,6 +2471,11 @@
           "return": -2.659176029962551,
           "high": 0.5243445692883819,
           "low": -2.9588014981273503
+        },
+        "4": {
+          "return": -3.3333333333333437,
+          "high": 0.5243445692883819,
+          "low": -4.344569288389522
         }
       },
       "alerted_at": 1797989131
@@ -2480,23 +2485,19 @@
   "current": [
     {
       "symbol": "TOWNSUSDT",
-      "change": 19.249
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 1.438
+      "change": 15.023
     },
     {
       "symbol": "MMTUSDT",
-      "change": 1.278
+      "change": 0.426
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.353
+      "change": 0.071
     },
     {
       "symbol": "UUSDT",
-      "change": 0.002
+      "change": -0.001
     },
     {
       "symbol": "RWUSDUSDT",
@@ -2504,19 +2505,23 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": -0.184
+      "change": -0.316
     },
     {
-      "symbol": "ENAUSDT",
-      "change": -1.066
-    },
-    {
-      "symbol": "TRUMPUSDT",
-      "change": -1.183
+      "symbol": "INITUSDT",
+      "change": -0.803
     },
     {
       "symbol": "ALGOUSDT",
-      "change": -1.364
+      "change": -0.909
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "change": -0.92
+    },
+    {
+      "symbol": "BANKUSDT",
+      "change": -1.46
     }
   ],
   "current_day": 20810,
