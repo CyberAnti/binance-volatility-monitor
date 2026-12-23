@@ -43,7 +43,7 @@
     }
   ],
   "cooldown": {
-    "RANK:ENAUSDT:NEW": 1797827467,
+    "RANK:ENAUSDT:NEW": 1798002393,
     "RANK:TRXUSDT:NEW": 1797959943,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1797906792,
@@ -69,10 +69,9 @@
     "ENAUSDT:UP": 1797715748,
     "RANK:FFUSDT:NEW": 1797733237,
     "RANK:EDENUSDT:NEW": 1797834721,
-    "RANK:INITUSDT:RANK_UP": 1797979107,
+    "RANK:INITUSDT:RANK_UP": 1798002393,
     "RANK:FETUSDT:NEW": 1797903737,
     "RANK:LTCUSDT:NEW": 1797954273,
-    "RANK:LTCUSDT:RANK_UP": 1797396204,
     "RANK:ADAUSDT:NEW": 1797511705,
     "RANK:BARDUSDT:NEW": 1797755179,
     "RANK:EDENUSDT:RANK_UP": 1797906792,
@@ -86,7 +85,6 @@
     "RANK:MONUSDT:RANK_UP": 1797534064,
     "RANK:BANKUSDT:NEW": 1797992559,
     "RANK:ASTERUSDT:NEW": 1797853510,
-    "RANK:LUMIAUSDT:NEW": 1797396204,
     "RANK:HBARUSDT:NEW": 1797992559,
     "RANK:FFUSDT:RANK_UP": 1797561886,
     "RANK:WLDUSDT:RANK_UP": 1797650534,
@@ -158,7 +156,7 @@
     "RANK:TOWNSUSDT:NEW": 1797992559,
     "RANK:XRPUSDT:NEW": 1797989131,
     "MIRAUSDT:DOWN": 1797989131,
-    "RANK:RWUSDUSDT:NEW": 1797995957
+    "RANK:RWUSDUSDT:NEW": 1798002393
   },
   "signals": [
     {
@@ -2482,43 +2480,43 @@
   "current": [
     {
       "symbol": "TOWNSUSDT",
-      "change": 17.527
+      "change": 19.249
+    },
+    {
+      "symbol": "INITUSDT",
+      "change": 1.438
     },
     {
       "symbol": "MMTUSDT",
-      "change": 3.48
+      "change": 1.278
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.212
+      "change": 0.353
     },
     {
       "symbol": "UUSDT",
       "change": 0.002
     },
     {
-      "symbol": "SPCXBUSDT",
-      "change": -0.408
+      "symbol": "RWUSDUSDT",
+      "change": -0.03
     },
     {
-      "symbol": "ALGOUSDT",
-      "change": -1.0
+      "symbol": "SPCXBUSDT",
+      "change": -0.184
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": -1.066
     },
     {
       "symbol": "TRUMPUSDT",
-      "change": -1.577
+      "change": -1.183
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": -1.715
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": -1.772
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": -1.793
+      "symbol": "ALGOUSDT",
+      "change": -1.364
     }
   ],
   "current_day": 20810,
