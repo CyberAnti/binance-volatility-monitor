@@ -52,12 +52,12 @@
     "RANK:UNIUSDT:NEW": 1797906792,
     "RANK:SPCXBUSDT:NEW": 1797878687,
     "RANK:TAOUSDT:NEW": 1797831199,
-    "RANK:UUSDT:NEW": 1797839818,
+    "RANK:UUSDT:NEW": 1797989131,
     "RANK:TRUMPUSDT:NEW": 1797860333,
     "RANK:PEPEUSDT:NEW": 1797834721,
-    "RANK:MMTUSDT:NEW": 1797896955,
+    "RANK:MMTUSDT:NEW": 1797989131,
     "RANK:XPLUSDT:NEW": 1797660483,
-    "RANK:ALGOUSDT:NEW": 1797954273,
+    "RANK:ALGOUSDT:NEW": 1797989131,
     "RANK:HYPEUSDT:NEW": 1797863598,
     "RANK:DOGEUSDT:NEW": 1797974028,
     "RANK:INJUSDT:NEW": 1797385741,
@@ -81,7 +81,7 @@
     "RANK:SUIUSDT:NEW": 1797831199,
     "INITUSDT:UP": 1797699358,
     "RANK:NEARUSDT:NEW": 1797834721,
-    "RANK:AVAXUSDT:NEW": 1797385741,
+    "RANK:AVAXUSDT:NEW": 1797989131,
     "RANK:UNIUSDT:RANK_UP": 1797856339,
     "RANK:LINKUSDT:NEW": 1797891833,
     "RANK:STRKUSDT:RANK_UP": 1797981589,
@@ -128,7 +128,7 @@
     "RANK:WOOUSDT:RANK_UP": 1797730497,
     "RANK:UUSDT:RANK_UP": 1797733237,
     "RANK:WOOUSDT:NEW": 1797752273,
-    "RANK:TRXUSDT:RANK_UP": 1797860333,
+    "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
     "RANK:BNBUSDT:NEW": 1797883883,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
@@ -157,10 +157,12 @@
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1797954273,
     "RANK:MEMEUSDT:NEW": 1797954273,
-    "RANK:GTCUSDT:NEW": 1797959943,
+    "RANK:GTCUSDT:NEW": 1797989131,
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1797971300,
-    "RANK:TOWNSUSDT:NEW": 1797979107
+    "RANK:TOWNSUSDT:NEW": 1797979107,
+    "RANK:XRPUSDT:NEW": 1797989131,
+    "MIRAUSDT:DOWN": 1797989131
   },
   "signals": [
     {
@@ -2437,52 +2439,79 @@
           "return": 7.092907092907086,
           "high": 8.719851576994419,
           "low": -4.352790067075785
+        },
+        "4": {
+          "return": 9.633223918938194,
+          "high": 20.593692022263443,
+          "low": -4.352790067075785
         }
       },
       "alerted_at": 1797971300
+    },
+    {
+      "symbol": "MIRAUSDT",
+      "price": 0.0267,
+      "score": 80.3,
+      "mode": "SPOT",
+      "direction": "DOWN",
+      "m15": -4.608788853161839,
+      "m60": -3.7837837837837784,
+      "vr": 2.9984964256081756,
+      "oi": null,
+      "funding": null,
+      "buy": 0.453274497020968,
+      "expansion": 1.1806696623909914,
+      "rsi": 35.38379679566643,
+      "atr": 3.36631239626152,
+      "tags": [
+        "저점 이탈"
+      ],
+      "bar": 1797988500000,
+      "results": {},
+      "alerted_at": 1797989131
     }
   ],
   "daily": 20810,
   "current": [
     {
+      "symbol": "MMTUSDT",
+      "change": 3.338
+    },
+    {
       "symbol": "INITUSDT",
-      "change": 0.669
+      "change": 0.472
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 0.161
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 0.135
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "change": 0.125
-    },
-    {
-      "symbol": "BNBUSDT",
-      "change": 0.065
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 0.046
+      "symbol": "ALGOUSDT",
+      "change": 0.091
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.0
+      "change": 0.071
     },
     {
-      "symbol": "ARBUSDT",
-      "change": 0.0
+      "symbol": "UUSDT",
+      "change": 0.01
     },
     {
-      "symbol": "TRUMPUSDT",
-      "change": 0.0
+      "symbol": "SPCXBUSDT",
+      "change": -0.191
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": 0.0
+      "symbol": "GTCUSDT",
+      "change": -0.539
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": -0.946
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": -0.975
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "change": -1.116
     }
   ],
   "current_day": 20810,
