@@ -87,14 +87,13 @@
     "RANK:BANKUSDT:NEW": 1797992559,
     "RANK:ASTERUSDT:NEW": 1797853510,
     "RANK:ATUSDT:RANK_UP": 1797393471,
-    "RANK:DRAMBUSDT:NEW": 1797388146,
     "RANK:LUMIAUSDT:NEW": 1797396204,
     "RANK:EWYBUSDT:NEW": 1797393471,
     "RANK:HBARUSDT:NEW": 1797992559,
     "RANK:FFUSDT:RANK_UP": 1797561886,
     "RANK:WLDUSDT:RANK_UP": 1797650534,
     "RANK:EGLDUSDT:NEW": 1797776859,
-    "RANK:ETHUSDT:NEW": 1797730497,
+    "RANK:ETHUSDT:NEW": 1797995957,
     "BARDUSDT:DOWN": 1797517848,
     "RANK:FILUSDT:NEW": 1797629642,
     "RANK:MOVRUSDT:NEW": 1797534064,
@@ -150,7 +149,7 @@
     "RANK:HUMAUSDT:NEW": 1797913440,
     "RANK:KATUSDT:NEW": 1797869947,
     "RANK:SPCXBUSDT:RANK_UP": 1797881385,
-    "RANK:BTCUSDT:NEW": 1797913440,
+    "RANK:BTCUSDT:NEW": 1797995957,
     "AAVEUSDT:UP": 1797909841,
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1797954273,
@@ -160,7 +159,8 @@
     "ZECUSDT:UP": 1797971300,
     "RANK:TOWNSUSDT:NEW": 1797992559,
     "RANK:XRPUSDT:NEW": 1797989131,
-    "MIRAUSDT:DOWN": 1797989131
+    "MIRAUSDT:DOWN": 1797989131,
+    "RANK:RWUSDUSDT:NEW": 1797995957
   },
   "signals": [
     {
@@ -2372,6 +2372,11 @@
           "return": -2.0790912013717744,
           "high": 0.15003750937734317,
           "low": -2.389883185081987
+        },
+        "24": {
+          "return": -3.7402207694780976,
+          "high": 2.775693923480871,
+          "low": -5.0691244239631335
         }
       },
       "alerted_at": 1797909841
@@ -2478,44 +2483,44 @@
   "daily": 20810,
   "current": [
     {
-      "symbol": "MMTUSDT",
-      "change": 3.551
-    },
-    {
       "symbol": "TOWNSUSDT",
-      "change": 1.878
+      "change": 18.466
     },
     {
-      "symbol": "INITUSDT",
-      "change": 1.275
+      "symbol": "MMTUSDT",
+      "change": 2.06
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.176
+      "change": 0.282
     },
     {
       "symbol": "UUSDT",
       "change": 0.007
     },
     {
-      "symbol": "SPCXBUSDT",
-      "change": -0.724
+      "symbol": "BANKUSDT",
+      "change": 0.0
     },
     {
-      "symbol": "BANKUSDT",
-      "change": -0.73
+      "symbol": "RWUSDUSDT",
+      "change": -0.01
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": -0.448
     },
     {
       "symbol": "ALGOUSDT",
-      "change": -1.545
+      "change": -1.364
     },
     {
-      "symbol": "HBARUSDT",
-      "change": -1.849
+      "symbol": "ETHUSDT",
+      "change": -1.718
     },
     {
-      "symbol": "AVAXUSDT",
-      "change": -1.975
+      "symbol": "BTCUSDT",
+      "change": -1.787
     }
   ],
   "current_day": 20810,
