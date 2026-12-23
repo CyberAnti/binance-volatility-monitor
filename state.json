@@ -111,7 +111,7 @@
     "PEPEUSDT:UP": 1797641496,
     "SOLUSDT:UP": 1797641496,
     "RANK:DOGEUSDT:RANK_UP": 1797701305,
-    "RANK:ONDOUSDT:NEW": 1798025275,
+    "RANK:ONDOUSDT:NEW": 1798049716,
     "RANK:ETHUSDT:RANK_UP": 1797645094,
     "RANK:BCHUSDT:NEW": 1797773641,
     "RANK:BCHUSDT:RANK_UP": 1797903737,
@@ -2558,27 +2558,27 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 76.679
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 13.919
+      "change": 77.351
     },
     {
       "symbol": "TOWNSUSDT",
-      "change": 10.798
+      "change": 10.016
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 7.973
     },
     {
       "symbol": "WLDUSDT",
-      "change": 6.104
+      "change": 5.382
     },
     {
       "symbol": "ENAUSDT",
-      "change": 3.938
+      "change": 4.758
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": 3.731
+      "change": 3.876
     },
     {
       "symbol": "MMTUSDT",
@@ -2586,15 +2586,15 @@
     },
     {
       "symbol": "MONUSDT",
-      "change": 3.085
+      "change": 2.947
     },
     {
       "symbol": "WLFIUSDT",
       "change": 1.563
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 0.866
+      "symbol": "ONDOUSDT",
+      "change": 0.953
     }
   ],
   "current_day": 20810,
