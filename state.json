@@ -154,11 +154,12 @@
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1797971300,
     "RANK:TOWNSUSDT:NEW": 1797992559,
-    "RANK:XRPUSDT:NEW": 1798009134,
+    "RANK:XRPUSDT:NEW": 1798016126,
     "MIRAUSDT:DOWN": 1797989131,
     "RANK:RWUSDUSDT:NEW": 1798014001,
     "RANK:INJUSDT:NEW": 1798009134,
-    "RANK:DIAUSDT:NEW": 1798014001
+    "RANK:DIAUSDT:NEW": 1798014001,
+    "RANK:TRUMPUSDT:RANK_UP": 1798016126
   },
   "signals": [
     {
@@ -2487,43 +2488,43 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 155.95
+      "change": 76.104
     },
     {
       "symbol": "TOWNSUSDT",
-      "change": 22.692
+      "change": 19.718
     },
     {
       "symbol": "MMTUSDT",
-      "change": 1.136
+      "change": 3.125
     },
     {
       "symbol": "TRXUSDT",
       "change": 0.459
     },
     {
+      "symbol": "TRUMPUSDT",
+      "change": 0.131
+    },
+    {
       "symbol": "SPCXBUSDT",
-      "change": 0.276
+      "change": 0.079
     },
     {
       "symbol": "UUSDT",
-      "change": -0.006
+      "change": 0.001
     },
     {
       "symbol": "RWUSDUSDT",
       "change": -0.06
     },
     {
-      "symbol": "TRUMPUSDT",
-      "change": -0.263
-    },
-    {
       "symbol": "ONDOUSDT",
       "change": -0.508
     },
     {
-      "symbol": "STRKUSDT",
-      "change": -0.809
+      "symbol": "XRPUSDT",
+      "change": -1.077
     }
   ],
   "current_day": 20810,
