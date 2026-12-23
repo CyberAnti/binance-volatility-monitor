@@ -2573,43 +2573,43 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 89.155
+      "change": 91.939
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 10.541
-    },
-    {
-      "symbol": "TOWNSUSDT",
-      "change": 5.79
+      "change": 12.027
     },
     {
       "symbol": "MMTUSDT",
-      "change": 3.551
+      "change": 7.244
+    },
+    {
+      "symbol": "TOWNSUSDT",
+      "change": 6.573
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 5.019
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 4.676
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": 4.043
     },
     {
       "symbol": "WLDUSDT",
       "change": 3.454
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 3.232
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 3.199
-    },
-    {
-      "symbol": "XPLUSDT",
-      "change": 3.135
-    },
-    {
       "symbol": "ONDOUSDT",
-      "change": 2.414
+      "change": 2.859
     },
     {
       "symbol": "SPCXBUSDT",
-      "change": 2.159
+      "change": 2.402
     }
   ],
   "current_day": 20810,
