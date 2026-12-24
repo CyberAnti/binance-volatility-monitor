@@ -78,7 +78,7 @@
     "RANK:SUIUSDT:NEW": 1797831199,
     "INITUSDT:UP": 1797699358,
     "RANK:NEARUSDT:NEW": 1797834721,
-    "RANK:AVAXUSDT:NEW": 1797989131,
+    "RANK:AVAXUSDT:NEW": 1798079574,
     "RANK:UNIUSDT:RANK_UP": 1798076820,
     "RANK:LINKUSDT:NEW": 1798076820,
     "RANK:STRKUSDT:RANK_UP": 1797981589,
@@ -112,7 +112,7 @@
     "SOLUSDT:UP": 1797641496,
     "RANK:DOGEUSDT:RANK_UP": 1797701305,
     "RANK:ONDOUSDT:NEW": 1798076820,
-    "RANK:ETHUSDT:RANK_UP": 1797645094,
+    "RANK:ETHUSDT:RANK_UP": 1798079574,
     "RANK:BCHUSDT:NEW": 1797773641,
     "RANK:BCHUSDT:RANK_UP": 1797903737,
     "RANK:XPLUSDT:RANK_UP": 1797656031,
@@ -2578,43 +2578,43 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 20.385
+      "change": 9.28
     },
     {
       "symbol": "UNIUSDT",
-      "change": 0.574
+      "change": 1.148
+    },
+    {
+      "symbol": "LINKUSDT",
+      "change": 1.089
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": 0.829
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 0.554
     },
     {
       "symbol": "PEPEUSDT",
       "change": 0.514
     },
     {
-      "symbol": "LINKUSDT",
-      "change": 0.389
-    },
-    {
       "symbol": "ONDOUSDT",
       "change": 0.371
     },
     {
-      "symbol": "TAOUSDT",
-      "change": 0.355
+      "symbol": "BTCUSDT",
+      "change": 0.366
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "change": 0.359
     },
     {
       "symbol": "HYPEUSDT",
-      "change": 0.264
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 0.212
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "change": 0.148
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 0.124
+      "change": 0.22
     }
   ],
   "current_day": 20811,
