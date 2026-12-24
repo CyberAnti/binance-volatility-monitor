@@ -58,8 +58,8 @@
     "RANK:MMTUSDT:NEW": 1798027992,
     "RANK:XPLUSDT:NEW": 1798060857,
     "RANK:ALGOUSDT:NEW": 1797989131,
-    "RANK:HYPEUSDT:NEW": 1798076820,
-    "RANK:DOGEUSDT:NEW": 1797974028,
+    "RANK:HYPEUSDT:NEW": 1798086342,
+    "RANK:DOGEUSDT:NEW": 1798086342,
     "RANK:STRKUSDT:NEW": 1798014001,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
@@ -154,7 +154,7 @@
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1797971300,
     "RANK:TOWNSUSDT:NEW": 1797992559,
-    "RANK:XRPUSDT:NEW": 1798016126,
+    "RANK:XRPUSDT:NEW": 1798086342,
     "MIRAUSDT:DOWN": 1797989131,
     "RANK:RWUSDUSDT:NEW": 1798038758,
     "RANK:INJUSDT:NEW": 1798022865,
@@ -164,7 +164,8 @@
     "MEMEUSDT:UP": 1798022865,
     "RANK:WLFIUSDT:NEW": 1798066455,
     "RANK:HOMEUSDT:RANK_UP": 1798038758,
-    "SPCXBUSDT:UP": 1798038758
+    "SPCXBUSDT:UP": 1798038758,
+    "RANK:RVNUSDT:NEW": 1798086342
   },
   "signals": [
     {
@@ -2578,43 +2579,43 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 11.511
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 1.303
+      "change": 10.598
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 1.114
+      "change": 2.537
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": 1.126
+    },
+    {
+      "symbol": "RVNUSDT",
+      "change": 1.031
     },
     {
       "symbol": "UNIUSDT",
-      "change": 0.895
+      "change": 0.964
     },
     {
-      "symbol": "LINKUSDT",
-      "change": 0.531
+      "symbol": "XRPUSDT",
+      "change": 0.748
     },
     {
-      "symbol": "SPCXBUSDT",
-      "change": 0.424
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 0.281
+      "symbol": "DOGEUSDT",
+      "change": 0.522
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 0.257
+      "change": 0.514
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 0.233
+      "symbol": "HYPEUSDT",
+      "change": 0.513
     },
     {
-      "symbol": "TRXUSDT",
-      "change": 0.176
+      "symbol": "LINKUSDT",
+      "change": 0.492
     }
   ],
   "current_day": 20811,
