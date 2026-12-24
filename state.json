@@ -43,7 +43,7 @@
     }
   ],
   "cooldown": {
-    "RANK:ENAUSDT:NEW": 1798041652,
+    "RANK:ENAUSDT:NEW": 1798101571,
     "RANK:TRXUSDT:NEW": 1798082688,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1798098216,
@@ -60,7 +60,7 @@
     "RANK:ALGOUSDT:NEW": 1797989131,
     "RANK:HYPEUSDT:NEW": 1798086342,
     "RANK:DOGEUSDT:NEW": 1798086342,
-    "RANK:STRKUSDT:NEW": 1798089869,
+    "RANK:STRKUSDT:NEW": 1798101571,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
     "RANK:WLDUSDT:NEW": 1798082688,
@@ -162,7 +162,7 @@
     "RANK:TRUMPUSDT:RANK_UP": 1798016126,
     "RANK:ONDOUSDT:RANK_UP": 1798082688,
     "MEMEUSDT:UP": 1798022865,
-    "RANK:WLFIUSDT:NEW": 1798089869,
+    "RANK:WLFIUSDT:NEW": 1798101571,
     "RANK:HOMEUSDT:RANK_UP": 1798038758,
     "SPCXBUSDT:UP": 1798038758,
     "RANK:RVNUSDT:NEW": 1798086342
@@ -2594,51 +2594,57 @@
         "변동성 확장"
       ],
       "bar": 1798097400000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 2.2956841138659367,
+          "high": 3.673094582185499,
+          "low": -0.2754820936639035
+        }
+      },
       "alerted_at": 1798098216
     }
   ],
   "daily": 20811,
   "current": [
     {
-      "symbol": "MMTUSDT",
-      "change": 4.778
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 3.436
+      "symbol": "ENAUSDT",
+      "change": 4.754
     },
     {
       "symbol": "ARBUSDT",
-      "change": 2.977
+      "change": 4.651
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": 2.847
+      "symbol": "PUMPUSDT",
+      "change": 4.545
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 4.429
     },
     {
       "symbol": "UNIUSDT",
-      "change": 2.571
+      "change": 4.201
     },
     {
-      "symbol": "DIAUSDT",
-      "change": 2.13
+      "symbol": "ONDOUSDT",
+      "change": 3.403
     },
     {
-      "symbol": "ZECUSDT",
-      "change": 1.922
-    },
-    {
-      "symbol": "XRPUSDT",
-      "change": 1.819
+      "symbol": "WLFIUSDT",
+      "change": 3.077
     },
     {
       "symbol": "ETHUSDT",
-      "change": 1.684
+      "change": 2.775
     },
     {
-      "symbol": "HYPEUSDT",
-      "change": 1.628
+      "symbol": "MMTUSDT",
+      "change": 2.721
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": 2.694
     }
   ],
   "current_day": 20811,
