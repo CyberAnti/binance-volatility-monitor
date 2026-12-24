@@ -141,7 +141,7 @@
     "RANK:HUMAUSDT:NEW": 1797913440,
     "RANK:KATUSDT:NEW": 1797869947,
     "RANK:SPCXBUSDT:RANK_UP": 1798022865,
-    "RANK:BTCUSDT:NEW": 1798121790,
+    "RANK:BTCUSDT:NEW": 1798141583,
     "AAVEUSDT:UP": 1797909841,
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1798104895,
@@ -2695,43 +2695,43 @@
   "current": [
     {
       "symbol": "STRKUSDT",
-      "change": 17.499
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 9.495
+      "change": 17.117
     },
     {
       "symbol": "BABYUSDT",
-      "change": 8.836
+      "change": 10.345
     },
     {
-      "symbol": "ZILUSDT",
-      "change": 8.155
+      "symbol": "BMTUSDT",
+      "change": 9.426
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 7.301
+      "change": 7.552
+    },
+    {
+      "symbol": "ZILUSDT",
+      "change": 6.602
     },
     {
       "symbol": "ZECUSDT",
-      "change": 5.907
+      "change": 6.216
     },
     {
       "symbol": "MMTUSDT",
-      "change": 4.38
+      "change": 5.441
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 3.841
-    },
-    {
-      "symbol": "XRPUSDT",
-      "change": 3.586
+      "change": 2.85
     },
     {
       "symbol": "HBARUSDT",
-      "change": 3.352
+      "change": 2.805
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 2.779
     }
   ],
   "current_day": 20811,
