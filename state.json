@@ -83,7 +83,7 @@
     "RANK:STRKUSDT:RANK_UP": 1797981589,
     "RANK:BANKUSDT:NEW": 1798005593,
     "RANK:ASTERUSDT:NEW": 1798031956,
-    "RANK:HBARUSDT:NEW": 1798139027,
+    "RANK:HBARUSDT:NEW": 1798152129,
     "RANK:FFUSDT:RANK_UP": 1797561886,
     "RANK:WLDUSDT:RANK_UP": 1798060857,
     "RANK:EGLDUSDT:NEW": 1797776859,
@@ -148,7 +148,7 @@
     "RANK:MEMEUSDT:NEW": 1797954273,
     "RANK:GTCUSDT:NEW": 1797989131,
     "BANKUSDT:UP": 1797968639,
-    "ZECUSDT:UP": 1797971300,
+    "ZECUSDT:UP": 1798152129,
     "RANK:TOWNSUSDT:NEW": 1797992559,
     "RANK:XRPUSDT:NEW": 1798143918,
     "MIRAUSDT:DOWN": 1797989131,
@@ -2690,49 +2690,73 @@
         }
       },
       "alerted_at": 1798124761
+    },
+    {
+      "symbol": "ZECUSDT",
+      "price": 809.2,
+      "score": 87.4,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 4.090558271160294,
+      "m60": 6.726457399103136,
+      "vr": 6.738733278810293,
+      "oi": null,
+      "funding": null,
+      "buy": 0.6036936851874684,
+      "expansion": 1.262222245199531,
+      "rsi": 76.0358307134512,
+      "atr": 1.4493341230048202,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "RSI 과열 주의"
+      ],
+      "bar": 1798151400000,
+      "results": {},
+      "alerted_at": 1798152129
     }
   ],
   "daily": 20811,
   "current": [
     {
       "symbol": "GALAUSDT",
-      "change": 22.881
+      "change": 21.55
     },
     {
       "symbol": "STRKUSDT",
-      "change": 18.352
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 10.178
-    },
-    {
-      "symbol": "BABYUSDT",
-      "change": 9.052
+      "change": 19.877
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 8.16
+      "change": 11.31
     },
     {
       "symbol": "ZECUSDT",
-      "change": 6.959
+      "change": 10.86
+    },
+    {
+      "symbol": "BMTUSDT",
+      "change": 9.495
+    },
+    {
+      "symbol": "BABYUSDT",
+      "change": 9.483
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 6.939
-    },
-    {
-      "symbol": "MMTUSDT",
-      "change": 4.048
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 3.163
+      "change": 5.204
     },
     {
       "symbol": "XRPUSDT",
-      "change": 2.928
+      "change": 4.36
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 4.053
+    },
+    {
+      "symbol": "HBARUSDT",
+      "change": 3.9
     }
   ],
   "current_day": 20811,
