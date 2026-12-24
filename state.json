@@ -1,45 +1,45 @@
 {
-  "day": 20810,
+  "day": 20811,
   "previous": [
     {
-      "symbol": "ZECUSDT",
-      "change": 28.17109144542773
-    },
-    {
-      "symbol": "BANKUSDT",
-      "change": 23.42342342342343
-    },
-    {
-      "symbol": "TOWNSUSDT",
-      "change": 20.566037735849065
-    },
-    {
-      "symbol": "MIRAUSDT",
-      "change": 17.185501066098084
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 16.769293924466353
-    },
-    {
-      "symbol": "INITUSDT",
-      "change": 15.379336964446534
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "change": 14.803625377643503
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 13.768115942028981
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 13.686534216335545
+      "symbol": "DIAUSDT",
+      "change": 89.2514395393474
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 13.517665130568357
+      "change": 9.054054054054061
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 6.235741444866916
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 3.6144578313253017
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 3.445447087776854
+    },
+    {
+      "symbol": "XPLUSDT",
+      "change": 3.4240924092409086
+    },
+    {
+      "symbol": "TOWNSUSDT",
+      "change": 2.8169014084507005
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "change": 2.7318932655654438
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "change": 2.4218492925304425
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "change": 1.5625
     }
   ],
   "cooldown": {
@@ -2569,50 +2569,50 @@
       "alerted_at": 1798038758
     }
   ],
-  "daily": 20810,
+  "daily": 20811,
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 89.827
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 10.0
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 6.16
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 3.774
-    },
-    {
-      "symbol": "XPLUSDT",
-      "change": 3.754
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": 3.213
-    },
-    {
-      "symbol": "TOWNSUSDT",
-      "change": 2.973
-    },
-    {
-      "symbol": "ONDOUSDT",
-      "change": 2.478
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "change": 2.461
+      "change": 3.144
     },
     {
       "symbol": "WLFIUSDT",
-      "change": 1.563
+      "change": 1.538
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 0.867
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 0.504
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change": 0.396
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 0.344
+    },
+    {
+      "symbol": "SKYUSDT",
+      "change": 0.245
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": 0.178
+    },
+    {
+      "symbol": "ADAUSDT",
+      "change": 0.157
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 0.108
     }
   ],
-  "current_day": 20810,
+  "current_day": 20811,
   "version": "1.1",
   "report_version": "1.1",
   "upgrade_version": "1.5",
