@@ -60,7 +60,7 @@
     "RANK:ALGOUSDT:NEW": 1797989131,
     "RANK:HYPEUSDT:NEW": 1798086342,
     "RANK:DOGEUSDT:NEW": 1798086342,
-    "RANK:STRKUSDT:NEW": 1798014001,
+    "RANK:STRKUSDT:NEW": 1798089869,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
     "RANK:WLDUSDT:NEW": 1798082688,
@@ -89,7 +89,7 @@
     "RANK:FFUSDT:RANK_UP": 1797561886,
     "RANK:WLDUSDT:RANK_UP": 1798060857,
     "RANK:EGLDUSDT:NEW": 1797776859,
-    "RANK:ETHUSDT:NEW": 1798076820,
+    "RANK:ETHUSDT:NEW": 1798089869,
     "BARDUSDT:DOWN": 1797517848,
     "RANK:FILUSDT:NEW": 1797629642,
     "RANK:MOVRUSDT:NEW": 1797534064,
@@ -162,7 +162,7 @@
     "RANK:TRUMPUSDT:RANK_UP": 1798016126,
     "RANK:ONDOUSDT:RANK_UP": 1798082688,
     "MEMEUSDT:UP": 1798022865,
-    "RANK:WLFIUSDT:NEW": 1798066455,
+    "RANK:WLFIUSDT:NEW": 1798089869,
     "RANK:HOMEUSDT:RANK_UP": 1798038758,
     "SPCXBUSDT:UP": 1798038758,
     "RANK:RVNUSDT:NEW": 1798086342
@@ -2579,43 +2579,43 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 10.598
+      "change": 8.114
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 1.815
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "change": 1.538
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 2.537
+      "change": 1.3
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 1.194
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": 1.135
     },
     {
       "symbol": "TAOUSDT",
       "change": 1.126
     },
     {
-      "symbol": "RVNUSDT",
-      "change": 1.031
+      "symbol": "HYPEUSDT",
+      "change": 1.041
     },
     {
-      "symbol": "UNIUSDT",
-      "change": 0.964
-    },
-    {
-      "symbol": "XRPUSDT",
-      "change": 0.748
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change": 0.522
+      "symbol": "ETHUSDT",
+      "change": 0.826
     },
     {
       "symbol": "PEPEUSDT",
-      "change": 0.514
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": 0.513
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 0.492
+      "change": 0.771
     }
   ],
   "current_day": 20811,
