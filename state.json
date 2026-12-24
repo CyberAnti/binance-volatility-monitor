@@ -2720,43 +2720,43 @@
   "current": [
     {
       "symbol": "GALAUSDT",
-      "change": 21.55
+      "change": 22.034
     },
     {
       "symbol": "STRKUSDT",
-      "change": 19.877
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 11.31
+      "change": 20.022
     },
     {
       "symbol": "ZECUSDT",
-      "change": 10.86
+      "change": 12.151
     },
     {
-      "symbol": "BMTUSDT",
-      "change": 9.495
+      "symbol": "PUMPUSDT",
+      "change": 11.99
     },
     {
       "symbol": "BABYUSDT",
-      "change": 9.483
+      "change": 10.991
+    },
+    {
+      "symbol": "BMTUSDT",
+      "change": 8.948
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 5.204
-    },
-    {
-      "symbol": "XRPUSDT",
-      "change": 4.36
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 4.053
+      "change": 4.833
     },
     {
       "symbol": "HBARUSDT",
-      "change": 3.9
+      "change": 4.47
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": 4.321
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 4.227
     }
   ],
   "current_day": 20811,
