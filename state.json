@@ -44,13 +44,13 @@
   ],
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1798041652,
-    "RANK:TRXUSDT:NEW": 1798035556,
+    "RANK:TRXUSDT:NEW": 1798082688,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1798055819,
     "RANK:ARBUSDT:NEW": 1797834721,
     "RANK:MONUSDT:NEW": 1798035556,
     "RANK:UNIUSDT:NEW": 1797906792,
-    "RANK:SPCXBUSDT:NEW": 1798076820,
+    "RANK:SPCXBUSDT:NEW": 1798082688,
     "RANK:TAOUSDT:NEW": 1797831199,
     "RANK:UUSDT:NEW": 1798035556,
     "RANK:TRUMPUSDT:NEW": 1798014001,
@@ -63,7 +63,7 @@
     "RANK:STRKUSDT:NEW": 1798014001,
     "RANK:PEPEUSDT:RANK_UP": 1797839818,
     "RANK:SOLUSDT:NEW": 1797834721,
-    "RANK:WLDUSDT:NEW": 1798041652,
+    "RANK:WLDUSDT:NEW": 1798082688,
     "RANK:INITUSDT:NEW": 1797999224,
     "RANK:ENAUSDT:RANK_UP": 1798068994,
     "ENAUSDT:UP": 1797715748,
@@ -160,7 +160,7 @@
     "RANK:INJUSDT:NEW": 1798022865,
     "RANK:DIAUSDT:NEW": 1798014001,
     "RANK:TRUMPUSDT:RANK_UP": 1798016126,
-    "RANK:ONDOUSDT:RANK_UP": 1798019390,
+    "RANK:ONDOUSDT:RANK_UP": 1798082688,
     "MEMEUSDT:UP": 1798022865,
     "RANK:WLFIUSDT:NEW": 1798066455,
     "RANK:HOMEUSDT:RANK_UP": 1798038758,
@@ -2578,43 +2578,43 @@
   "current": [
     {
       "symbol": "DIAUSDT",
-      "change": 9.28
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 1.148
-    },
-    {
-      "symbol": "LINKUSDT",
-      "change": 1.089
+      "change": 11.511
     },
     {
       "symbol": "TAOUSDT",
-      "change": 0.829
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 0.554
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "change": 0.514
+      "change": 1.303
     },
     {
       "symbol": "ONDOUSDT",
-      "change": 0.371
+      "change": 1.114
     },
     {
-      "symbol": "BTCUSDT",
-      "change": 0.366
+      "symbol": "UNIUSDT",
+      "change": 0.895
     },
     {
-      "symbol": "AVAXUSDT",
-      "change": 0.359
+      "symbol": "LINKUSDT",
+      "change": 0.531
     },
     {
-      "symbol": "HYPEUSDT",
-      "change": 0.22
+      "symbol": "SPCXBUSDT",
+      "change": 0.424
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 0.281
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 0.257
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 0.233
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.176
     }
   ],
   "current_day": 20811,
