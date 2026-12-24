@@ -136,7 +136,7 @@
     "EDENUSDT:UP": 1797834721,
     "RANK:ZKUSDT:NEW": 1797894643,
     "RANK:AAVEUSDT:NEW": 1798114471,
-    "RANK:HOMEUSDT:NEW": 1798031956,
+    "RANK:HOMEUSDT:NEW": 1798130786,
     "RANK:PHAUSDT:NEW": 1797853510,
     "RANK:ASTERUSDT:RANK_UP": 1797860333,
     "RANK:ZKUSDT:RANK_UP": 1797863598,
@@ -2686,43 +2686,43 @@
   "current": [
     {
       "symbol": "STRKUSDT",
-      "change": 17.045
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 10.451
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 9.664
+      "change": 22.781
     },
     {
       "symbol": "ZILUSDT",
-      "change": 9.612
+      "change": 12.621
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "change": 10.057
+    },
+    {
+      "symbol": "BMTUSDT",
+      "change": 9.563
     },
     {
       "symbol": "ZECUSDT",
-      "change": 7.843
+      "change": 8.826
     },
     {
-      "symbol": "INJUSDT",
-      "change": 6.136
-    },
-    {
-      "symbol": "XRPUSDT",
-      "change": 5.637
+      "symbol": "HOMEUSDT",
+      "change": 6.444
     },
     {
       "symbol": "BTCUSDT",
-      "change": 4.978
+      "change": 6.04
+    },
+    {
+      "symbol": "INJUSDT",
+      "change": 5.397
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": 5.263
     },
     {
       "symbol": "ENAUSDT",
-      "change": 4.358
-    },
-    {
-      "symbol": "ADAUSDT",
-      "change": 4.31
+      "change": 4.675
     }
   ],
   "current_day": 20811,
