@@ -107,7 +107,7 @@
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
-    "RANK:BNBUSDT:NEW": 1798238324,
+    "RANK:BNBUSDT:NEW": 1798242675,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
@@ -2835,7 +2835,13 @@
         "고점 돌파"
       ],
       "bar": 1798237800000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 7.407407407407418,
+          "high": 9.700176366843039,
+          "low": -2.4691358024691357
+        }
+      },
       "alerted_at": 1798238324
     },
     {
@@ -2867,43 +2873,43 @@
   "current": [
     {
       "symbol": "ATUSDT",
-      "change": 36.782
+      "change": 37.011
     },
     {
       "symbol": "CATIUSDT",
-      "change": 22.984
+      "change": 21.845
     },
     {
       "symbol": "SUPERUSDT",
-      "change": 13.043
+      "change": 12.935
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 8.905
+      "change": 9.266
     },
     {
       "symbol": "TAOUSDT",
-      "change": 2.905
+      "change": 2.608
     },
     {
       "symbol": "ETHUSDT",
-      "change": 1.973
+      "change": 1.943
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.537
+      "change": 1.522
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 1.409
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 1.126
+      "change": 1.493
     },
     {
       "symbol": "XRPUSDT",
-      "change": 0.974
+      "change": 1.122
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 0.991
     }
   ],
   "current_day": 20812,
