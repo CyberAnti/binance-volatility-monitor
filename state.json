@@ -93,7 +93,6 @@
     "RANK:PROMUSDT:NEW": 1797616836,
     "RANK:MMTUSDT:RANK_UP": 1798104895,
     "RANK:FLOKIUSDT:NEW": 1797600604,
-    "RANK:HYPEUSDT:RANK_UP": 1797596486,
     "RANK:LISTAUSDT:NEW": 1797736298,
     "FFUSDT:UP": 1797609290,
     "MMTUSDT:UP": 1797733237,
@@ -113,7 +112,7 @@
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
-    "RANK:BNBUSDT:NEW": 1798194020,
+    "RANK:BNBUSDT:NEW": 1798202908,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
@@ -144,7 +143,7 @@
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1798152129,
     "RANK:TOWNSUSDT:NEW": 1797992559,
-    "RANK:XRPUSDT:NEW": 1798179716,
+    "RANK:XRPUSDT:NEW": 1798202908,
     "MIRAUSDT:DOWN": 1797989131,
     "RANK:RWUSDUSDT:NEW": 1798038758,
     "RANK:INJUSDT:NEW": 1798104895,
@@ -2735,43 +2734,43 @@
   "current": [
     {
       "symbol": "SUPERUSDT",
-      "change": 15.0
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 6.017
+      "change": 17.826
     },
     {
       "symbol": "BMTUSDT",
-      "change": 5.144
+      "change": 5.521
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 4.353
+      "change": 4.152
     },
     {
       "symbol": "ETHUSDT",
-      "change": 3.081
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "change": 2.551
+      "change": 3.047
     },
     {
       "symbol": "SUIUSDT",
-      "change": 2.415
+      "change": 2.5
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": 2.269
     },
     {
       "symbol": "BTCUSDT",
-      "change": 2.321
-    },
-    {
-      "symbol": "BCHUSDT",
-      "change": 2.163
+      "change": 2.107
     },
     {
       "symbol": "UNIUSDT",
-      "change": 2.156
+      "change": 2.089
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 1.947
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 1.832
     }
   ],
   "current_day": 20812,
