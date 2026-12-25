@@ -74,7 +74,7 @@
     "RANK:LTCUSDT:NEW": 1797954273,
     "RANK:BARDUSDT:NEW": 1797755179,
     "RANK:EDENUSDT:RANK_UP": 1797906792,
-    "RANK:SUIUSDT:NEW": 1798172905,
+    "RANK:SUIUSDT:NEW": 1798211859,
     "INITUSDT:UP": 1797699358,
     "RANK:NEARUSDT:NEW": 1798187768,
     "RANK:AVAXUSDT:NEW": 1798079574,
@@ -111,7 +111,7 @@
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
-    "RANK:BNBUSDT:NEW": 1798202908,
+    "RANK:BNBUSDT:NEW": 1798211859,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
@@ -133,7 +133,7 @@
     "RANK:HUMAUSDT:NEW": 1797913440,
     "RANK:KATUSDT:NEW": 1797869947,
     "RANK:SPCXBUSDT:RANK_UP": 1798022865,
-    "RANK:BTCUSDT:NEW": 1798191113,
+    "RANK:BTCUSDT:NEW": 1798211859,
     "AAVEUSDT:UP": 1797909841,
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1798161869,
@@ -169,7 +169,8 @@
     "RANK:DASHUSDT:NEW": 1798206028,
     "ZECUSDT:DOWN": 1798206028,
     "RANK:CATIUSDT:NEW": 1798209099,
-    "CATIUSDT:UP": 1798209099
+    "CATIUSDT:UP": 1798209099,
+    "RANK:ATUSDT:NEW": 1798211859
   },
   "signals": [
     {
@@ -2698,6 +2699,11 @@
           "return": -0.9611829944547123,
           "high": 1.7252002464571703,
           "low": -1.6759088108441067
+        },
+        "24": {
+          "return": 0.4189772027110239,
+          "high": 2.63709180529883,
+          "low": -2.439926062846587
         }
       },
       "alerted_at": 1798124761
@@ -2795,43 +2801,43 @@
   "current": [
     {
       "symbol": "CATIUSDT",
-      "change": 39.368
+      "change": 39.438
     },
     {
       "symbol": "SUPERUSDT",
-      "change": 11.196
+      "change": 10.543
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 8.544
+      "change": 9.868
+    },
+    {
+      "symbol": "ATUSDT",
+      "change": 9.425
     },
     {
       "symbol": "BMTUSDT",
-      "change": 4.015
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "change": 2.245
-    },
-    {
-      "symbol": "ZILUSDT",
-      "change": 1.867
+      "change": 4.141
     },
     {
       "symbol": "ETHUSDT",
-      "change": 1.706
+      "change": 0.454
     },
     {
-      "symbol": "DASHUSDT",
-      "change": 1.67
+      "symbol": "BNBUSDT",
+      "change": 0.216
     },
     {
-      "symbol": "BCHUSDT",
-      "change": 1.46
+      "symbol": "BTCUSDT",
+      "change": 0.099
     },
     {
-      "symbol": "XRPUSDT",
-      "change": 1.344
+      "symbol": "AAVEUSDT",
+      "change": 0.064
+    },
+    {
+      "symbol": "SUIUSDT",
+      "change": 0.017
     }
   ],
   "current_day": 20812,
