@@ -54,7 +54,7 @@
     "RANK:TAOUSDT:NEW": 1798184592,
     "RANK:UUSDT:NEW": 1798035556,
     "RANK:TRUMPUSDT:NEW": 1798014001,
-    "RANK:PEPEUSDT:NEW": 1798076820,
+    "RANK:PEPEUSDT:NEW": 1798194020,
     "RANK:MMTUSDT:NEW": 1798133169,
     "RANK:XPLUSDT:NEW": 1798060857,
     "RANK:ALGOUSDT:NEW": 1797989131,
@@ -113,7 +113,7 @@
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
-    "RANK:BNBUSDT:NEW": 1798179716,
+    "RANK:BNBUSDT:NEW": 1798194020,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
@@ -166,7 +166,8 @@
     "RANK:ZILUSDT:RANK_UP": 1798165389,
     "RANK:NEARUSDT:RANK_UP": 1798165389,
     "RANK:XLMUSDT:NEW": 1798184592,
-    "RANK:SUPERUSDT:NEW": 1798187768
+    "RANK:SUPERUSDT:NEW": 1798187768,
+    "RANK:BTCUSDT:RANK_UP": 1798194020
   },
   "signals": [
     {
@@ -2734,43 +2735,43 @@
   "current": [
     {
       "symbol": "SUPERUSDT",
-      "change": 22.065
+      "change": 21.087
     },
     {
       "symbol": "BMTUSDT",
-      "change": 6.085
+      "change": 5.332
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 3.129
+      "change": 3.851
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 2.499
+      "change": 3.739
     },
     {
       "symbol": "ETHUSDT",
-      "change": 2.212
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 2.201
-    },
-    {
-      "symbol": "BCHUSDT",
-      "change": 2.163
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": 2.124
+      "change": 2.419
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.825
+      "change": 2.338
     },
     {
-      "symbol": "NEARUSDT",
-      "change": 1.556
+      "symbol": "SUIUSDT",
+      "change": 2.312
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 1.977
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 1.786
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 1.746
     }
   ],
   "current_day": 20812,
