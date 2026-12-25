@@ -142,7 +142,7 @@
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1798152129,
     "RANK:TOWNSUSDT:NEW": 1797992559,
-    "RANK:XRPUSDT:NEW": 1798202908,
+    "RANK:XRPUSDT:NEW": 1798209099,
     "MIRAUSDT:DOWN": 1797989131,
     "RANK:RWUSDUSDT:NEW": 1798038758,
     "RANK:INJUSDT:NEW": 1798104895,
@@ -167,7 +167,9 @@
     "RANK:SUPERUSDT:NEW": 1798187768,
     "RANK:BTCUSDT:RANK_UP": 1798194020,
     "RANK:DASHUSDT:NEW": 1798206028,
-    "ZECUSDT:DOWN": 1798206028
+    "ZECUSDT:DOWN": 1798206028,
+    "RANK:CATIUSDT:NEW": 1798209099,
+    "CATIUSDT:UP": 1798209099
   },
   "signals": [
     {
@@ -2655,6 +2657,11 @@
           "return": 2.5309005297233567,
           "high": 4.53207769276045,
           "low": -1.2360211889346662
+        },
+        "24": {
+          "return": -5.414949970570914,
+          "high": 15.067686874632136,
+          "low": -6.238964096527367
         }
       },
       "alerted_at": 1798121790
@@ -2750,51 +2757,81 @@
         "변동성 확장"
       ],
       "bar": 1798205400000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": 1.3030948502693818,
+          "high": 2.167648164390412,
+          "low": -0.1378273399323393
+        }
+      },
       "alerted_at": 1798206028
+    },
+    {
+      "symbol": "CATIUSDT",
+      "price": 0.06144,
+      "score": 91.4,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 8.149973596197846,
+      "m60": 14.456035767511178,
+      "vr": 2.4785709297253944,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5987446419461913,
+      "expansion": 1.7861425410614413,
+      "rsi": 82.48470318807998,
+      "atr": 3.1948045474829594,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장",
+        "RSI 과열 주의"
+      ],
+      "bar": 1798209000000,
+      "results": {},
+      "alerted_at": 1798209099
     }
   ],
   "daily": 20812,
   "current": [
     {
+      "symbol": "CATIUSDT",
+      "change": 39.368
+    },
+    {
       "symbol": "SUPERUSDT",
-      "change": 11.087
+      "change": 11.196
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 7.942
+      "change": 8.544
     },
     {
       "symbol": "BMTUSDT",
-      "change": 3.513
+      "change": 4.015
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 2.648
+      "change": 2.245
     },
     {
       "symbol": "ZILUSDT",
-      "change": 1.774
-    },
-    {
-      "symbol": "DASHUSDT",
-      "change": 1.737
+      "change": 1.867
     },
     {
       "symbol": "ETHUSDT",
-      "change": 1.663
+      "change": 1.706
     },
     {
-      "symbol": "SUIUSDT",
-      "change": 1.13
+      "symbol": "DASHUSDT",
+      "change": 1.67
     },
     {
       "symbol": "BCHUSDT",
-      "change": 1.028
+      "change": 1.46
     },
     {
-      "symbol": "BNBUSDT",
-      "change": 0.841
+      "symbol": "XRPUSDT",
+      "change": 1.344
     }
   ],
   "current_day": 20812,
