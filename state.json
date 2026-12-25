@@ -83,7 +83,7 @@
     "RANK:STRKUSDT:RANK_UP": 1797981589,
     "RANK:BANKUSDT:NEW": 1798005593,
     "RANK:ASTERUSDT:NEW": 1798031956,
-    "RANK:HBARUSDT:NEW": 1798165389,
+    "RANK:HBARUSDT:NEW": 1798176437,
     "RANK:WLDUSDT:RANK_UP": 1798060857,
     "RANK:EGLDUSDT:NEW": 1797776859,
     "RANK:ETHUSDT:NEW": 1798168867,
@@ -136,7 +136,7 @@
     "RANK:HUMAUSDT:NEW": 1797913440,
     "RANK:KATUSDT:NEW": 1797869947,
     "RANK:SPCXBUSDT:RANK_UP": 1798022865,
-    "RANK:BTCUSDT:NEW": 1798168867,
+    "RANK:BTCUSDT:NEW": 1798176437,
     "AAVEUSDT:UP": 1797909841,
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1798161869,
@@ -161,7 +161,7 @@
     "RANK:ZILUSDT:NEW": 1798172905,
     "DIAUSDT:DOWN": 1798121790,
     "XRPUSDT:UP": 1798124761,
-    "RANK:ADAUSDT:NEW": 1798128050,
+    "RANK:ADAUSDT:NEW": 1798176437,
     "RANK:BABYUSDT:NEW": 1798133169,
     "RANK:GALAUSDT:NEW": 1798149165,
     "RANK:ZILUSDT:RANK_UP": 1798165389,
@@ -2728,43 +2728,43 @@
   "current": [
     {
       "symbol": "BMTUSDT",
-      "change": 9.222
+      "change": 10.602
     },
     {
       "symbol": "ENAUSDT",
-      "change": 1.907
+      "change": 2.822
     },
     {
       "symbol": "UNIUSDT",
-      "change": 1.527
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 0.693
+      "change": 1.37
     },
     {
       "symbol": "NEARUSDT",
-      "change": 0.622
+      "change": 0.845
     },
     {
-      "symbol": "ZILUSDT",
-      "change": 0.467
+      "symbol": "BTCUSDT",
+      "change": 0.834
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 0.343
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 0.176
+      "symbol": "HBARUSDT",
+      "change": 0.793
     },
     {
       "symbol": "SUIUSDT",
-      "change": 0.171
+      "change": 0.719
     },
     {
-      "symbol": "BNBUSDT",
-      "change": 0.151
+      "symbol": "ADAUSDT",
+      "change": 0.61
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 0.598
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change": 0.539
     }
   ],
   "current_day": 20812,
