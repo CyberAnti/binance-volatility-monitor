@@ -107,7 +107,7 @@
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
-    "RANK:BNBUSDT:NEW": 1798233763,
+    "RANK:BNBUSDT:NEW": 1798238324,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
@@ -166,7 +166,8 @@
     "ZECUSDT:DOWN": 1798206028,
     "RANK:CATIUSDT:NEW": 1798209099,
     "CATIUSDT:UP": 1798209099,
-    "RANK:ATUSDT:NEW": 1798211859
+    "RANK:ATUSDT:NEW": 1798211859,
+    "ATUSDT:UP": 1798238324
   },
   "signals": [
     {
@@ -2735,6 +2736,11 @@
           "return": 0.16065249629262368,
           "high": 1.445872466633702,
           "low": -3.126544735541281
+        },
+        "24": {
+          "return": 1.038062283737018,
+          "high": 3.39841819080573,
+          "low": -3.126544735541281
         }
       },
       "alerted_at": 1798152129
@@ -2807,49 +2813,72 @@
         }
       },
       "alerted_at": 1798209099
+    },
+    {
+      "symbol": "ATUSDT",
+      "price": 0.0567,
+      "score": 83.2,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 4.036697247706433,
+      "m60": 7.3863636363636465,
+      "vr": 4.565809118177651,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5299164559078458,
+      "expansion": 1.2813144935110257,
+      "rsi": 73.19930885482522,
+      "atr": 2.7307924112766537,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파"
+      ],
+      "bar": 1798237800000,
+      "results": {},
+      "alerted_at": 1798238324
     }
   ],
   "daily": 20812,
   "current": [
     {
-      "symbol": "CATIUSDT",
-      "change": 25.168
+      "symbol": "ATUSDT",
+      "change": 32.184
     },
     {
-      "symbol": "ATUSDT",
-      "change": 21.149
+      "symbol": "CATIUSDT",
+      "change": 28.538
     },
     {
       "symbol": "SUPERUSDT",
-      "change": 12.609
+      "change": 11.63
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 7.822
+      "change": 9.386
     },
     {
       "symbol": "BMTUSDT",
-      "change": 2.447
+      "change": 2.509
     },
     {
       "symbol": "ETHUSDT",
-      "change": 1.821
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": 1.215
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 1.188
+      "change": 1.964
     },
     {
       "symbol": "TAOUSDT",
-      "change": 1.186
+      "change": 1.541
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 1.404
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 1.038
+      "change": 0.996
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 0.862
     }
   ],
   "current_day": 20812,
