@@ -2735,43 +2735,43 @@
   "current": [
     {
       "symbol": "SUPERUSDT",
-      "change": 16.848
+      "change": 15.0
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 9.988
+      "change": 6.017
     },
     {
       "symbol": "BMTUSDT",
-      "change": 7.403
+      "change": 5.144
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 3.845
+      "change": 4.353
     },
     {
       "symbol": "ETHUSDT",
-      "change": 2.87
+      "change": 3.081
     },
     {
       "symbol": "PEPEUSDT",
       "change": 2.551
     },
     {
-      "symbol": "BCHUSDT",
-      "change": 2.326
-    },
-    {
       "symbol": "SUIUSDT",
-      "change": 2.158
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 1.977
+      "change": 2.415
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.863
+      "change": 2.321
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 2.163
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": 2.156
     }
   ],
   "current_day": 20812,
