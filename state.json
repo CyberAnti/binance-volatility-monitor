@@ -51,7 +51,7 @@
     "RANK:MONUSDT:NEW": 1798035556,
     "RANK:UNIUSDT:NEW": 1797906792,
     "RANK:SPCXBUSDT:NEW": 1798082688,
-    "RANK:TAOUSDT:NEW": 1797831199,
+    "RANK:TAOUSDT:NEW": 1798184592,
     "RANK:UUSDT:NEW": 1798035556,
     "RANK:TRUMPUSDT:NEW": 1798014001,
     "RANK:PEPEUSDT:NEW": 1798076820,
@@ -86,7 +86,7 @@
     "RANK:HBARUSDT:NEW": 1798176437,
     "RANK:WLDUSDT:RANK_UP": 1798060857,
     "RANK:EGLDUSDT:NEW": 1797776859,
-    "RANK:ETHUSDT:NEW": 1798168867,
+    "RANK:ETHUSDT:NEW": 1798184592,
     "RANK:FILUSDT:NEW": 1797629642,
     "RANK:ARBUSDT:RANK_UP": 1797730497,
     "RANK:PUMPUSDT:RANK_UP": 1797650534,
@@ -128,7 +128,7 @@
     "RANK:TAOUSDT:RANK_UP": 1797856339,
     "EDENUSDT:UP": 1797834721,
     "RANK:ZKUSDT:NEW": 1797894643,
-    "RANK:AAVEUSDT:NEW": 1798114471,
+    "RANK:AAVEUSDT:NEW": 1798184592,
     "RANK:HOMEUSDT:NEW": 1798130786,
     "RANK:PHAUSDT:NEW": 1797853510,
     "RANK:ASTERUSDT:RANK_UP": 1797860333,
@@ -165,7 +165,8 @@
     "RANK:BABYUSDT:NEW": 1798133169,
     "RANK:GALAUSDT:NEW": 1798149165,
     "RANK:ZILUSDT:RANK_UP": 1798165389,
-    "RANK:NEARUSDT:RANK_UP": 1798165389
+    "RANK:NEARUSDT:RANK_UP": 1798165389,
+    "RANK:XLMUSDT:NEW": 1798184592
   },
   "signals": [
     {
@@ -2614,6 +2615,11 @@
           "return": 2.662993572084482,
           "high": 4.40771349862259,
           "low": -0.2754820936639035
+        },
+        "24": {
+          "return": -1.0101010101010055,
+          "high": 4.40771349862259,
+          "low": -4.132231404958664
         }
       },
       "alerted_at": 1798098216
@@ -2728,43 +2734,43 @@
   "current": [
     {
       "symbol": "BMTUSDT",
-      "change": 4.831
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 2.441
+      "change": 4.391
     },
     {
       "symbol": "UNIUSDT",
-      "change": 1.123
+      "change": 1.28
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 0.794
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": 0.711
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.987
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 0.878
+      "change": 0.57
     },
     {
       "symbol": "BCHUSDT",
-      "change": 0.865
-    },
-    {
-      "symbol": "XRPUSDT",
-      "change": 0.851
+      "change": 0.487
     },
     {
       "symbol": "SUIUSDT",
-      "change": 0.839
+      "change": 0.48
     },
     {
-      "symbol": "ADAUSDT",
-      "change": 0.838
+      "symbol": "XLMUSDT",
+      "change": 0.417
     },
     {
-      "symbol": "BNBUSDT",
-      "change": 0.776
+      "symbol": "ENAUSDT",
+      "change": 0.381
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 0.375
     }
   ],
   "current_day": 20812,
