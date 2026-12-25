@@ -1,45 +1,45 @@
 {
-  "day": 20811,
+  "day": 20812,
   "previous": [
     {
-      "symbol": "DIAUSDT",
-      "change": 89.2514395393474
+      "symbol": "STRKUSDT",
+      "change": 20.42112906153566
     },
     {
-      "symbol": "HOMEUSDT",
-      "change": 9.054054054054061
+      "symbol": "GALAUSDT",
+      "change": 20.217917675544793
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 6.235741444866916
+      "change": 13.994273443092343
     },
     {
-      "symbol": "WLDUSDT",
-      "change": 3.6144578313253017
+      "symbol": "ZECUSDT",
+      "change": 13.385716290164162
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 3.445447087776854
+      "symbol": "BABYUSDT",
+      "change": 11.637931034482762
     },
     {
-      "symbol": "XPLUSDT",
-      "change": 3.4240924092409086
+      "symbol": "BMTUSDT",
+      "change": 8.87978142076502
     },
     {
-      "symbol": "TOWNSUSDT",
-      "change": 2.8169014084507005
+      "symbol": "HBARUSDT",
+      "change": 4.929886064855404
     },
     {
-      "symbol": "ONDOUSDT",
-      "change": 2.7318932655654438
+      "symbol": "XRPUSDT",
+      "change": 4.618163054695579
     },
     {
-      "symbol": "SPCXBUSDT",
-      "change": 2.4218492925304425
+      "symbol": "BTCUSDT",
+      "change": 4.557775289636012
     },
     {
-      "symbol": "WLFIUSDT",
-      "change": 1.5625
+      "symbol": "XLMUSDT",
+      "change": 3.98959236773635
     }
   ],
   "cooldown": {
@@ -89,10 +89,6 @@
     "RANK:EGLDUSDT:NEW": 1797776859,
     "RANK:ETHUSDT:NEW": 1798124761,
     "RANK:FILUSDT:NEW": 1797629642,
-    "NOTUSDT:DOWN": 1797550239,
-    "ARBUSDT:DOWN": 1797551927,
-    "FETUSDT:DOWN": 1797551927,
-    "LINKUSDT:DOWN": 1797551927,
     "RANK:ARBUSDT:RANK_UP": 1797730497,
     "RANK:PUMPUSDT:RANK_UP": 1797650534,
     "RANK:PROMUSDT:NEW": 1797616836,
@@ -2712,54 +2708,60 @@
         "RSI 과열 주의"
       ],
       "bar": 1798151400000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -0.91448344043501,
+          "high": 1.445872466633702,
+          "low": -3.126544735541281
+        }
+      },
       "alerted_at": 1798152129
     }
   ],
-  "daily": 20811,
+  "daily": 20812,
   "current": [
     {
-      "symbol": "GALAUSDT",
-      "change": 22.034
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 20.022
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 12.151
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 11.99
+      "symbol": "DIAUSDT",
+      "change": 2.857
     },
     {
       "symbol": "BABYUSDT",
-      "change": 10.991
+      "change": 2.124
     },
     {
-      "symbol": "BMTUSDT",
-      "change": 8.948
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 4.833
+      "symbol": "MMTUSDT",
+      "change": 0.193
     },
     {
       "symbol": "HBARUSDT",
-      "change": 4.47
+      "change": 0.188
+    },
+    {
+      "symbol": "XLMUSDT",
+      "change": 0.083
     },
     {
       "symbol": "XRPUSDT",
-      "change": 4.321
+      "change": 0.062
     },
     {
-      "symbol": "BTCUSDT",
-      "change": 4.227
+      "symbol": "UNIUSDT",
+      "change": 0.045
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change": 0.028
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 0.0
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change": 0.0
     }
   ],
-  "current_day": 20811,
+  "current_day": 20812,
   "version": "1.1",
   "report_version": "1.1",
   "upgrade_version": "1.5",
