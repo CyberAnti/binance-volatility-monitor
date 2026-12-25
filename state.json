@@ -104,7 +104,7 @@
     "RANK:DOGEUSDT:RANK_UP": 1797701305,
     "RANK:ONDOUSDT:NEW": 1798076820,
     "RANK:ETHUSDT:RANK_UP": 1798079574,
-    "RANK:BCHUSDT:NEW": 1797773641,
+    "RANK:BCHUSDT:NEW": 1798179716,
     "RANK:BCHUSDT:RANK_UP": 1797903737,
     "RANK:XPLUSDT:RANK_UP": 1797656031,
     "RANK:VIRTUALUSDT:NEW": 1797658457,
@@ -114,11 +114,11 @@
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
-    "RANK:BNBUSDT:NEW": 1798168867,
+    "RANK:BNBUSDT:NEW": 1798179716,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
-    "RANK:ZECUSDT:NEW": 1798168867,
+    "RANK:ZECUSDT:NEW": 1798179716,
     "WLDUSDT:DOWN": 1797776859,
     "EIGENUSDT:DOWN": 1797779638,
     "DOGEUSDT:DOWN": 1797779638,
@@ -145,7 +145,7 @@
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1798152129,
     "RANK:TOWNSUSDT:NEW": 1797992559,
-    "RANK:XRPUSDT:NEW": 1798143918,
+    "RANK:XRPUSDT:NEW": 1798179716,
     "MIRAUSDT:DOWN": 1797989131,
     "RANK:RWUSDUSDT:NEW": 1798038758,
     "RANK:INJUSDT:NEW": 1798104895,
@@ -2728,43 +2728,43 @@
   "current": [
     {
       "symbol": "BMTUSDT",
-      "change": 10.602
+      "change": 4.831
     },
     {
       "symbol": "ENAUSDT",
-      "change": 2.822
+      "change": 2.441
     },
     {
       "symbol": "UNIUSDT",
-      "change": 1.37
-    },
-    {
-      "symbol": "NEARUSDT",
-      "change": 0.845
+      "change": 1.123
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.834
+      "change": 0.987
     },
     {
-      "symbol": "HBARUSDT",
-      "change": 0.793
+      "symbol": "ZECUSDT",
+      "change": 0.878
+    },
+    {
+      "symbol": "BCHUSDT",
+      "change": 0.865
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": 0.851
     },
     {
       "symbol": "SUIUSDT",
-      "change": 0.719
+      "change": 0.839
     },
     {
       "symbol": "ADAUSDT",
-      "change": 0.61
+      "change": 0.838
     },
     {
-      "symbol": "ETHUSDT",
-      "change": 0.598
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change": 0.539
+      "symbol": "BNBUSDT",
+      "change": 0.776
     }
   ],
   "current_day": 20812,
