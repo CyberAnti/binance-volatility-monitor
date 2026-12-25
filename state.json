@@ -54,7 +54,7 @@
     "RANK:TAOUSDT:NEW": 1798184592,
     "RANK:UUSDT:NEW": 1798035556,
     "RANK:TRUMPUSDT:NEW": 1798014001,
-    "RANK:PEPEUSDT:NEW": 1798194020,
+    "RANK:PEPEUSDT:NEW": 1798214364,
     "RANK:MMTUSDT:NEW": 1798133169,
     "RANK:XPLUSDT:NEW": 1798060857,
     "RANK:ALGOUSDT:NEW": 1797989131,
@@ -93,7 +93,6 @@
     "RANK:PROMUSDT:NEW": 1797616836,
     "RANK:MMTUSDT:RANK_UP": 1798104895,
     "RANK:LISTAUSDT:NEW": 1797736298,
-    "FFUSDT:UP": 1797609290,
     "MMTUSDT:UP": 1797733237,
     "WLDUSDT:UP": 1797619515,
     "PEPEUSDT:UP": 1797641496,
@@ -2793,7 +2792,13 @@
         "RSI 과열 주의"
       ],
       "bar": 1798209000000,
-      "results": {},
+      "results": {
+        "1": {
+          "return": -1.220703125,
+          "high": 3.41796875,
+          "low": -8.447265625
+        }
+      },
       "alerted_at": 1798209099
     }
   ],
@@ -2801,43 +2806,43 @@
   "current": [
     {
       "symbol": "CATIUSDT",
-      "change": 39.438
+      "change": 39.716
     },
     {
       "symbol": "SUPERUSDT",
-      "change": 10.543
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "change": 9.868
+      "change": 11.63
     },
     {
       "symbol": "ATUSDT",
-      "change": 9.425
+      "change": 9.885
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 9.386
     },
     {
       "symbol": "BMTUSDT",
-      "change": 4.141
+      "change": 5.332
     },
     {
       "symbol": "ETHUSDT",
-      "change": 0.454
-    },
-    {
-      "symbol": "BNBUSDT",
-      "change": 0.216
+      "change": 0.839
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.099
+      "change": 0.478
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 0.302
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 0.255
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 0.064
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": 0.017
+      "change": 0.18
     }
   ],
   "current_day": 20812,
