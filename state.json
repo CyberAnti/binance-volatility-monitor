@@ -52,7 +52,7 @@
     "RANK:UNIUSDT:NEW": 1797906792,
     "RANK:SPCXBUSDT:NEW": 1798082688,
     "RANK:TAOUSDT:NEW": 1798216873,
-    "RANK:UUSDT:NEW": 1798035556,
+    "RANK:UUSDT:NEW": 1798219481,
     "RANK:TRUMPUSDT:NEW": 1798014001,
     "RANK:PEPEUSDT:NEW": 1798214364,
     "RANK:MMTUSDT:NEW": 1798133169,
@@ -2806,43 +2806,43 @@
   "current": [
     {
       "symbol": "CATIUSDT",
-      "change": 45.48
+      "change": 45.921
     },
     {
       "symbol": "ATUSDT",
-      "change": 15.402
+      "change": 17.701
     },
     {
       "symbol": "SUPERUSDT",
-      "change": 10.87
+      "change": 10.543
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 9.146
+      "change": 5.776
     },
     {
       "symbol": "BMTUSDT",
-      "change": 3.952
+      "change": 4.642
     },
     {
       "symbol": "ETHUSDT",
-      "change": 0.859
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": 0.356
-    },
-    {
-      "symbol": "BNBUSDT",
-      "change": 0.323
+      "change": 0.7
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.305
+      "change": 0.553
     },
     {
-      "symbol": "AAVEUSDT",
-      "change": 0.021
+      "symbol": "BNBUSDT",
+      "change": 0.366
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": 0.178
+    },
+    {
+      "symbol": "UUSDT",
+      "change": -0.006
     }
   ],
   "current_day": 20812,
