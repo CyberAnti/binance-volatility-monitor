@@ -111,7 +111,7 @@
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
-    "RANK:ZECUSDT:NEW": 1798235439,
+    "RANK:ZECUSDT:NEW": 1798240698,
     "WLDUSDT:DOWN": 1797776859,
     "EIGENUSDT:DOWN": 1797779638,
     "DOGEUSDT:DOWN": 1797779638,
@@ -138,7 +138,7 @@
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1798152129,
     "RANK:TOWNSUSDT:NEW": 1797992559,
-    "RANK:XRPUSDT:NEW": 1798225217,
+    "RANK:XRPUSDT:NEW": 1798240698,
     "MIRAUSDT:DOWN": 1797989131,
     "RANK:RWUSDUSDT:NEW": 1798038758,
     "RANK:INJUSDT:NEW": 1798104895,
@@ -167,7 +167,8 @@
     "RANK:CATIUSDT:NEW": 1798209099,
     "CATIUSDT:UP": 1798209099,
     "RANK:ATUSDT:NEW": 1798211859,
-    "ATUSDT:UP": 1798238324
+    "ATUSDT:UP": 1798238324,
+    "TAOUSDT:UP": 1798240698
   },
   "signals": [
     {
@@ -2836,49 +2837,73 @@
       "bar": 1798237800000,
       "results": {},
       "alerted_at": 1798238324
+    },
+    {
+      "symbol": "TAOUSDT",
+      "price": 173.9,
+      "score": 89.1,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 1.6959064327485507,
+      "m60": 1.2813046010483609,
+      "vr": 5.802965021605362,
+      "oi": null,
+      "funding": null,
+      "buy": 0.7133926561302312,
+      "expansion": 1.6804018491779866,
+      "rsi": 74.61714490720364,
+      "atr": 0.5215654985491581,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1798240500000,
+      "results": {},
+      "alerted_at": 1798240698
     }
   ],
   "daily": 20812,
   "current": [
     {
       "symbol": "ATUSDT",
-      "change": 32.184
+      "change": 36.782
     },
     {
       "symbol": "CATIUSDT",
-      "change": 28.538
+      "change": 22.984
     },
     {
       "symbol": "SUPERUSDT",
-      "change": 11.63
+      "change": 13.043
     },
     {
       "symbol": "HOMEUSDT",
-      "change": 9.386
-    },
-    {
-      "symbol": "BMTUSDT",
-      "change": 2.509
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": 1.964
+      "change": 8.905
     },
     {
       "symbol": "TAOUSDT",
-      "change": 1.541
+      "change": 2.905
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": 1.973
     },
     {
       "symbol": "BTCUSDT",
-      "change": 1.404
+      "change": 1.537
     },
     {
       "symbol": "AAVEUSDT",
-      "change": 0.996
+      "change": 1.409
     },
     {
-      "symbol": "BNBUSDT",
-      "change": 0.862
+      "symbol": "ZECUSDT",
+      "change": 1.126
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": 0.974
     }
   ],
   "current_day": 20812,
