@@ -57,7 +57,7 @@
     "RANK:MMTUSDT:NEW": 1798133169,
     "RANK:XPLUSDT:NEW": 1798060857,
     "RANK:ALGOUSDT:NEW": 1797989131,
-    "RANK:HYPEUSDT:NEW": 1798267829,
+    "RANK:HYPEUSDT:NEW": 1798294011,
     "RANK:DOGEUSDT:NEW": 1798086342,
     "RANK:STRKUSDT:NEW": 1798255555,
     "RANK:PEPEUSDT:RANK_UP": 1798250059,
@@ -2773,6 +2773,11 @@
           "return": 0.16288685628367272,
           "high": 2.167648164390412,
           "low": -1.3908031574990654
+        },
+        "24": {
+          "return": 1.7165768700663886,
+          "high": 4.836486655807537,
+          "low": -1.3908031574990654
         }
       },
       "alerted_at": 1798206028
@@ -2886,43 +2891,43 @@
   "current": [
     {
       "symbol": "MOVEUSDT",
-      "change": 41.674
+      "change": 39.212
     },
     {
       "symbol": "MEUSDT",
-      "change": 13.736
+      "change": 11.058
     },
     {
       "symbol": "ORCAUSDT",
-      "change": 5.859
+      "change": 7.98
     },
     {
       "symbol": "TAOUSDT",
-      "change": 2.532
+      "change": 3.049
     },
     {
       "symbol": "ZECUSDT",
-      "change": 0.283
+      "change": 0.16
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.0
+      "change": 0.07
     },
     {
       "symbol": "UUSDT",
-      "change": -0.011
+      "change": -0.01
     },
     {
-      "symbol": "BNBUSDT",
-      "change": -0.043
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": -0.192
+      "symbol": "HYPEUSDT",
+      "change": -0.129
     },
     {
       "symbol": "LTCUSDT",
-      "change": -0.473
+      "change": -0.189
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": -0.235
     }
   ],
   "current_day": 20813,
