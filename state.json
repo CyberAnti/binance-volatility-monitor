@@ -48,7 +48,7 @@
     "RANK:PUMPUSDT:NEW": 1798165389,
     "RANK:ARBUSDT:NEW": 1798264451,
     "RANK:MONUSDT:NEW": 1798035556,
-    "RANK:UNIUSDT:NEW": 1797906792,
+    "RANK:UNIUSDT:NEW": 1798303914,
     "RANK:SPCXBUSDT:NEW": 1798082688,
     "RANK:TAOUSDT:NEW": 1798229998,
     "RANK:UUSDT:NEW": 1798253078,
@@ -2897,43 +2897,43 @@
   "current": [
     {
       "symbol": "MOVEUSDT",
-      "change": 35.165
+      "change": 33.552
     },
     {
       "symbol": "IDUSDT",
-      "change": 14.917
+      "change": 12.155
     },
     {
       "symbol": "MEUSDT",
-      "change": 9.856
+      "change": 8.86
     },
     {
       "symbol": "ORCAUSDT",
-      "change": 7.576
+      "change": 7.778
     },
     {
       "symbol": "TAOUSDT",
-      "change": 2.819
-    },
-    {
-      "symbol": "UUSDT",
-      "change": 0.001
+      "change": 2.647
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.0
+      "change": 0.07
     },
     {
       "symbol": "HYPEUSDT",
-      "change": -0.129
+      "change": 0.057
+    },
+    {
+      "symbol": "UUSDT",
+      "change": 0.011
+    },
+    {
+      "symbol": "UNIUSDT",
+      "change": -0.201
     },
     {
       "symbol": "BNBUSDT",
-      "change": -0.363
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": -0.462
+      "change": -0.491
     }
   ],
   "current_day": 20813,
