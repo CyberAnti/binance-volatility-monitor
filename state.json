@@ -162,7 +162,10 @@
     "CATIUSDT:UP": 1798209099,
     "RANK:ATUSDT:NEW": 1798211859,
     "ATUSDT:UP": 1798238324,
-    "TAOUSDT:UP": 1798240698
+    "TAOUSDT:UP": 1798240698,
+    "RANK:MOVEUSDT:NEW": 1798276801,
+    "RANK:MEUSDT:NEW": 1798276801,
+    "RANK:ORCAUSDT:NEW": 1798276801
   },
   "signals": [
     {
@@ -2882,16 +2885,32 @@
   "daily": 20813,
   "current": [
     {
-      "symbol": "WLDUSDT",
-      "change": 0.23
+      "symbol": "MOVEUSDT",
+      "change": 51.272
+    },
+    {
+      "symbol": "MEUSDT",
+      "change": 24.519
+    },
+    {
+      "symbol": "ORCAUSDT",
+      "change": 10.909
     },
     {
       "symbol": "UUSDT",
-      "change": 0.008
+      "change": 0.002
     },
     {
       "symbol": "TRXUSDT",
-      "change": -0.07
+      "change": 0.0
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": -0.115
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": -0.403
     },
     {
       "symbol": "NEARUSDT",
@@ -2904,22 +2923,6 @@
     {
       "symbol": "BNBUSDT",
       "change": -0.769
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": -0.863
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": -1.257
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change": -1.258
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": -1.302
     }
   ],
   "current_day": 20813,
