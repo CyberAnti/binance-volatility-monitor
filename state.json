@@ -2886,35 +2886,35 @@
   "current": [
     {
       "symbol": "MOVEUSDT",
-      "change": 38.037
+      "change": 41.154
     },
     {
       "symbol": "MEUSDT",
-      "change": 11.951
+      "change": 12.603
     },
     {
       "symbol": "ORCAUSDT",
-      "change": 5.152
+      "change": 5.96
     },
     {
       "symbol": "TAOUSDT",
-      "change": 0.921
+      "change": 1.093
     },
     {
       "symbol": "UUSDT",
-      "change": -0.009
+      "change": 0.001
     },
     {
       "symbol": "TRXUSDT",
-      "change": -0.07
+      "change": 0.0
     },
     {
       "symbol": "WLDUSDT",
-      "change": -0.23
+      "change": -0.307
     },
     {
       "symbol": "BNBUSDT",
-      "change": -0.406
+      "change": -0.385
     },
     {
       "symbol": "ZECUSDT",
@@ -2922,7 +2922,7 @@
     },
     {
       "symbol": "LTCUSDT",
-      "change": -0.521
+      "change": -0.544
     }
   ],
   "current_day": 20813,
