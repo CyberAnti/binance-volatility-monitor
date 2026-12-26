@@ -143,7 +143,7 @@
     "RANK:HOMEUSDT:RANK_UP": 1798038758,
     "SPCXBUSDT:UP": 1798038758,
     "RANK:RVNUSDT:NEW": 1798086342,
-    "RANK:ZECUSDT:RANK_UP": 1798104895,
+    "RANK:ZECUSDT:RANK_UP": 1798291385,
     "RANK:ZILUSDT:NEW": 1798206028,
     "DIAUSDT:DOWN": 1798121790,
     "XRPUSDT:UP": 1798124761,
@@ -2886,43 +2886,43 @@
   "current": [
     {
       "symbol": "MOVEUSDT",
-      "change": 41.154
+      "change": 41.674
     },
     {
       "symbol": "MEUSDT",
-      "change": 12.603
+      "change": 13.736
     },
     {
       "symbol": "ORCAUSDT",
-      "change": 5.96
+      "change": 5.859
     },
     {
       "symbol": "TAOUSDT",
-      "change": 1.093
+      "change": 2.532
     },
     {
-      "symbol": "UUSDT",
-      "change": 0.001
+      "symbol": "ZECUSDT",
+      "change": 0.283
     },
     {
       "symbol": "TRXUSDT",
       "change": 0.0
     },
     {
-      "symbol": "WLDUSDT",
-      "change": -0.307
+      "symbol": "UUSDT",
+      "change": -0.011
     },
     {
       "symbol": "BNBUSDT",
-      "change": -0.385
+      "change": -0.043
     },
     {
-      "symbol": "ZECUSDT",
-      "change": -0.407
+      "symbol": "WLDUSDT",
+      "change": -0.192
     },
     {
       "symbol": "LTCUSDT",
-      "change": -0.544
+      "change": -0.473
     }
   ],
   "current_day": 20813,
