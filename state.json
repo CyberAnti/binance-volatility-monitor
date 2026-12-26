@@ -97,7 +97,7 @@
     "RANK:BCHUSDT:NEW": 1798197274,
     "RANK:BCHUSDT:RANK_UP": 1798191113,
     "RANK:WOOUSDT:RANK_UP": 1797730497,
-    "RANK:UUSDT:RANK_UP": 1798255555,
+    "RANK:UUSDT:RANK_UP": 1798271570,
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
@@ -105,7 +105,7 @@
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
-    "RANK:ZECUSDT:NEW": 1798258755,
+    "RANK:ZECUSDT:NEW": 1798271570,
     "WLDUSDT:DOWN": 1797776859,
     "EIGENUSDT:DOWN": 1797779638,
     "DOGEUSDT:DOWN": 1797779638,
@@ -158,7 +158,7 @@
     "RANK:BTCUSDT:RANK_UP": 1798194020,
     "RANK:DASHUSDT:NEW": 1798206028,
     "ZECUSDT:DOWN": 1798206028,
-    "RANK:CATIUSDT:NEW": 1798209099,
+    "RANK:CATIUSDT:NEW": 1798271570,
     "CATIUSDT:UP": 1798209099,
     "RANK:ATUSDT:NEW": 1798211859,
     "ATUSDT:UP": 1798238324,
@@ -2882,44 +2882,44 @@
   "daily": 20813,
   "current": [
     {
-      "symbol": "STRKUSDT",
-      "change": 0.32
-    },
-    {
-      "symbol": "NEARUSDT",
-      "change": 0.089
+      "symbol": "UUSDT",
+      "change": 0.004
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.07
+      "change": -0.035
     },
     {
-      "symbol": "UUSDT",
-      "change": 0.006
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": -0.46
+      "symbol": "CATIUSDT",
+      "change": -0.249
     },
     {
       "symbol": "PEPEUSDT",
-      "change": -1.018
+      "change": -0.509
     },
     {
-      "symbol": "ENAUSDT",
-      "change": -1.077
+      "symbol": "WLDUSDT",
+      "change": -0.613
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": -0.736
     },
     {
       "symbol": "BNBUSDT",
-      "change": -1.154
+      "change": -0.748
     },
     {
-      "symbol": "TAOUSDT",
-      "change": -1.208
+      "symbol": "ZECUSDT",
+      "change": -0.998
     },
     {
       "symbol": "HYPEUSDT",
-      "change": -1.229
+      "change": -1.243
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": -1.266
     }
   ],
   "current_day": 20813,
