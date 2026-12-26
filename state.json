@@ -2898,35 +2898,35 @@
   "current": [
     {
       "symbol": "MOVEUSDT",
-      "change": 27.782
+      "change": 29.724
     },
     {
       "symbol": "DYMUSDT",
-      "change": 14.867
+      "change": 14.74
     },
     {
       "symbol": "MEUSDT",
-      "change": 10.543
+      "change": 11.401
     },
     {
       "symbol": "ORCAUSDT",
-      "change": 7.677
+      "change": 7.879
     },
     {
       "symbol": "IDUSDT",
-      "change": 7.182
+      "change": 7.735
     },
     {
       "symbol": "TAOUSDT",
-      "change": 6.904
+      "change": 4.776
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 3.675
+      "change": 4.199
     },
     {
       "symbol": "UNIUSDT",
-      "change": 0.425
+      "change": 0.671
     },
     {
       "symbol": "UUSDT",
@@ -2934,7 +2934,7 @@
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.0
+      "change": -0.035
     }
   ],
   "current_day": 20813,
