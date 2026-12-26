@@ -47,7 +47,7 @@
     "RANK:TRXUSDT:NEW": 1798227722,
     "RANK:MARSCOINUSDT:NEW": 1797674138,
     "RANK:PUMPUSDT:NEW": 1798165389,
-    "RANK:ARBUSDT:NEW": 1798098216,
+    "RANK:ARBUSDT:NEW": 1798250059,
     "RANK:MONUSDT:NEW": 1798035556,
     "RANK:UNIUSDT:NEW": 1797906792,
     "RANK:SPCXBUSDT:NEW": 1798082688,
@@ -61,7 +61,7 @@
     "RANK:HYPEUSDT:NEW": 1798168867,
     "RANK:DOGEUSDT:NEW": 1798086342,
     "RANK:STRKUSDT:NEW": 1798101571,
-    "RANK:PEPEUSDT:RANK_UP": 1798197274,
+    "RANK:PEPEUSDT:RANK_UP": 1798250059,
     "RANK:SOLUSDT:NEW": 1798161869,
     "RANK:WLDUSDT:NEW": 1798165389,
     "RANK:INITUSDT:NEW": 1797999224,
@@ -109,7 +109,7 @@
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
-    "RANK:ZECUSDT:NEW": 1798240698,
+    "RANK:ZECUSDT:NEW": 1798250059,
     "WLDUSDT:DOWN": 1797776859,
     "EIGENUSDT:DOWN": 1797779638,
     "DOGEUSDT:DOWN": 1797779638,
@@ -2877,23 +2877,35 @@
   "current": [
     {
       "symbol": "CATIUSDT",
-      "change": 2.141
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change": 1.538
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change": 1.188
+      "change": 4.015
     },
     {
       "symbol": "TAOUSDT",
-      "change": 1.151
+      "change": 1.899
     },
     {
-      "symbol": "ATUSDT",
-      "change": 0.843
+      "symbol": "ENAUSDT",
+      "change": 1.385
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 1.272
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change": 0.881
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": 0.764
+    },
+    {
+      "symbol": "NEARUSDT",
+      "change": 0.753
+    },
+    {
+      "symbol": "ARBUSDT",
+      "change": 0.739
     },
     {
       "symbol": "UNIUSDT",
@@ -2901,19 +2913,7 @@
     },
     {
       "symbol": "STRKUSDT",
-      "change": 0.544
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "change": 0.509
-    },
-    {
-      "symbol": "NEARUSDT",
-      "change": 0.487
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "change": 0.441
+      "change": 0.464
     }
   ],
   "current_day": 20813,
