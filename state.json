@@ -83,7 +83,7 @@
     "RANK:BANKUSDT:NEW": 1798005593,
     "RANK:ASTERUSDT:NEW": 1798031956,
     "RANK:HBARUSDT:NEW": 1798176437,
-    "RANK:WLDUSDT:RANK_UP": 1798274505,
+    "RANK:WLDUSDT:RANK_UP": 1798283755,
     "RANK:EGLDUSDT:NEW": 1797776859,
     "RANK:ETHUSDT:NEW": 1798184592,
     "RANK:ARBUSDT:RANK_UP": 1797730497,
@@ -2886,43 +2886,43 @@
   "current": [
     {
       "symbol": "MOVEUSDT",
-      "change": 43.888
+      "change": 39.459
     },
     {
       "symbol": "MEUSDT",
-      "change": 17.102
+      "change": 12.294
     },
     {
       "symbol": "ORCAUSDT",
-      "change": 7.98
-    },
-    {
-      "symbol": "UUSDT",
-      "change": 0.007
-    },
-    {
-      "symbol": "TRXUSDT",
-      "change": 0.0
-    },
-    {
-      "symbol": "LTCUSDT",
-      "change": -0.497
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change": -0.518
+      "change": 6.768
     },
     {
       "symbol": "WLDUSDT",
-      "change": -0.575
+      "change": 0.575
+    },
+    {
+      "symbol": "TRXUSDT",
+      "change": 0.07
+    },
+    {
+      "symbol": "UUSDT",
+      "change": 0.001
+    },
+    {
+      "symbol": "LTCUSDT",
+      "change": -0.237
     },
     {
       "symbol": "BNBUSDT",
-      "change": -0.705
+      "change": -0.278
     },
     {
       "symbol": "ZECUSDT",
-      "change": -0.727
+      "change": -0.296
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change": -0.46
     }
   ],
   "current_day": 20813,
