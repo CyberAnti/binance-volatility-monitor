@@ -84,7 +84,6 @@
     "RANK:EGLDUSDT:NEW": 1797776859,
     "RANK:ETHUSDT:NEW": 1798184592,
     "RANK:MMTUSDT:RANK_UP": 1798104895,
-    "RANK:LISTAUSDT:NEW": 1797736298,
     "RANK:ONDOUSDT:NEW": 1798076820,
     "RANK:ETHUSDT:RANK_UP": 1798336463,
     "RANK:BCHUSDT:NEW": 1798197274,
@@ -2936,43 +2935,43 @@
   "current": [
     {
       "symbol": "BIGTIMEUSDT",
-      "change": 49.386
+      "change": 43.243
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 18.317
+      "change": 9.901
     },
     {
       "symbol": "IDUSDT",
-      "change": 10.152
+      "change": 7.107
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 1.128
     },
     {
       "symbol": "TRXUSDT",
       "change": 0.245
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 0.098
-    },
-    {
       "symbol": "UUSDT",
-      "change": -0.016
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": -0.127
-    },
-    {
-      "symbol": "BTCUSDT",
-      "change": -0.237
+      "change": -0.003
     },
     {
       "symbol": "BNBUSDT",
-      "change": -0.257
+      "change": -0.086
+    },
+    {
+      "symbol": "ETHUSDT",
+      "change": -0.111
     },
     {
       "symbol": "ZECUSDT",
-      "change": -0.286
+      "change": -0.137
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": -0.203
     }
   ],
   "current_day": 20814,
