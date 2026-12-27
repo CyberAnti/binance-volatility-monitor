@@ -85,11 +85,10 @@
     "RANK:ETHUSDT:NEW": 1798355775,
     "RANK:MMTUSDT:RANK_UP": 1798104895,
     "RANK:ONDOUSDT:NEW": 1798076820,
-    "RANK:ETHUSDT:RANK_UP": 1798336463,
+    "RANK:ETHUSDT:RANK_UP": 1798358807,
     "RANK:BCHUSDT:NEW": 1798197274,
     "RANK:BCHUSDT:RANK_UP": 1798191113,
     "RANK:UUSDT:RANK_UP": 1798271570,
-    "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:BNBUSDT:NEW": 1798336463,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
@@ -2969,43 +2968,43 @@
   "current": [
     {
       "symbol": "BIGTIMEUSDT",
-      "change": 37.592
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 8.028
+      "change": 36.855
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 7.673
+      "change": 11.881
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 6.54
     },
     {
       "symbol": "IDUSDT",
-      "change": 5.076
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change": 0.968
+      "change": 5.584
     },
     {
       "symbol": "ATUSDT",
-      "change": 0.774
+      "change": 1.741
     },
     {
-      "symbol": "ZECUSDT",
-      "change": 0.721
-    },
-    {
-      "symbol": "BNBUSDT",
-      "change": 0.557
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change": 0.438
+      "symbol": "UNIUSDT",
+      "change": 1.188
     },
     {
       "symbol": "ETHUSDT",
-      "change": 0.43
+      "change": 0.666
+    },
+    {
+      "symbol": "SUIUSDT",
+      "change": 0.543
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": 0.535
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": 0.51
     }
   ],
   "current_day": 20814,
