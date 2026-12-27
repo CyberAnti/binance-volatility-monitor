@@ -1,45 +1,45 @@
 {
-  "day": 20813,
+  "day": 20814,
   "previous": [
     {
-      "symbol": "ATUSDT",
-      "change": 36.32183908045978
+      "symbol": "MOVEUSDT",
+      "change": 31.71998906207274
     },
     {
-      "symbol": "CATIUSDT",
-      "change": 21.519869858238437
+      "symbol": "DYMUSDT",
+      "change": 13.087674714104192
     },
     {
-      "symbol": "SUPERUSDT",
-      "change": 12.717391304347835
+      "symbol": "MEUSDT",
+      "change": 12.431318681318682
     },
     {
-      "symbol": "HOMEUSDT",
-      "change": 8.904933814681115
+      "symbol": "ORCAUSDT",
+      "change": 8.888888888888902
     },
     {
-      "symbol": "BMTUSDT",
-      "change": 3.952321204516962
+      "symbol": "IDUSDT",
+      "change": 8.287292817679548
     },
     {
       "symbol": "TAOUSDT",
-      "change": 3.0231179608773084
+      "change": 6.9044879171461515
     },
     {
-      "symbol": "ETHUSDT",
-      "change": 1.8143262584005448
+      "symbol": "SAHARAUSDT",
+      "change": 6.036745406824151
     },
     {
-      "symbol": "BTCUSDT",
-      "change": 1.41056396955761
+      "symbol": "UNIUSDT",
+      "change": 1.6316495306213596
     },
     {
-      "symbol": "AAVEUSDT",
-      "change": 1.3026901080279707
+      "symbol": "ENAUSDT",
+      "change": 0.15384615384614886
     },
     {
-      "symbol": "XRPUSDT",
-      "change": 0.9863148810257627
+      "symbol": "UUSDT",
+      "change": 0.017989026693721044
     }
   ],
   "cooldown": {
@@ -2904,50 +2904,50 @@
       "alerted_at": 1798240698
     }
   ],
-  "daily": 20813,
+  "daily": 20814,
   "current": [
     {
-      "symbol": "MOVEUSDT",
-      "change": 32.376
-    },
-    {
-      "symbol": "DYMUSDT",
-      "change": 13.088
-    },
-    {
-      "symbol": "MEUSDT",
-      "change": 12.294
-    },
-    {
-      "symbol": "ORCAUSDT",
-      "change": 8.586
-    },
-    {
       "symbol": "IDUSDT",
-      "change": 8.287
+      "change": 7.107
     },
     {
-      "symbol": "TAOUSDT",
-      "change": 6.847
+      "symbol": "ATUSDT",
+      "change": 0.58
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change": 0.278
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 5.512
+      "change": 0.248
     },
     {
-      "symbol": "UNIUSDT",
-      "change": 1.52
+      "symbol": "TRXUSDT",
+      "change": 0.175
     },
     {
-      "symbol": "ENAUSDT",
-      "change": 0.154
+      "symbol": "ZECUSDT",
+      "change": 0.062
     },
     {
-      "symbol": "UUSDT",
-      "change": 0.019
+      "symbol": "ETHUSDT",
+      "change": 0.042
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 0.003
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "change": 0.0
+    },
+    {
+      "symbol": "DYMUSDT",
+      "change": 0.0
     }
   ],
-  "current_day": 20813,
+  "current_day": 20814,
   "version": "1.1",
   "report_version": "1.1",
   "upgrade_version": "1.5",
