@@ -61,15 +61,14 @@
     "RANK:DOGEUSDT:NEW": 1798086342,
     "RANK:STRKUSDT:NEW": 1798339594,
     "RANK:PEPEUSDT:RANK_UP": 1798250059,
-    "RANK:SOLUSDT:NEW": 1798336463,
+    "RANK:SOLUSDT:NEW": 1798385091,
     "RANK:WLDUSDT:NEW": 1798165389,
     "RANK:INITUSDT:NEW": 1797999224,
     "RANK:ENAUSDT:RANK_UP": 1798068994,
     "RANK:EDENUSDT:NEW": 1797834721,
     "RANK:INITUSDT:RANK_UP": 1798002393,
     "RANK:FETUSDT:NEW": 1797903737,
-    "RANK:LTCUSDT:NEW": 1798317184,
-    "RANK:BARDUSDT:NEW": 1797755179,
+    "RANK:LTCUSDT:NEW": 1798385091,
     "RANK:EDENUSDT:RANK_UP": 1797906792,
     "RANK:SUIUSDT:NEW": 1798355775,
     "RANK:NEARUSDT:NEW": 1798274505,
@@ -81,7 +80,6 @@
     "RANK:ASTERUSDT:NEW": 1798031956,
     "RANK:HBARUSDT:NEW": 1798176437,
     "RANK:WLDUSDT:RANK_UP": 1798283755,
-    "RANK:EGLDUSDT:NEW": 1797776859,
     "RANK:ETHUSDT:NEW": 1798355775,
     "RANK:MMTUSDT:RANK_UP": 1798104895,
     "RANK:ONDOUSDT:NEW": 1798076820,
@@ -91,13 +89,8 @@
     "RANK:UUSDT:RANK_UP": 1798271570,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:BNBUSDT:NEW": 1798336463,
-    "RANK:BARDUSDT:RANK_UP": 1797760212,
-    "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
     "RANK:ZECUSDT:NEW": 1798339594,
-    "WLDUSDT:DOWN": 1797776859,
-    "EIGENUSDT:DOWN": 1797779638,
-    "DOGEUSDT:DOWN": 1797779638,
     "RANK:DODOUSDT:NEW": 1797788979,
     "ALGOUSDT:UP": 1797788979,
     "RANK:LUNAUSDT:NEW": 1797823517,
@@ -112,7 +105,7 @@
     "RANK:HUMAUSDT:NEW": 1797913440,
     "RANK:KATUSDT:NEW": 1797869947,
     "RANK:SPCXBUSDT:RANK_UP": 1798022865,
-    "RANK:BTCUSDT:NEW": 1798211859,
+    "RANK:BTCUSDT:NEW": 1798385091,
     "AAVEUSDT:UP": 1797909841,
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1798161869,
@@ -160,9 +153,10 @@
     "RANK:SAHARAUSDT:NEW": 1798306189,
     "RANK:MEUSDT:RANK_UP": 1798315230,
     "RANK:IDUSDT:RANK_UP": 1798317184,
-    "RANK:DYMUSDT:NEW": 1798319197,
+    "RANK:DYMUSDT:NEW": 1798385091,
     "SAHARAUSDT:UP": 1798336463,
-    "RANK:BIGTIMEUSDT:NEW": 1798339594
+    "RANK:BIGTIMEUSDT:NEW": 1798339594,
+    "RANK:PROMUSDT:NEW": 1798385091
   },
   "signals": [
     {
@@ -2959,6 +2953,11 @@
           "return": -3.749999999999998,
           "high": 1.4285714285714235,
           "low": -4.464285714285721
+        },
+        "4": {
+          "return": -4.464285714285721,
+          "high": 1.4285714285714235,
+          "low": -8.571428571428575
         }
       },
       "alerted_at": 1798348773
@@ -2968,43 +2967,43 @@
   "current": [
     {
       "symbol": "BIGTIMEUSDT",
-      "change": 36.855
+      "change": 23.342
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 11.881
+      "change": 14.604
     },
     {
-      "symbol": "STRKUSDT",
-      "change": 6.54
+      "symbol": "PROMUSDT",
+      "change": 8.115
     },
     {
-      "symbol": "IDUSDT",
-      "change": 5.584
+      "symbol": "DYMUSDT",
+      "change": 3.15
     },
     {
-      "symbol": "ATUSDT",
-      "change": 1.741
+      "symbol": "LTCUSDT",
+      "change": 1.446
     },
     {
       "symbol": "UNIUSDT",
-      "change": 1.188
+      "change": 1.342
+    },
+    {
+      "symbol": "BTCUSDT",
+      "change": 1.192
     },
     {
       "symbol": "ETHUSDT",
-      "change": 0.666
+      "change": 1.05
     },
     {
-      "symbol": "SUIUSDT",
-      "change": 0.543
-    },
-    {
-      "symbol": "BNBUSDT",
-      "change": 0.535
+      "symbol": "SOLUSDT",
+      "change": 1.001
     },
     {
       "symbol": "ZECUSDT",
-      "change": 0.51
+      "change": 0.87
     }
   ],
   "current_day": 20814,
