@@ -51,7 +51,7 @@
     "RANK:UNIUSDT:NEW": 1798303914,
     "RANK:SPCXBUSDT:NEW": 1798082688,
     "RANK:TAOUSDT:NEW": 1798229998,
-    "RANK:UUSDT:NEW": 1798253078,
+    "RANK:UUSDT:NEW": 1798336463,
     "RANK:TRUMPUSDT:NEW": 1798014001,
     "RANK:PEPEUSDT:NEW": 1798214364,
     "RANK:MMTUSDT:NEW": 1798133169,
@@ -61,7 +61,7 @@
     "RANK:DOGEUSDT:NEW": 1798086342,
     "RANK:STRKUSDT:NEW": 1798255555,
     "RANK:PEPEUSDT:RANK_UP": 1798250059,
-    "RANK:SOLUSDT:NEW": 1798161869,
+    "RANK:SOLUSDT:NEW": 1798336463,
     "RANK:WLDUSDT:NEW": 1798165389,
     "RANK:INITUSDT:NEW": 1797999224,
     "RANK:ENAUSDT:RANK_UP": 1798068994,
@@ -74,7 +74,7 @@
     "RANK:EDENUSDT:RANK_UP": 1797906792,
     "RANK:SUIUSDT:NEW": 1798211859,
     "RANK:NEARUSDT:NEW": 1798274505,
-    "RANK:AVAXUSDT:NEW": 1798079574,
+    "RANK:AVAXUSDT:NEW": 1798336463,
     "RANK:UNIUSDT:RANK_UP": 1798310304,
     "RANK:LINKUSDT:NEW": 1798255555,
     "RANK:STRKUSDT:RANK_UP": 1798264451,
@@ -84,20 +84,18 @@
     "RANK:WLDUSDT:RANK_UP": 1798283755,
     "RANK:EGLDUSDT:NEW": 1797776859,
     "RANK:ETHUSDT:NEW": 1798184592,
-    "RANK:ARBUSDT:RANK_UP": 1797730497,
     "RANK:MMTUSDT:RANK_UP": 1798104895,
     "RANK:LISTAUSDT:NEW": 1797736298,
     "MMTUSDT:UP": 1797733237,
     "RANK:ONDOUSDT:NEW": 1798076820,
-    "RANK:ETHUSDT:RANK_UP": 1798191113,
+    "RANK:ETHUSDT:RANK_UP": 1798336463,
     "RANK:BCHUSDT:NEW": 1798197274,
     "RANK:BCHUSDT:RANK_UP": 1798191113,
-    "RANK:WOOUSDT:RANK_UP": 1797730497,
     "RANK:UUSDT:RANK_UP": 1798271570,
     "RANK:WOOUSDT:NEW": 1797752273,
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:RESOLVUSDT:NEW": 1797743946,
-    "RANK:BNBUSDT:NEW": 1798310304,
+    "RANK:BNBUSDT:NEW": 1798336463,
     "RANK:BARDUSDT:RANK_UP": 1797760212,
     "RANK:EIGENUSDT:NEW": 1797762636,
     "ARBUSDT:UP": 1798098216,
@@ -128,7 +126,7 @@
     "BANKUSDT:UP": 1797968639,
     "ZECUSDT:UP": 1798152129,
     "RANK:TOWNSUSDT:NEW": 1797992559,
-    "RANK:XRPUSDT:NEW": 1798240698,
+    "RANK:XRPUSDT:NEW": 1798336463,
     "MIRAUSDT:DOWN": 1797989131,
     "RANK:RWUSDUSDT:NEW": 1798038758,
     "RANK:INJUSDT:NEW": 1798104895,
@@ -167,7 +165,8 @@
     "RANK:SAHARAUSDT:NEW": 1798306189,
     "RANK:MEUSDT:RANK_UP": 1798315230,
     "RANK:IDUSDT:RANK_UP": 1798317184,
-    "RANK:DYMUSDT:NEW": 1798319197
+    "RANK:DYMUSDT:NEW": 1798319197,
+    "SAHARAUSDT:UP": 1798336463
   },
   "signals": [
     {
@@ -2902,49 +2901,73 @@
         }
       },
       "alerted_at": 1798240698
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "price": 0.0043,
+      "score": 94.2,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 2.1377672209025977,
+      "m60": 9.693877551020403,
+      "vr": 3.2435845778171446,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5622593072985104,
+      "expansion": 2.3029606464558423,
+      "rsi": 70.75595522295598,
+      "atr": 2.3242769800041487,
+      "tags": [
+        "거래량 급증",
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1798335900000,
+      "results": {},
+      "alerted_at": 1798336463
     }
   ],
   "daily": 20814,
   "current": [
     {
       "symbol": "IDUSDT",
-      "change": 7.107
-    },
-    {
-      "symbol": "ATUSDT",
-      "change": 0.58
-    },
-    {
-      "symbol": "STRKUSDT",
-      "change": 0.278
+      "change": 13.198
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 0.248
+      "change": 5.446
     },
     {
       "symbol": "TRXUSDT",
-      "change": 0.175
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change": 0.062
+      "change": 0.28
     },
     {
       "symbol": "ETHUSDT",
-      "change": 0.042
+      "change": 0.109
+    },
+    {
+      "symbol": "UUSDT",
+      "change": -0.011
+    },
+    {
+      "symbol": "BNBUSDT",
+      "change": -0.021
     },
     {
       "symbol": "BTCUSDT",
-      "change": 0.003
+      "change": -0.093
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 0.0
+      "symbol": "SOLUSDT",
+      "change": -0.2
     },
     {
-      "symbol": "DYMUSDT",
-      "change": 0.0
+      "symbol": "AVAXUSDT",
+      "change": -0.208
+    },
+    {
+      "symbol": "XRPUSDT",
+      "change": -0.224
     }
   ],
   "current_day": 20814,
