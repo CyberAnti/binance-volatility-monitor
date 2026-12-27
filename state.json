@@ -44,20 +44,20 @@
   ],
   "cooldown": {
     "RANK:ENAUSDT:NEW": 1798327769,
-    "RANK:TRXUSDT:NEW": 1798321707,
+    "RANK:TRXUSDT:NEW": 1798414854,
     "RANK:PUMPUSDT:NEW": 1798401478,
     "RANK:ARBUSDT:NEW": 1798264451,
     "RANK:MONUSDT:NEW": 1798035556,
     "RANK:UNIUSDT:NEW": 1798351967,
     "RANK:SPCXBUSDT:NEW": 1798082688,
     "RANK:TAOUSDT:NEW": 1798229998,
-    "RANK:UUSDT:NEW": 1798336463,
+    "RANK:UUSDT:NEW": 1798414854,
     "RANK:TRUMPUSDT:NEW": 1798014001,
     "RANK:PEPEUSDT:NEW": 1798214364,
     "RANK:MMTUSDT:NEW": 1798133169,
     "RANK:XPLUSDT:NEW": 1798060857,
     "RANK:ALGOUSDT:NEW": 1797989131,
-    "RANK:HYPEUSDT:NEW": 1798315230,
+    "RANK:HYPEUSDT:NEW": 1798414854,
     "RANK:DOGEUSDT:NEW": 1798086342,
     "RANK:STRKUSDT:NEW": 1798339594,
     "RANK:PEPEUSDT:RANK_UP": 1798250059,
@@ -114,7 +114,7 @@
     "RANK:TOWNSUSDT:NEW": 1797992559,
     "RANK:XRPUSDT:NEW": 1798336463,
     "MIRAUSDT:DOWN": 1797989131,
-    "RANK:RWUSDUSDT:NEW": 1798038758,
+    "RANK:RWUSDUSDT:NEW": 1798414854,
     "RANK:INJUSDT:NEW": 1798104895,
     "RANK:DIAUSDT:NEW": 1798014001,
     "RANK:TRUMPUSDT:RANK_UP": 1798016126,
@@ -2964,44 +2964,44 @@
   "daily": 20814,
   "current": [
     {
-      "symbol": "BIGTIMEUSDT",
-      "change": 23.096
+      "symbol": "HOMEUSDT",
+      "change": 18.807
     },
     {
-      "symbol": "HOMEUSDT",
-      "change": 19.585
+      "symbol": "BIGTIMEUSDT",
+      "change": 17.445
     },
     {
       "symbol": "PROMUSDT",
-      "change": 12.058
+      "change": 10.583
     },
     {
       "symbol": "SAHARAUSDT",
-      "change": 10.644
+      "change": 9.406
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 7.734
+      "change": 7.223
     },
     {
-      "symbol": "ZECUSDT",
-      "change": 2.884
+      "symbol": "TRXUSDT",
+      "change": 0.245
     },
     {
-      "symbol": "UNIUSDT",
-      "change": 2.177
+      "symbol": "RWUSDUSDT",
+      "change": -0.01
     },
     {
-      "symbol": "SOLUSDT",
-      "change": 1.968
+      "symbol": "UUSDT",
+      "change": -0.017
     },
     {
       "symbol": "ETHUSDT",
-      "change": 1.828
+      "change": -0.272
     },
     {
-      "symbol": "BTCUSDT",
-      "change": 1.768
+      "symbol": "HYPEUSDT",
+      "change": -0.288
     }
   ],
   "current_day": 20814,
