@@ -59,7 +59,7 @@
     "RANK:ALGOUSDT:NEW": 1797989131,
     "RANK:HYPEUSDT:NEW": 1798414854,
     "RANK:DOGEUSDT:NEW": 1798086342,
-    "RANK:STRKUSDT:NEW": 1798339594,
+    "RANK:STRKUSDT:NEW": 1798577011,
     "RANK:PEPEUSDT:RANK_UP": 1798250059,
     "RANK:SOLUSDT:NEW": 1798460237,
     "RANK:WLDUSDT:NEW": 1798165389,
@@ -87,13 +87,12 @@
     "RANK:TRXUSDT:RANK_UP": 1797989131,
     "RANK:BNBUSDT:NEW": 1798336463,
     "ARBUSDT:UP": 1798098216,
-    "RANK:ZECUSDT:NEW": 1798497791,
+    "RANK:ZECUSDT:NEW": 1798577011,
     "RANK:TAOUSDT:RANK_UP": 1798285773,
     "RANK:AAVEUSDT:NEW": 1798235439,
-    "RANK:HOMEUSDT:NEW": 1798401478,
+    "RANK:HOMEUSDT:NEW": 1798577011,
     "RANK:SPCXBUSDT:RANK_UP": 1798022865,
     "RANK:BTCUSDT:NEW": 1798385091,
-    "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1798161869,
     "RANK:MEMEUSDT:NEW": 1798549127,
     "RANK:GTCUSDT:NEW": 1797989131,
@@ -145,7 +144,9 @@
     "RANK:PROMUSDT:NEW": 1798385091,
     "RANK:BANANAUSDT:NEW": 1798549127,
     "RANK:EDENUSDT:NEW": 1798549127,
-    "RANK:BARDUSDT:NEW": 1798549127
+    "RANK:BARDUSDT:NEW": 1798549127,
+    "RANK:CETUSUSDT:NEW": 1798577011,
+    "RANK:BANKUSDT:RANK_UP": 1798577011
   },
   "signals": [
     {
@@ -3000,43 +3001,43 @@
   "current": [
     {
       "symbol": "BANANAUSDT",
-      "change": 31.782
+      "change": 47.871
     },
     {
       "symbol": "EDENUSDT",
-      "change": 20.321
+      "change": 15.931
     },
     {
-      "symbol": "MEMEUSDT",
-      "change": 10.08
+      "symbol": "CETUSUSDT",
+      "change": 12.594
     },
     {
-      "symbol": "DIAUSDT",
-      "change": 7.176
-    },
-    {
-      "symbol": "NEARUSDT",
-      "change": 1.313
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "change": 1.031
-    },
-    {
-      "symbol": "BARDUSDT",
-      "change": 0.985
+      "symbol": "STRKUSDT",
+      "change": 7.778
     },
     {
       "symbol": "BANKUSDT",
-      "change": 0.549
+      "change": 7.692
     },
     {
-      "symbol": "PEPEUSDT",
-      "change": 0.532
+      "symbol": "BARDUSDT",
+      "change": 7.112
     },
     {
-      "symbol": "TRXUSDT",
-      "change": 0.527
+      "symbol": "ALGOUSDT",
+      "change": 5.717
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "change": 4.839
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "change": 4.244
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": 4.022
     }
   ],
   "current_day": 20816,
