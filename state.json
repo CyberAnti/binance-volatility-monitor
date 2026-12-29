@@ -1,45 +1,45 @@
 {
-  "day": 20815,
+  "day": 20816,
   "previous": [
     {
       "symbol": "HOMEUSDT",
-      "change": 19.325551232166017
+      "change": 54.61454940282302
     },
     {
-      "symbol": "BIGTIMEUSDT",
-      "change": 18.181818181818187
+      "symbol": "BANKUSDT",
+      "change": 35.07462686567165
     },
     {
-      "symbol": "PROMUSDT",
-      "change": 10.83693716611549
+      "symbol": "CATIUSDT",
+      "change": 5.766621438263231
     },
     {
-      "symbol": "SAHARAUSDT",
-      "change": 8.415841584158423
+      "symbol": "TRUMPUSDT",
+      "change": 4.632152588555871
     },
     {
       "symbol": "PUMPUSDT",
-      "change": 7.062959411952718
+      "change": 4.3582089552238745
     },
     {
-      "symbol": "TRXUSDT",
-      "change": 0.24484085344527173
+      "symbol": "AAVEUSDT",
+      "change": 3.0544066178810114
+    },
+    {
+      "symbol": "ZECUSDT",
+      "change": 2.7899962297348146
     },
     {
       "symbol": "UNIUSDT",
-      "change": 0.1319551352540138
+      "change": 1.8225735617039884
     },
     {
-      "symbol": "RWUSDUSDT",
-      "change": -0.010001000100012813
+      "symbol": "SOLUSDT",
+      "change": 0.5519317611640817
     },
     {
-      "symbol": "UUSDT",
-      "change": -0.018984812150268926
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change": -0.034187817740938264
+      "symbol": "NEARUSDT",
+      "change": 0.45495905368517775
     }
   ],
   "cooldown": {
@@ -66,9 +66,7 @@
     "RANK:INITUSDT:NEW": 1797999224,
     "RANK:ENAUSDT:RANK_UP": 1798068994,
     "RANK:INITUSDT:RANK_UP": 1798002393,
-    "RANK:FETUSDT:NEW": 1797903737,
     "RANK:LTCUSDT:NEW": 1798385091,
-    "RANK:EDENUSDT:RANK_UP": 1797906792,
     "RANK:SUIUSDT:NEW": 1798355775,
     "RANK:NEARUSDT:NEW": 1798274505,
     "RANK:AVAXUSDT:NEW": 1798336463,
@@ -91,18 +89,15 @@
     "ARBUSDT:UP": 1798098216,
     "RANK:ZECUSDT:NEW": 1798497791,
     "RANK:TAOUSDT:RANK_UP": 1798285773,
-    "RANK:ZKUSDT:NEW": 1797894643,
     "RANK:AAVEUSDT:NEW": 1798235439,
     "RANK:HOMEUSDT:NEW": 1798401478,
-    "RANK:HUMAUSDT:NEW": 1797913440,
     "RANK:SPCXBUSDT:RANK_UP": 1798022865,
     "RANK:BTCUSDT:NEW": 1798385091,
-    "AAVEUSDT:UP": 1797909841,
     "RANK:MIRAUSDT:NEW": 1797954273,
     "RANK:BMTUSDT:NEW": 1798161869,
     "RANK:MEMEUSDT:NEW": 1797954273,
     "RANK:GTCUSDT:NEW": 1797989131,
-    "BANKUSDT:UP": 1797968639,
+    "BANKUSDT:UP": 1798518394,
     "ZECUSDT:UP": 1798152129,
     "RANK:TOWNSUSDT:NEW": 1797992559,
     "RANK:XRPUSDT:NEW": 1798336463,
@@ -2962,52 +2957,75 @@
         }
       },
       "alerted_at": 1798348773
-    }
-  ],
-  "daily": 20815,
-  "current": [
-    {
-      "symbol": "HOMEUSDT",
-      "change": 55.049
     },
     {
       "symbol": "BANKUSDT",
-      "change": 37.313
+      "price": 0.0199,
+      "score": 89.1,
+      "mode": "SPOT",
+      "direction": "UP",
+      "m15": 1.0152284263959421,
+      "m60": 4.188481675392675,
+      "vr": 2.939960119946365,
+      "oi": null,
+      "funding": null,
+      "buy": 0.5560691922595402,
+      "expansion": 1.5382020351708272,
+      "rsi": 66.56450313542308,
+      "atr": 2.915416886943471,
+      "tags": [
+        "고점 돌파",
+        "변동성 확장"
+      ],
+      "bar": 1798517700000,
+      "results": {},
+      "alerted_at": 1798518394
+    }
+  ],
+  "daily": 20816,
+  "current": [
+    {
+      "symbol": "BANKUSDT",
+      "change": 6.044
     },
     {
-      "symbol": "CATIUSDT",
-      "change": 4.568
+      "symbol": "ALGOUSDT",
+      "change": 4.311
     },
     {
-      "symbol": "PUMPUSDT",
-      "change": 4.448
+      "symbol": "UNIUSDT",
+      "change": 3.277
     },
     {
-      "symbol": "ZECUSDT",
-      "change": 1.533
+      "symbol": "WLDUSDT",
+      "change": 2.958
     },
     {
-      "symbol": "UUSDT",
-      "change": 0.007
+      "symbol": "STRKUSDT",
+      "change": 2.293
     },
     {
-      "symbol": "RWUSDUSDT",
-      "change": -0.01
+      "symbol": "NEARUSDT",
+      "change": 2.218
     },
     {
-      "symbol": "SOLUSDT",
-      "change": -0.418
+      "symbol": "LINKUSDT",
+      "change": 1.779
     },
     {
-      "symbol": "SPCXBUSDT",
-      "change": -0.425
+      "symbol": "ENAUSDT",
+      "change": 1.531
     },
     {
       "symbol": "ADAUSDT",
-      "change": -0.566
+      "change": 1.456
+    },
+    {
+      "symbol": "SUIUSDT",
+      "change": 1.312
     }
   ],
-  "current_day": 20815,
+  "current_day": 20816,
   "version": "1.1",
   "report_version": "1.1",
   "upgrade_version": "1.5",
