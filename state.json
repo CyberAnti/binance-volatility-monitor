@@ -47,7 +47,6 @@
     "RANK:TRXUSDT:NEW": 1798549127,
     "RANK:PUMPUSDT:NEW": 1798497791,
     "RANK:ARBUSDT:NEW": 1798264451,
-    "RANK:MONUSDT:NEW": 1798035556,
     "RANK:UNIUSDT:NEW": 1798351967,
     "RANK:SPCXBUSDT:NEW": 1798497791,
     "RANK:TAOUSDT:NEW": 1798229998,
@@ -70,7 +69,6 @@
     "RANK:LINKUSDT:NEW": 1798255555,
     "RANK:STRKUSDT:RANK_UP": 1798264451,
     "RANK:BANKUSDT:NEW": 1798460237,
-    "RANK:ASTERUSDT:NEW": 1798031956,
     "RANK:HBARUSDT:NEW": 1798176437,
     "RANK:WLDUSDT:RANK_UP": 1798283755,
     "RANK:ETHUSDT:NEW": 1798355775,
@@ -97,8 +95,6 @@
     "RANK:DIAUSDT:NEW": 1798549127,
     "RANK:ONDOUSDT:RANK_UP": 1798082688,
     "RANK:WLFIUSDT:NEW": 1798101571,
-    "RANK:HOMEUSDT:RANK_UP": 1798038758,
-    "SPCXBUSDT:UP": 1798038758,
     "RANK:RVNUSDT:NEW": 1798086342,
     "RANK:ZECUSDT:RANK_UP": 1798401478,
     "RANK:ZILUSDT:NEW": 1798206028,
@@ -135,7 +131,9 @@
     "RANK:EDENUSDT:NEW": 1798549127,
     "RANK:BARDUSDT:NEW": 1798549127,
     "RANK:CETUSUSDT:NEW": 1798577011,
-    "RANK:BANKUSDT:RANK_UP": 1798577011
+    "RANK:BANKUSDT:RANK_UP": 1798577011,
+    "SPOT:SAGAUSDT:VOL:DOWN": 1798655307,
+    "SPOT:ARBUSDT:VOL:DOWN": 1798655307
   },
   "signals": [
     {
@@ -2989,6 +2987,28 @@
         }
       },
       "alerted_at": 1798518394
+    },
+    {
+      "event_id": "SPOT:SAGAUSDT:VOL:DOWN:1798654500000",
+      "kind": "VOL",
+      "market": "SPOT",
+      "symbol": "SAGAUSDT",
+      "price": 0.01042,
+      "bar": 1798654500000,
+      "direction": "DOWN",
+      "score": 90.7,
+      "results": {}
+    },
+    {
+      "event_id": "SPOT:ARBUSDT:VOL:DOWN:1798654500000",
+      "kind": "VOL",
+      "market": "SPOT",
+      "symbol": "ARBUSDT",
+      "price": 0.0941,
+      "bar": 1798654500000,
+      "direction": "DOWN",
+      "score": 81.6,
+      "results": {}
     }
   ],
   "daily": 20817,
@@ -6030,6 +6050,182 @@
       },
       "at": 1798600201229,
       "expires": 1798686601229,
+      "done": [
+        "c1d8af614601d29bca1c7696"
+      ]
+    },
+    "SPOT:SAGAUSDT:VOL:DOWN:1798654500000": {
+      "payload": {
+        "title": "VOLATILITY ALERT",
+        "subtitle": "SAGAUSDT  •  SPOT",
+        "time": "2026-12-31 03:28 KST · 확정봉 2026-12-31 03:15 KST",
+        "sections": [
+          [
+            "MARKET STRUCTURE",
+            [
+              [
+                "방향 / 변동성 점수",
+                "DOWN / 90.7/100"
+              ],
+              [
+                "숏 쏠림 / 스퀴즈 진행 점수",
+                "N/A / N/A"
+              ],
+              [
+                "확정 15분 종가",
+                "$0.01042"
+              ],
+              [
+                "15분 / 1시간",
+                "-1.88% / -1.42%"
+              ],
+              [
+                "15분 거래대금 / 직전 4봉 평균",
+                "4.84x"
+              ],
+              [
+                "24시간 거래대금",
+                "$5.64M"
+              ],
+              [
+                "24시간 / 직전 7개 UTC 일봉 평균",
+                "5.49x"
+              ],
+              [
+                "선물 / 현물 24시간 거래대금",
+                "N/A"
+              ]
+            ]
+          ],
+          [
+            "DERIVATIVES",
+            [
+              [
+                "OI 수량 15분 / 1시간",
+                "N/A / N/A"
+              ],
+              [
+                "롱 / 숏 계정 비중",
+                "N/A / N/A"
+              ],
+              [
+                "숏 계정 변화 15분 / 1시간",
+                "N/A / N/A"
+              ],
+              [
+                "최신 펀딩 / 직전 실행 변화",
+                "N/A / N/A"
+              ],
+              [
+                "실행 시작 청산 스냅샷",
+                "N/A (현물)"
+              ],
+              [
+                "공격적 매수체결 비중",
+                "30.9%"
+              ],
+              [
+                "RSI(14) / ATR(14)",
+                "25.7 / 0.93%"
+              ],
+              [
+                "볼린저 밴드 폭 확장",
+                "1.63x"
+              ]
+            ]
+          ]
+        ]
+      },
+      "at": 1798655307868,
+      "expires": 1798658907868,
+      "done": [
+        "c1d8af614601d29bca1c7696"
+      ]
+    },
+    "SPOT:ARBUSDT:VOL:DOWN:1798654500000": {
+      "payload": {
+        "title": "VOLATILITY ALERT",
+        "subtitle": "ARBUSDT  •  SPOT",
+        "time": "2026-12-31 03:28 KST · 확정봉 2026-12-31 03:15 KST",
+        "sections": [
+          [
+            "MARKET STRUCTURE",
+            [
+              [
+                "방향 / 변동성 점수",
+                "DOWN / 81.6/100"
+              ],
+              [
+                "숏 쏠림 / 스퀴즈 진행 점수",
+                "N/A / N/A"
+              ],
+              [
+                "확정 15분 종가",
+                "$0.0941"
+              ],
+              [
+                "15분 / 1시간",
+                "-1.36% / -1.57%"
+              ],
+              [
+                "15분 거래대금 / 직전 4봉 평균",
+                "2.98x"
+              ],
+              [
+                "24시간 거래대금",
+                "$5.67M"
+              ],
+              [
+                "24시간 / 직전 7개 UTC 일봉 평균",
+                "1.00x"
+              ],
+              [
+                "선물 / 현물 24시간 거래대금",
+                "N/A"
+              ]
+            ]
+          ],
+          [
+            "DERIVATIVES",
+            [
+              [
+                "OI 수량 15분 / 1시간",
+                "N/A / N/A"
+              ],
+              [
+                "롱 / 숏 계정 비중",
+                "N/A / N/A"
+              ],
+              [
+                "숏 계정 변화 15분 / 1시간",
+                "N/A / N/A"
+              ],
+              [
+                "최신 펀딩 / 직전 실행 변화",
+                "N/A / N/A"
+              ],
+              [
+                "실행 시작 청산 스냅샷",
+                "N/A (현물)"
+              ],
+              [
+                "공격적 매수체결 비중",
+                "38.4%"
+              ],
+              [
+                "RSI(14) / ATR(14)",
+                "25.7 / 0.77%"
+              ],
+              [
+                "볼린저 밴드 폭 확장",
+                "1.44x"
+              ]
+            ]
+          ]
+        ]
+      },
+      "at": 1798655307868,
+      "expires": 1798658907868,
       "done": [
         "c1d8af614601d29bca1c7696"
       ]
