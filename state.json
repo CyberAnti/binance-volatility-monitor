@@ -52,7 +52,6 @@
     "RANK:TAOUSDT:NEW": 1798229998,
     "RANK:UUSDT:NEW": 1798414854,
     "RANK:PEPEUSDT:NEW": 1798549127,
-    "RANK:MMTUSDT:NEW": 1798133169,
     "RANK:HYPEUSDT:NEW": 1798414854,
     "RANK:STRKUSDT:NEW": 1798577011,
     "RANK:PEPEUSDT:RANK_UP": 1798250059,
@@ -88,9 +87,7 @@
     "RANK:DIAUSDT:NEW": 1798549127,
     "RANK:ZECUSDT:RANK_UP": 1798401478,
     "RANK:ZILUSDT:NEW": 1798206028,
-    "XRPUSDT:UP": 1798124761,
     "RANK:ADAUSDT:NEW": 1798176437,
-    "RANK:BABYUSDT:NEW": 1798133169,
     "RANK:GALAUSDT:NEW": 1798149165,
     "RANK:ZILUSDT:RANK_UP": 1798165389,
     "RANK:NEARUSDT:RANK_UP": 1798261499,
@@ -2997,6 +2994,11 @@
           "return": 1.8234165067178454,
           "high": 2.7831094049904026,
           "low": -1.24760076775432
+        },
+        "24": {
+          "return": 5.758157389635321,
+          "high": 7.005758157389641,
+          "low": -1.24760076775432
         }
       }
     },
@@ -3019,6 +3021,11 @@
           "return": 4.038257173219972,
           "high": 4.569606801275228,
           "low": -0.8501594048884287
+        },
+        "24": {
+          "return": 0.6376195536663243,
+          "high": 9.139213602550477,
+          "low": -1.381509032943684
         }
       }
     },
